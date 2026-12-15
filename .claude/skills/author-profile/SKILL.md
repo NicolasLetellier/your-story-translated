@@ -11,7 +11,7 @@ Output: `style.md` at the repo root.
 ## Steps
 
 1. Read `catalan-rules.md`, then all texts in `works/` in one pass. They are context only: do not translate, do not summarize plots beyond what illustrates style.
-2. Identify what is **constant** across the works (the author's signature), and note what varies by work or period.
+2. Identify what is **constant** across the works (the author's signature), and note what varies by work or period. Separate *how* the author writes (voice, syntax, devices) from *what* the works are about (genre, setting, themes): content shared by the sample is a coincidence until proven otherwise. Mark content-bound observations *(sample-specific)* and keep translation rules free of them.
 3. If `works/ca/` has translations, compare them with their originals: how the voice was rendered, names/terms established, solutions worth keeping or avoiding.
 4. Write `style.md` with the structure below. Back every claim with short quotes (work, location). If `style.md` exists, update it and keep sections the user edited by hand (ask if unsure).
 

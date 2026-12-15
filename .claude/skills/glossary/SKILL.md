@@ -10,7 +10,7 @@ Target: `projects/$ARGUMENTS/glossary.md` (ask for the project if `$ARGUMENTS` i
 
 ## Steps
 
-1. Read `catalan-rules.md`, then `brief.md` and `style.md` (Catalan precedents section) if they exist. Read the existing glossary if any — **never overwrite a decided entry**; only add or flag.
+1. Read `catalan-rules.md`, then `brief.md` and `style.md` (Catalan precedents section) if they exist. Only terms that occur in this project's `source/` go into the glossary. Read the existing glossary if any — **never overwrite a decided entry**; only add or flag.
 2. Read the full text of `source/` in one pass (no chunking). Collect candidates that recur or that must be rendered the same way every time:
    - **Characters**: names, nicknames, titles, forms of address.
    - **Places**: real and invented.

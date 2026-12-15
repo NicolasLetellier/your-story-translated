@@ -10,7 +10,7 @@ Target: `projects/$ARGUMENTS/brief.md` (ask for the project if `$ARGUMENTS` is e
 
 ## Steps
 
-1. Read `catalan-rules.md` and `style.md` (root): general Catalan decisions and the author's general profile.
+1. Read `catalan-rules.md` and `style.md` (root): general Catalan decisions and the author's general profile. Use `style.md` only as a lens for style; never assume its themes, genre or tone apply to this book — every claim in the brief must come from the source.
 2. Read the full text of `source/` in one pass, so the analysis sees the work as a whole (arc, echoes, evolutions). No chunking at this stage. Do not translate.
 3. Write `brief.md` using the structure below. Be concrete: cite short French quotes with location (file/chapter/paragraph) as evidence. Keep it to what affects translation decisions — no literary criticism for its own sake.
 4. If `brief.md` exists, update it and keep any section the user has edited by hand (ask if unsure).

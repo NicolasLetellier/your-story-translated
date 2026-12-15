@@ -19,6 +19,7 @@ Binding language decisions for all translations into Catalan. Author-specific st
 ## Dialogue
 
 - Em-dash (—) for dialogue lines, with short speech tags, as in the source.
+- Quoted words or phrases inside a sentence: French guillemets « », as in the source (IEC preferred quotation marks).
 - Forms of address (*tu* / *vostè* / *vós*, plural *vosaltres*): decided per relationship in each project's `brief.md`.
 
 ## Terminology

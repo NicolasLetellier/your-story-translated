@@ -32,6 +32,7 @@ Order: `/author-profile` (once, and when works are added) → `/brief <project>`
 
 - `works/` is context only: never translate it, never present its content as part of the source.
 - Precedence for voice: project `brief.md` (this book's deviations) > `style.md` (author's general style).
+- `style.md` describes *how* the author writes, from a limited sample. Never infer a project's themes, genre, setting, tone or vocabulary from it, or from what is prevalent in `works/`: those come from the source text only. Apply a `style.md` rule only when the source shows the feature.
 - Characters, places or terms shared with other works: reuse the Catalan precedent from `works/ca/` unless the glossary records a deliberate change.
 - Use existing Catalan translations as precedent for terms and solutions, not as text to copy: never reuse their sentences wholesale.
 - Do not import plot facts from other works into a project unless the source itself refers to them.
