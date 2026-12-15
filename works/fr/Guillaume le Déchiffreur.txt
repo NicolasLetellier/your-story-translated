@@ -1,0 +1,151 @@
+
+Guillaume le Déchiffreur
+
+
+
+
+
+
+— On dirait que l’analyse s’est arrêtée, dit Julia.
+Guillaume sursauta. Assis en tailleur sur la terre sèche, non loin de ses collègues Julia et Bryan, il s’était quasiment endormi, bercé par le charabia continu des Novis.
+Il se pencha vers le combiné déchiffreur interpréteur, encastré dans sa valise de terrain. Parmi les différents indicateurs de l’écran, une jauge de progression affichait cinquante-six pour cent. Il vérifia. Sa collègue avait raison, elle n’avait pas avancé depuis une bonne demi-heure. Le reste des données ne semblait pas présenter de problème, l’enregistrement audio fonctionnait. Mais l’analyse s’était arrêtée.
+Guillaume releva les yeux. Devant eux se trouvait un groupe d’une trentaine d’extraterrestres. Debout, leurs têtes ne dépassaient pas celles des Humains assis par terre. Les Novis avaient un long tronc mais de courtes pattes, la peau orange, des bras ballants qui se terminaient par trois longs doigts. L’un d’eux parlait dans leur langue, incompréhensible, tandis que les autres regardaient à l’unisson Guillaume et son équipe. Ou bien regardaient-ils le déchiffreur ? Guillaume avait parfois l’impression qu’ils souriaient, mais en réalité leurs visages restaient fixes et vides d’expressions.
+— Continuons la session d’enregistrement comme prévu, finit-il par dire, nous pourrons toujours débloquer l’analyse plus tard.
+Guillaume inspira. Il saurait bien relancer l’analyse, il avait toujours su. Les deux premières équipes de rapprochement linguistique, venues avant eux pour déchiffrer le langage des Novis, avaient échoué. Personne n’avait trouvé pourquoi. Mais Guillaume était confiant, cette fois-ci serait la bonne.
+Il regarda à nouveau le groupe d’extraterrestres, puis au-delà. Ils étaient au milieu de ce qui ressemblait à une place publique, en terre battue, à l’air libre. Autour de la place, à bonne distance, étaient levées d’immenses toiles, soutenues par des poteaux hauts comme cinq étages, et tendues par des filins ancrés au sol. Sous ces chapiteaux, de nombreux Novis s’affairaient, presque toujours en groupe d’une vingtaine d’individus. C’était là qu’ils manufacturaient leurs outils et appareils technologiques. Derrière les chapiteaux, les champs s’étendaient à perte de vue. Les plantes, spécialement cultivées par les Novis, formaient un tapis de grands pédoncules flexibles pointant vers le ciel, comme de fins doigts de couleur crème d’un mètre de hauteur, qui se balançaient mollement dans la brise.
+Guillaume vit qu’ils avaient changé d’interlocuteur, le Novi qui parlait était maintenant sur sa droite. Il n’avait pas noté de différence, une fois de plus. Les Novis ne faisaient pas de pause lorsqu’ils se passaient la parole, et ils semblaient tous avoir la même voix. Les Humains n’étaient pas en mesure de savoir ce qu’ils disaient, tant que l’analyse linguistique n’était pas terminée. Guillaume avait été surpris, les Novis s'étaient prêtés au jeu dès le début. Et pour cette session, il n’avait même pas eu à faire semblant de poser une question pour que ceux-ci commencent à débiter, sans pause, tout ce qu’ils avaient à raconter. Tout s’était déroulé très facilement. Jusqu’à maintenant.
+— Est-ce que le modèle n’arrive pas à distinguer les différents locuteurs ? demanda Julia.
+— Non, ce n’est pas ça, répondit Guillaume. J’ai affiné ce matin l’espace-mot standard et le nombre exact d’individus du groupe. Les tonalités individuelles sont détectées.
+Guillaume voulut démontrer ce qu’il disait sans avoir à s’expliquer davantage et montra sur l’écran les soubresauts de courbe qui indiquaient les prises de parole.
+Ils continuèrent à enregistrer pendant presque une heure. La lumière ambiante diminuait, l’après-midi touchait à sa fin. Tout d’un coup, comme les fois précédentes, les Novis s’arrêtèrent de parler. Le groupe se mit en mouvement, leur tourna le dos et se dirigea vers les champs. Tous les groupes présents sous les chapiteaux, ainsi que quelques individus isolés, firent de même et s’éparpillèrent entre les plantes, s’éloignant loin au milieu des cultures. Ils disparaissaient un par un, alors qu’ils s’allongeaient entre ces organismes tentaculaires, jusqu’au dernier. Les trois Humains se sentirent soudainement seuls sur le sol de cette planète étrangère. Le ciel virait légèrement au mauve.
+— Rentrons au vaisseau, dit finalement Guillaume en pliant la valise du déchiffreur.
+
+
+Bryan se débrouillait en cuisine, Guillaume le savait. Il cuisinait presque aussi bien qu’il pilotait, et il pilotait rudement bien. La soupe qu’il leur avait faite ne pouvait pas être mauvaise. Du bout de ses doigts, Guillaume faisait lentement tourner sur la table le bol encore plein. Il l’appréciait à peine ce soir.
+Avant de s’installer autour de la table à manger du vaisseau, ils avaient repassé avec Julia la configuration du modèle informatique de déchiffrement. Pendant une bonne heure. Et ils n’avaient rien trouvé, ni un paramètre mal ajusté. Quelque chose manquait, c’était certain, mais ils n’avaient pas su voir quoi. Cela lui était déjà arrivé que l’analyse se bloque, mais il avait souvent suffi d’un petit réglage, ou de corriger une bête erreur, pour que ça reparte. Une utilisation exagérée de la polysémie, peut-être ? Une mauvaise distinction des phonèmes ?
+— Est-ce que tu veux du pain ? lui demanda Bryan. Il est frais de ce matin.
+Guillaume mit une bonne seconde à réagir.
+— Euh, oui, merci.
+Julia, qui avait la boule de pain à côté d’elle, y coupa une belle tranche qu’elle tendit à Guillaume. Il la remercia avec un sourire. Il sentait ses yeux fatigués.
+— On a eu une grosse journée, reconnut Julia.
+Guillaume approuva en hochant la tête.
+— Je pense que c’est le moment de regarder un match de handball zéro G, pas vrai ? On a réussi à trouver la fréquence ! dit-elle ravie.
+— Ok, allez-y !
+Ce sport était à la mode. Guillaume ne s’y intéressait pas vraiment, mais c’était une bonne manière de rester un moment en compagnie de ses deux collègues sans avoir à beaucoup parler. Il se tourna vers l’écran accroché au mur et regarda les passes de balles en apesanteur, tout en finissant son bol de soupe. Il ne mit pas longtemps à penser à autre chose.
+— J’augmenterai le seuil de détection des synérèses, finit-il par dire pour lui-même.
+Julia le regarda, faisant mine de froncer les sourcils tout en tapotant une montre imaginaire à son poignet.
+— Ok, oui… Je vais pouvoir y penser demain matin, d’accord ! dit-il en se levant.
+Guillaume s’approcha de l’étagère de la cuisine, y récupéra sa gourde et la remplit au robinet d’eau potable.
+— Bonne nuit à vous.
+— Bonne nuit ! lui répondirent Julia et Bryan.
+Guillaume se rendit dans sa cabine. Il se dévêtit et enfila sa tenue homéostatique. Il plia ses vêtements et les introduit dans le nettoyeur à ultrasons. Il plaça sa gourde au centre de la table de chevet, et se faufila sous les draps. Il sentait que le sommeil n’était pas loin. Son esprit commença à divaguer. Il pensa à la mission, bien sûr. À leur manière de travailler ensemble. Et lui, comment il travaillait ? Son psychologue lui avait expliqué avant de partir. Quel temps pouvait-il faire là-bas ? C’était l’hiver. Il faisait meilleur ici. Il n’y avait pas de saisons sur cette planète. Ces champs bizarres. Ces paysages.
+
+
+Face aux Humains, ils continuaient leur charabia, à tour de rôle, sans pause. Parfois, l’un deux se dandinait, s'équilibrait d’un pied sur l’autre, avant de s’immobiliser à nouveau. Ils étaient vingt-huit individus à se présenter devant eux, chaque jour en début d’après-midi. Même s’ils se ressemblaient tous, Guillaume était convaincu qu’il s’agissait toujours du même groupe. Et si ce n’était pas le cas ? Si ce n’étaient jamais les mêmes interlocuteurs ? Non, ça aussi ils l’avaient déjà testé. Guillaume regarda à nouveau la barre de progression, et soupira. Cela faisait deux heures qu’ils étaient assis devant les Novis et le déchiffreur, et l’analyse continuait à tourner en rond, sans progresser. Avec Julia, ils avaient eu quelques idées, et essayé quelques ajustements, sans succès. Bryan n’était pas venu aujourd’hui, il avait une maintenance à faire sur le train d'atterrissage. Le ciel commençait déjà à changer de couleur.
+— Est-ce que tu as déjà eu un cas où l’analyse n’aboutissait pas ? demanda Julia.
+Guillaume regarda sa collègue. Il crut comprendre qu’elle posait la question pour engager la conversation. Et elle voulait savoir, aussi. Cela faisait trois ans qu’ils travaillaient ensemble, et elle avait beaucoup appris. Elle posait toujours les bonnes questions.
+— Non, jamais, finit-il par répondre. Il y a eu d’autres fois où elle s’était arrêtée, mais on l’avait fait redémarrer facilement. C’est la première fois pour moi qu’elle se bloque de cette manière.
+Julia resta pensive un moment, puis sourit.
+— Rien à voir avec ma première mission avec toi, en tout cas. En trois sessions c’était plié !
+— Oui, les Ravaliens, se souvint Guillaume. Sauf qu’on aurait pu mieux faire pour la détection des intonations… Ils s’étaient plaints auprès du comité que nos traductions étaient trop monocordes.
+— Ils étaient vraiment vexés, c’est vrai. Heureusement que le directeur avait su quoi leur offrir pour les calmer. Des pots de peinture ! Je me demande comment il a pu trouver cette idée.
+— Tu sais que ça a provoqué une révolution esthétique sur leur planète ?
+— Oui, incroyable ! s’exclama Julia.
+Ils sourirent. Julia s’appuya en arrière sur ses bras, s’étira en bombant le torse, puis se relâcha et regarda au loin.
+— Je pensais à un truc, dit-elle au bout d’un moment. Les deux autres équipes avant nous n’ont pas réussi le déchiffrement. C’est un problème, c’est sûr, mais ça ne veut pas forcément dire qu’il faut maintenant qu’on réussisse à tout prix.
+Guillaume lui lança un regard interrogateur.
+— Ça veut peut-être juste dire qu’on ne va pas réussir nous non plus, finit-elle.
+Guillaume ouvrit grand les yeux. Il se rendit compte qu’il n’avait pas pensé à cette possibilité. Ou plutôt, si, il y avait pensé, mais il en avait aussitôt rejeté l’idée.
+— Ça ira. On devrait y arriver, dit-il comme pour se rassurer.
+Julia fit oui de la tête.
+Une nuance de jaune orangé apparaissait à l’horizon. Les Novis s’arrêtèrent de parler, abruptement, comme les fois précédentes. Ils se retournèrent et se dirigèrent tranquillement vers leurs champs.
+
+
+— Ils ne sont vraiment pas farouches, ces Novis ! lança Bryan. Je n’ai jamais vu des aliens aussi peu intimidés par l’Homme. Ils passent à côté de toi sans même te regarder !
+Il posa un plat rempli de nuggets protéiques au milieu de la table, et s’assit pour se joindre au repas. Julia ouvrit grand les yeux à la vue des nuggets, et s’en servit une bonne ration.
+— C’est dû à comment a évolué leur écosystème, répondit Guillaume, il n’y a pas de prédation sur cette planète. C’est vraiment atypique, d’ailleurs. Ils n’ont jamais eu à se méfier de personne. Rien à voir avec ce qu’on est habitué sur Terre par exemple, où tout le monde a peur de se faire manger par tout le monde.
+— Et ils ne s’alimentent que des gaz produits par leurs champs de plantes ? demanda Bryan.
+— Ils s’alimentent quand même d’autres gaz, nuança Julia, mais oui, surtout des gaz qu’expulsent ces organismes. Ce ne sont pas exactement des plantes, en fait. Sur cette planète, dès que le soleil se couche, tous les organismes rejettent les résidus de leur métabolisme sous forme de gaz, et en consomment d’autres. Ils s’alimentent comme ça, entre eux, uniquement en échangeant des gaz.
+— Ok, la planète où tout le monde vit grâce aux pets des autres !
+— C’est ça ! Mais pour nous, n’y pense même pas : si on ouvrait le sas du vaisseau en pleine nuit, on finirait intoxiqués !
+Julia et Bryan rigolèrent.
+Guillaume avait décroché. Il était resté sur l’idée que les Novis ne connaissaient pas la prédation. C’était une piste, forcément, cela devait influencer leur manière de communiquer. De tous les peuples aliens qu’il avait rencontrés, c’était celui qui se préoccupait le moins des étrangers. Ils n’avaient peur de personne. Et pas parce qu’ils étaient en position dominante, juste parce qu’ils n’avaient jamais eu à craindre qui que ce soit. Peut-être que leur communication n’était régie par aucun protocole ? Est-ce qu’ils utilisaient des formules de courtoisie, par exemple ?
+Guillaume secoua la tête. Il aurait bien le temps d’y réfléchir demain matin. Julia et Bryan étaient en train de se raconter les différentes planètes qu’ils avaient chacun visitées, et ce qu’ils avaient trouvé de plus exotique chez leurs habitants. Guillaume aurait aimé se joindre à nouveau à la conversation, mais il se sentait fatigué et avait légèrement mal à la tête. Il se leva, pris sa gourde dans l’étagère, la remplit d’eau, et leur souhaita bonne nuit.
+Une fois dans sa cabine, il enfila sa tenue de repos, plia ses vêtements avant de les introduire dans le nettoyeur à ultrasons, et plaça sa gourde au centre de la table de chevet. Il se coucha. Et continua à penser au déchiffrement. De manière impulsive, il s’en rendit compte. Pourquoi être aussi obsessif ? Quelque chose n’allait pas, il était sur les nerfs. Il respira profondément plusieurs fois, et réussit à retrouver un certain calme. Il y avait quelque chose qui le gênait, oui. Mieux valait ne pas y penser, ressentit-il, et son esprit continua à esquiver toute réflexion. Il resta concentré sur sa respiration, et réussit à s’endormir.
+
+
+Guillaume trouvait que la scène commençait à se répéter : les Novis devant eux, debout, stoïques, l’un d’eux parlait. Le ciel bleu du milieu d’après-midi. Et l’analyse qui coinçait.
+Il avait essayé plusieurs paramétrages depuis le début de la session, rien n'avait marché. Pire, il commençait à penser, à force de tâtonnements sans résultats, qu’il avait déjà trop trafiqué la configuration initiale pour que l’analyse puisse maintenant repartir. Pourquoi était-ce devenu si compliqué ? se demanda-t-il. Travailler avec cet appareil, habituellement agréable et valorisant, était aujourd’hui douloureux et angoissant. Son métier même… qu’est-ce que ça impliquerait s’il n’arrivait pas à finir ce déchiffrement ?
+Julia et Bryan étaient derrière lui, attentifs. Guillaume s’approcha à nouveau du déchiffreur, et commença à modifier une variable, grommela quelque chose dans sa barbe, et en modifia d’autres.
+— Je vais agrandir le spectre d’écoute dans les ultrasons, dit-il. Ils ne semblent pas les utiliser, mais, après tout, peut-être qu’il y a un trou dans leur gamme de fréquences…
+— Ah, la machine peut écouter les ultrasons ? C’est cool, ça. Parce que, perso, j’ai un peu de mal ! plaisanta Bryan. Étonnement, ça m’arrive aussi avec les ultraviolets !
+— Les ultraviolets sont des rayons, ce ne sont pas des sons. Pourquoi tu dis ça ? Ça n’a pas de sens.
+Bryan resta un instant interdit.
+— Évidemment, je sais que c’est différent.
+— Pourquoi parler de quelque chose qui n’a rien à voir, alors ?
+— Hé, je voulais juste faire une blague, se justifia Bryan.
+— Mais ça n’aide pas du tout de raconter des stupidités comme ça !
+Guillaume prit une grande inspiration, pour reprendre de plus belle :
+— Écoutez ! Est-ce qu’il y a quelqu’un d’autre, ici, qui se préoccupe de réussir le déchiffrement ? Est-ce qu’il n’y a que moi à vouloir rester concentré sur cette mission ? Merde, alors ! Je ne suis pas là pour écouter vos âneries. Ou bien vous la fermez, ou bien vous restez au vaisseau !
+Guillaume avait fini en criant. Julia restait immobile, les yeux écarquillés, mais elle réussit à faire signe à Bryan pour l’empêcher de répondre, alors qu’il s’apprêtait à ouvrir la bouche. Guillaume se leva rapidement en secouant la tête, s'éloigna d’une trentaine de mètres, en balança quelques coups de pieds dans la terre poussiéreuse. Il croisa les bras et releva la tête vers le ciel, dos à eux.
+Le Novi continuait à baragouiner, lui et son groupe imperturbables, face à Julia et Bryan.
+Guillaume se tint éloigné cinq bonnes minutes. Julia et Bryan parlaient entre eux à voix basse, et arrêtèrent lorsqu’ils le virent s’approcher. Il avait les yeux rougis.
+— Pardon, j’ai craqué… dit-il. Je n’aurais pas dû crier, je… pardon Bryan.
+Bryan lui fit un hochement de tête.
+— Cette mission ne marche pas, reprit Guillaume. Plus je m’y accroche, plus j’essaie de trouver des explications, et moins ça marche.
+Il s’assit en face de ses collègues, toujours en esquivant leurs regards.
+— Si tu veux, on peut te relever pour aujourd’hui, proposa Julia, comme ça tu pourrais aller te reposer un peu ?
+Guillaume resta impassible, les yeux fixés par terre.
+— Mon boulot, c’est ce que j’arrive à faire de mieux, normalement. Là, c’est une catastrophe. Mais je ne peux pas m’arrêter de penser à cette mission. Le psy m’a dit que c’était naturel que je me focalise sur mes activités préférées. Celles où j’ai une impression de contrôle. Mais c’est le foutoir, là, je ne contrôle plus rien.
+Guillaume jeta un coup d'œil à Julia, conscient qu’il avait commencé à parler. Elle lui sourit en signe de soutien. Il avait une boule dans l'œsophage, il fallait que ça sorte.
+— C’est le psychologue du travail, il m’avait proposé une évaluation. Je ne croyais pas que ça pouvait m’affecter. Lors du bilan, il m’a expliqué comment je fonctionne, le type de cerveau que j’ai. Il y a plein de choses que je ne voulais pas entendre… des choses que j’avais l’impression de contrôler. Tout est revenu en vrac, il n’y avait rien de réglé… C’est toujours aussi compliqué pour moi, il n’y a pas moyen que j’arrive à faire comme les autres.
+L’esprit de Guillaume tournait autour de ces mots, ces mots qu’il avait tant de mal à comprendre, et qui à la fois résumaient tout pour lui.
+— En fait… j’ai des troubles du spectre autistique.
+Au moment où les mots sortirent de sa bouche, ils prirent une certaine consistance, devinrent plus réels. Guillaume les trouva moins terribles, aussi. Il respira.
+Il releva la tête. Julia et Bryan ne semblaient pas choqués, ni surpris. Ils étaient juste là, attentifs, bienveillants même.
+— Ça vous parle peut-être ? demanda Guillaume dépourvu. Je veux dire, vous aviez noté que je pouvais être comme ça ?
+Julia et Bryan sourirent.
+— Oui, un peu, avoua Julia. On te connaît, quoi !
+Guillaume sourit timidement.
+— Je commence, tout juste seulement, à me rendre compte de ce que ça veut dire pour moi. Le plus dur, je crois, c’est la communication. J’aimerais parler plus avec vous, être plus proche de vous. Ok, je suis un peu limité en sujets de discussion, c’est vrai. Mais surtout, il y a plein de fois où je suis à côté de la plaque… Quand vous parlez entre vous, c’est comme si vous arriviez à communiquer par-delà les mots. Vous passez d’un sujet à un autre, alors que moi je cherche encore quel mot utiliser…
+Guillaume pensa qu’il pouvait s’arrêter là, il en avait sans doute assez dit. Il était soulagé. Il avait un peu honte, aussi. Qu’est-ce qu’ils en penseront ? Il regarda Julia, et lui sourit bêtement. Elle lui renvoya son sourire, et posa sa main sur son bras. Mais, d’un coup, elle fronça les sourcils.
+— Attends, qu’est-ce que tu as dit avant ?
+— Je sais pas, qu’est-ce que j’ai dit ? répondit Guillaume.
+— Une manière de communiquer en plus des mots, quelque chose comme ça ?
+Guillaume fit oui de la tête, sans savoir où elle voulait en venir.
+Julia se tourna vers le déchiffreur et pianota rapidement de nouvelles instructions.
+— Ça pourrait être ça ! Lança-t-elle le nez sur l’écran.
+Elle finit de modifier certains paramètres, et appuya pour relancer l’analyse. Rien ne bougea. Guillaume et Bryan s’approchèrent un peu plus de la machine, et tous trois scrutèrent l’écran.
+— Et bien, il n’y a rien qui se passe, constata Bryan.
+Devant eux, le Novi de service continuait son monologue.
+Ils se rapprochèrent encore plus. La jauge ne bougeait pas. Jusqu’à ce qu’une petite colonne, de cinq pixels de haut pour un maigre pixel de large, vint s’ajouter à la barre de progression.
+— Regarde ! dit Guillaume en pointant l’écran.
+— Cinquante-huit pour cent ! Ça avance ! s’exclama Julia.
+L’analyse venait de reprendre, et progressait rapidement maintenant. Guillaume se mit à genoux pour mieux observer l’écran. Julia serra le poing en souriant. En quelques minutes, l’analyse était terminée.
+— C’est allé super vite ! se surprit Bryan.
+Des heures d’enregistrement, pensa Guillaume. Une fois l’analyse reconfigurée, elle avait pu se terminer rapidement. Il respira profondément. C’était terminé, la mission était terminée. Et, le mieux, c’est qu’ils allaient enfin pouvoir parler avec les Novis. Il se tourna vers Julia, curieux.
+— C’était quoi, qu’est-ce que tu as trouvé ?
+Julia leva les sourcils, joueuse. Sans un mot, elle ajouta le fichier de l’analyse au programme d'interprétation, et le lança. Elle alluma les haut-parleurs et déploya le pied du micro de l’interpréteur. Elle se racla la gorge avant de se lancer.
+— Peuple Novi, nous vous saluons. Nous avons enfin réussi à déchiffrer votre langage ! Et, au travers de ce traducteur automatique, nous souhaitons tout d’abord vous remercier de votre accueil sur cette planète.
+Elle fit une courte pause, avant de reprendre en regardant Guillaume.
+— Nous avons une première question : utilisez-vous la télépathie pour communiquer entre vous ?
+Guillaume lui sourit en grand, et hocha fièrement la tête. Ils écoutèrent l’interpréteur retransmettre un son qui ressemblait aux vocalisations des Novis. Le Novi qui parlait s’arrêta. Lui et son groupe, ainsi que les autres groupes et individus à portée de voix, firent face à la machine et se mirent à sautiller mollement pendant quelques secondes. Julia, Bryan et Guillaume les regardèrent avec des yeux ronds, c’était la première fois qu’ils semblaient exprimer quelque chose. Finalement, un Novi prit la parole, et l’interpréteur leur traduit :
+— Grosse nouvelle ! Nous espérons large de votre technologie de traduction, pour la coopération et l’échange de savoirs entre nos deux peuples. Et, oui, nous manipulons la télépathie de club : les individus d’un club sont connectés et partagent les mêmes pensées et raisonnements.
+ Guillaume sourit, la traduction n'était pas mauvaise du tout. Des êtres télépathes, c’était donc ça ! Il avait cependant vu juste pour une chose : ils n’employaient pas beaucoup de mots de courtoisie.
+Julia se rapprocha rapidement du micro.
+— Merci pour votre réponse. Ce concept de télépathie est fascinant pour nous. Vous utilisez tout de même le langage oral, est-ce que ça veut dire que vous n’êtes pas toujours connectés par télépathie ?
+Après un passage dans la langue des Novis, l’interpréteur répondit.
+— Les membres d’un club restent clubés ensemble et connectés longuement. Il faut des affinités et des raisonnements similaires pour que fonctionne la connexion. Certains gens n’arrivent malheureusement pas à se connecter à un club, alors nous utilisons la voix verbale avec eux.
+Le Novi qui venait de parler, dit quelque chose en plus en se tournant vers l’esplanade où s'étaient agglutinés nombre de ses congénères. À ses mots, une dizaine d’individus isolés, séparés des groupes, levèrent la main pour se signaler.
+Guillaume se fixa sur celui qui était le plus proche de lui. Sans réfléchir, il leva la main à son tour, comme pour le saluer. La figure du Novi restait impénétrable, mais Guillaume en était sûr : le Novi lui souriait.
+
+
+
+
+
+
+
+
+
+
+
