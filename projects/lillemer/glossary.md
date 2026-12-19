@@ -128,7 +128,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | contrôler / maîtriser (la nature) | controlar / dominar | ✅ | translate | §2.15, §3.2, §3.3. Theme words: keep *controlar* fixed. |
 | (l'eau) monte / ne monte plus | (l'aigua) puja / ja no puja | ✅ | translate | « tant que l'eau monterait » §2.1 ↔ « si l'eau ne monte plus » §10.12; also §2.4, §8.8, §10.7. Echo set-up/pay-off: always *pujar*. Also « la montée des eaux » §3.2 → *la pujada de les aigües*. |
-| finit-il par dire | va acabar dient | ✅ | translate | §3.10, §8.6. |
+| finit-il par dire | §3.10 *va acabar dient*; §8.6 *va dir per fi* | ✅ | per case | Case by case (`style.md` rule 3). §3.10 « C'est vrai, finit-il par dire. »: conceding after reflection → *va acabar dient*. §8.6 « C'est là, finit-il par dire, où nous nous étions réfugiés. »: words that come after a silence → *—És aquí —va dir per fi— on ens havíem refugiat.* Avoid *va aconseguir dir*: it belongs to « il réussit à dire » §5.15. |
 | inondation (l') | la inundació | ✅ | translate | « lors de l'inondation » §2.6; « la nuit de l'inondation » §5.10. The name of the event: always *la inundació*. |
 | (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §10.16. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
