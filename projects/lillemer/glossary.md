@@ -68,6 +68,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | marée haute / basse | marea alta / baixa | ✅ | translate | §2.8, §2.9, §5.1. |
 | la plus grosse marée de l'année | la marea més gran de l'any | ✅ | translate | §5.1. |
 | mer (la) | el mar (narration) / la mar (character voice) | ✅ | per case | Translator's decision (`catalan-rules.md`, narration vs character voice). Narration: « La mer, ridée de vaguelettes » §1.6, « la mer se refermait » §1.10 → *el mar*. Simon's or Nellie's speech and thoughts → *la mar*: « combien de fois pourrait-il encore aller en mer ? » §1.6 → *sortir a la mar*. |
+| niveau de la mer | nivell del mar | ✅ | translate | « on était déjà sous le niveau de la mer » §2.15 (Simon's speech). Translator's decision: fixed term, kept even in character voice (not *nivell de la mar*). |
 | niveau de l'eau | nivell de l'aigua | ✅ | translate | §10.4, §10.5, §10.7. Use the same wording each time. |
 | pleine mer | plenamar | ✅ | translate | « au moment de la pleine mer » §7.2. |
 | sédiments | sediments | ✅ | translate | §1.10. |
@@ -81,10 +82,12 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | clocher | campanar | ✅ | translate | §5.2. |
 | colombier | colomar | ✅ | translate | §5.3, §8.1, §8.16, §10.16. Key place: always *colomar*. |
 | digues (surélevées) | dics (recrescuts / aixecats) | ✅ | translate | « Je travaillais sur les digues » §2.12; « monter ces digues » §2.15; §2.19. Recurrent: always *dics*. |
+| digues : surélever / monter | aixecar | 🟡 | translate | « Elles avaient été surélevées » §2.12 → *Ja els havien aixecat*; « monter ces digues » §2.15 → *aixecar aquests dics*. Same verb both times. |
 | église | església | ✅ | translate | §5.2, §7.3. |
 | linteau | llinda | ✅ | translate | « sous le profond linteau » §8.1. |
 | mairie (ancienne) | (antic) ajuntament | ✅ | translate | §5.2. |
 | niches | forats | ✅ | translate | « les innombrables niches » §8.2 (nesting holes). Translator's decision. Not *nínxols* (cemetery connotation). |
+| pans de murs | trossos de parets | ✅ | translate | « Des pans de murs. » §2.9. Translator's decision (not *panys de paret*). |
 | schiste (noir) | pissarra (negra) | ✅ | translate | « en schiste noir » §5.3. Translator's decision. |
 
 ### Near-future and survey technology
@@ -93,6 +96,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | biper | fer bip | ✅ | translate | « La valise se mit brusquement à biper » §7.4. |
 | cartographier (la ligne de côte) | cartografiar (la línia de costa) | ✅ | translate | §2.1. |
+| cligner de l'œil dans tous les sens | parpellejar cap aquí i cap allà | 🟡 | translate | §2.3 (young people using connected lenses). |
 | drone | dron | ✅ | translate | §7.4, §7.8. |
 | lentille (connectée) | lent (connectada) | ✅ | calque | « ta lentille » §2.2; « leur lentille connectée » §2.3. Matter-of-fact, no explanation. |
 | matériaux éco-sourcés | materials ecoprocedents | ✅ | calque | §1.4. FR neologism; coined Catalan form. Translator's decision. |
@@ -131,7 +135,9 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
+| abri (à l') | a recer | 🟡 | translate | « On pensait qu'on serait à l'abri » §2.15 (Simon's speech). |
 | contrôler / maîtriser (la nature) | controlar / dominar | ✅ | translate | §2.15, §3.2, §3.3. Theme words: keep *controlar* fixed. |
+| drame | tragèdia | 🟡 | translate | « du drame qui avait eu lieu ici » §2.9. Not *drama* (calque here). |
 | (l'eau) monte / ne monte plus | (l'aigua) puja / ja no puja | ✅ | translate | « tant que l'eau monterait » §2.1 ↔ « si l'eau ne monte plus » §10.12; also §2.4, §8.8, §10.7. Echo set-up/pay-off: always *pujar*. Also « la montée des eaux » §3.2 → *la pujada de les aigües*. |
 | finit-il par dire | §3.10 *va acabar dient*; §8.6 *va dir per fi* | ✅ | per case | Case by case (`style.md` rule 3). §3.10 « C'est vrai, finit-il par dire. »: conceding after reflection → *va acabar dient*. §8.6 « C'est là, finit-il par dire, où nous nous étions réfugiés. »: words that come after a silence → *—És aquí —va dir per fi— on ens havíem refugiat.* Avoid *va aconseguir dir*: it belongs to « il réussit à dire » §5.15. |
 | inondation (l') | la inundació | ✅ | translate | « lors de l'inondation » §2.6; « la nuit de l'inondation » §5.10. The name of the event: always *la inundació*. |
