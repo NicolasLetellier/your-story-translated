@@ -24,6 +24,7 @@ Order: `/author-profile` (once, and when works are added) → `/brief <project>`
 ## Principles
 
 - Never modify files in `source/` or `works/`.
+- Git: commit only when the user explicitly asks. When they approve a translated chunk, propose a commit and wait. Ask about commits separately from questions about the text, and never commit glossary or status changes unasked.
 - Text files only: `source/` and `works/` hold UTF-8 `.txt` or `.md`. Convert anything else (RTF, DOCX, ODT…) on arrival — e.g. `textutil -convert txt -encoding UTF-8 <file>` — check the result is complete, then delete the original only with the user's OK.
 - Precedence: `glossary.md` > `brief.md` > `style.md`; `catalan-rules.md` applies throughout unless a brief records an exception.
 - No added verbosity: do not expand, explain, or embellish what the original doesn't.
