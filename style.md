@@ -66,10 +66,10 @@ Author-specific only; general Catalan rules are in `catalan-rules.md`. Rules 5�
 
 1. **Keep the sentence shape**: keep comma splices, short fragments and inner-voice questions. Don't merge sentences, add connectors or smooth the rhythm.
 2. **Don't intensify emotion**: breath, sighs and gestures stay as they are; no added adverbs or explanations.
-3. **Speech verbs**: keep the expressive speech verb (« s'étonna » → «es va estranyar»), never flatten it to «va dir». Keep recurring tags like « finit-il par dire » as one fixed formula.
+3. **Speech verbs**: keep the expressive speech verb (« s'étonna » → «es va estranyar»), never flatten it to «va dir». Recurring tags like « finit-il par dire » must be translated depending on the case.
 4. **Same words for echoes**: deliberate repetitions, gag triggers and set-ups/pay-offs get one rendering each, fixed in the glossary. A gag trigger word must not appear anywhere else in the translation.
 5. **Deliberately odd speech**: match its degree of oddity. Broken stays broken (never correct it); deadpan-literal stays fluent and flat.
 6. **Descriptive labels**: keep the comic comparisons, and keep shifting labels shifting (don't unify them).
 7. **Invented names**: invented proper nouns (people, species, places) keep their form; invented institutions are translated with capitals kept, recorded in the glossary.
-8. **Colloquial habits**: « Ok » stays «Ok»; « de comment » → «de com»; keep the narrator's « nous ».
+8. **Colloquial habits**: « Ok » is decided case by case: keep «Ok» where it sounds natural in Catalan, otherwise use the fitting Catalan word («D'acord», «Endavant»…); if «Ok» is kept, use one consistent spelling, and record the choices in the project glossary. « de comment » → «de com»; keep the narrator's « nous ».
 9. **Source slips**: translate what was meant; don't reproduce typos or grammatical slips (e.g. « pris » for « prit », « La flegme » for « la flemme »). « Et bien » (a habit in both works) = « Eh bien ».
