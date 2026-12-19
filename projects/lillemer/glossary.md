@@ -42,6 +42,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | affaler (la grand-voile) | arriar (la vela major) | ✅ | translate | « Nellie avait affalé la grand-voile » §5.4 *(Termcat)*. |
 | barre (être à la) | timó (ser al timó) | ✅ | translate | « Elle était à la barre » §2.1. |
+| bateau | vaixell | ✅ | translate | « Le bateau, de juste taille… » §1.2; « un bateau stable » §1.4. Generic word; « voilier » stays *veler*. |
 | cockpit | bany | ✅ | translate | « dans un coin du cockpit » §1.4; §10.16. *Bany* is the Catalan nautical term for a sailing boat's cockpit *(Termcat)*. |
 | coque | buc | ✅ | translate | « le long de la coque » §4.2. |
 | dériveur (grand) | bot d'orsa (gran) | ✅ | translate | « de juste taille entre un grand dériveur et un petit voilier » §1.2 *(Termcat)*. |
@@ -60,9 +61,13 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
 | grandes marées | marees vives | ✅ | translate | « à marée basse, lors des grandes marées » §2.9 *(Termcat)*. Not *grans marees*. |
+| bariolée (se) de | tacar-se de | ✅ | translate | « se bariolait de bleu foncé, vert émeraude et gris brillant » §1.10. |
+| eau trouble | aigua tèrbola | ✅ | translate | « cette eau trouble » §1.10. |
+| englué(es) (de vase) | enfangat (narration) / empastifat (character voice) | ✅ | per case | « les ruines engluées de vase » §1.10 (narration) → *enfangades*. Translator's decision (`catalan-rules.md`, narration vs character voice). |
 | marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
 | marée haute / basse | marea alta / baixa | ✅ | translate | §2.8, §2.9, §5.1. |
 | la plus grosse marée de l'année | la marea més gran de l'any | ✅ | translate | §5.1. |
+| mer (la) | el mar (narration) / la mar (character voice) | ✅ | per case | Translator's decision (`catalan-rules.md`, narration vs character voice). Narration: « La mer, ridée de vaguelettes » §1.6, « la mer se refermait » §1.10 → *el mar*. Simon's or Nellie's speech and thoughts → *la mar*: « combien de fois pourrait-il encore aller en mer ? » §1.6 → *sortir a la mar*. |
 | niveau de l'eau | nivell de l'aigua | ✅ | translate | §10.4, §10.5, §10.7. Use the same wording each time. |
 | pleine mer | plenamar | ✅ | translate | « au moment de la pleine mer » §7.2. |
 | sédiments | sediments | ✅ | translate | §1.10. |
@@ -134,6 +139,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
 | s'adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15. Same verb each time. |
 | se dit Simon / se dit-il | va pensar (Simon) | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §10.18. Recurrent inner-voice tag; *va pensar* is more natural than *es va dir*. Use it consistently. |
+| scintiller / scintillant | espurnejar / espurnejant | ✅ | translate | « se mit à scintiller » §1.6; « bleue scintillante » §9.1. |
 | survivre / survécu | sobreviure / sobreviscut | ✅ | translate | §2.20, §3.7, §3.8. |
 
 ### Speech verbs

@@ -15,6 +15,7 @@ Binding language decisions for all translations into Catalan. Author-specific st
 
 - Natural Catalan in narration and dialogue: no calques from French, no Castilianisms.
 - Colloquial French → colloquial Catalan of the same level (including crudeness), not a softened or literary version.
+- **Narration vs character voice**: the narrator is neutral, so narration uses neutral, standard wording; dialogue and the characters' thoughts (free indirect discourse, inner questions) use the character's own voice and idiom. In close focalisation, decide sentence by sentence. Example: «la mer» → *el mar* in narration, *la mar* in a seafaring character's voice; «englué de vase» → *enfangat* in narration, *empastifat* in a character's voice. Record such pairs in the project glossary.
 
 ## Dialogue
 
