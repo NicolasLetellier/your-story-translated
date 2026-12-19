@@ -13,9 +13,13 @@ projects/<project>/
   source/        original French text to translate (read-only)
   brief.md       story context for this book — /brief
   glossary.md    term decisions for this book — /glossary
+  chunks/        NN.fr.txt (~4000-char source chunks), NN.ca.txt (their translation) — /translate
+  translation/   assembled Catalan text
+scripts/chunks.py  split / status / assemble chunks
+.claude/agents/translator.md  one-chunk translator (reads only rules, style, brief, glossary)
 ```
 
-Order: `/author-profile` (once, and when works are added) → `/brief <project>` → `/glossary <project>` → translation.
+Order: `/author-profile` (once, and when works are added) → `/brief <project>` → `/glossary <project>` → `/translate <project>` (one chunk per call).
 
 ## Principles
 
