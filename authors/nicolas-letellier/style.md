@@ -58,7 +58,7 @@ Works analysed:
 
 ## Catalan precedents
 
-None yet (`works/ca/` is empty).
+None yet (`reference-works/catalan/` is empty).
 
 ## Translation implications
 

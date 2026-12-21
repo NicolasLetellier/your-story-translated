@@ -1,6 +1,6 @@
 # Brief — lillemer
 
-Source: `source/Lillemer.txt`. Locations are cited as **§s.p** = section *s* (blocks separated by blank lines; 10 sections), paragraph *p*.
+Source: `source/Lillemer.txt` (French). Target-specific decisions are in each target folder's `brief.md` (e.g. `catalan/brief.md`). Locations are cited as **§s.p** = section *s* (blocks separated by blank lines; 10 sections), paragraph *p*.
 
 ## Overview
 
@@ -46,16 +46,16 @@ Source: `source/Lillemer.txt`. Locations are cited as **§s.p** = section *s* (b
 
 ## Characters & register
 
-| Character | Role | Register / idiolect | Address (FR → CA) |
+| Character | Role | Register / idiolect | Address (in the source) |
 |---|---|---|---|
-| **Simon** | Protagonist, focal character; around 92 (32 at the flood, 60+ years ago). Former dike worker, survivor. | Plain, gruff, short sentences; mild colloquialisms: « ce serait pas mal » (dropped *ne*, §4.9), « un gars du coin », « ce bout de caillou » (§8.10–8.12). Uses « on » for his generation (« On pensait qu'on serait à l'abri », §2.15). Dislikes « Pépé ». | To Nellie: **tu** (*tu*). To her generation: **vosaltres** (« Vous avez tellement modifié… », §3.5). |
-| **Nellie** | Granddaughter, nearly 34; maps the coastline. Competent and cautious. | Relaxed young colloquial: « un truc », « plein de trucs » (§9.9, §10.2), « faire coucou » (§7.7), « à prendre avec des pincettes » (§10.4); precise when technical (§7.2, §10.4, §10.7). Ironic, affectionate. | To Simon: **tu** (*tu*), including « Pépé ». To the survivors: « vous restiez tous ensemble » → **vosaltres** (§8.9). |
+| **Simon** | Protagonist, focal character; around 92 (32 at the flood, 60+ years ago). Former dike worker, survivor. | Plain, gruff, short sentences; mild colloquialisms: « ce serait pas mal » (dropped *ne*, §4.9), « un gars du coin », « ce bout de caillou » (§8.10–8.12). Uses « on » for his generation (« On pensait qu'on serait à l'abri », §2.15). Dislikes « Pépé ». | To Nellie: **tu**. To her generation: plural **vous** (« Vous avez tellement modifié… », §3.5). |
+| **Nellie** | Granddaughter, nearly 34; maps the coastline. Competent and cautious. | Relaxed young colloquial: « un truc », « plein de trucs » (§9.9, §10.2), « faire coucou » (§7.7), « à prendre avec des pincettes » (§10.4); precise when technical (§7.2, §10.4, §10.7). Ironic, affectionate. | To Simon: **tu**, including « Pépé ». To the survivors: plural **vous**, « vous restiez tous ensemble » (§8.9). |
 | **The grandmother** | Never present and never named; died in the flood. | Only « Sa grand-mère. » (§2.17), §6.1, and the photo (§10.18–10.19, by implication only). | — |
 | Minor: « un gars du coin », the rescuers | Reported only. | — | — |
 
-**Address (decided by the translator):** **tu ↔ tu** throughout. Nothing in the story changes their form of address.
+Nothing in the story changes their form of address.
 
-**Kinship words:** « grand-père » → *avi*, « petite-fille » → *néta*, « grand-mère » → *àvia*. « Pépé » (§9.14–9.15) → ***iaiet*** (decided by the translator): a familiar, affectionate diminutive that sounds childish or "old man" to Simon, distinct from neutral *avi*. Use it only for « Pépé »; « grand-père » stays *avi*.
+**Kinship words:** « grand-père », « petite-fille », « grand-mère » are neutral. « Pépé » (§9.14–9.15) is a familiar, affectionate word that sounds childish or "old man" to Simon, distinct from neutral « grand-père »: keep the two apart in every target language.
 
 ## Style
 
@@ -67,9 +67,9 @@ Source: `source/Lillemer.txt`. Locations are cited as **§s.p** = section *s* (b
 - **Landscape and sensory description** carries more weight than in the author's other works: colours of the sea (« se bariolait de bleu foncé, vert émeraude et gris brillant », §2.1), light, sounds (« De petits coquillages craquèrent sous ses pieds », §1.2), touch and smell in the dovecote (« pierres rêches », « odeur d'humus », §8.1–8.2). Keep this vocabulary concrete and at the same level, without making it lyrical.
 - **Spoken past narration**: two long monologues (§5.12, §8.6–8.12) in very short sentences, which work as breath units. Keep the cuts; don't link them up.
 - **Withholding**: the key facts are given by omission or late reveal. They include the grandmother (§2.17 → §6.1 → §10.18), Nellie as granddaughter (only from §9.3; before that, « la jeune femme », §1.3), and whom the photo shows (never said).
-- **Recurring motifs, each with one fixed Catalan rendering** (record them in the glossary):
+- **Recurring motifs, each with one fixed rendering in each target language** (record them in the target glossary):
   - « prêt » / readiness: « Était-il prêt ? » ×2 (§1.1), « Tu es prêt ? » (§1.8), plus the related « En serait-il capable ? » (§10.19).
-  - « l'eau monte / monterait / ne monte plus »: « tant que l'eau monterait, elle n'arrêterait pas » (§2.1) is paid off in « si l'eau ne monte plus, qu'est-ce que tu vas faire, toi ? » (§10.12). Use the same verb (*pujar*) throughout.
+  - « l'eau monte / monterait / ne monte plus »: « tant que l'eau monterait, elle n'arrêterait pas » (§2.1) is paid off in « si l'eau ne monte plus, qu'est-ce que tu vas faire, toi ? » (§10.12). Use the same verb throughout.
   - « s'adapter »: §3.5, §3.8, §10.15 (« Elle saurait s'adapter. »).
   - « survivre / survécu »: §2.20, §3.7, §3.8.
   - « contrôler (la nature) / maîtriser »: §2.15, §3.2–3.3.
@@ -79,26 +79,22 @@ Source: `source/Lillemer.txt`. Locations are cited as **§s.p** = section *s* (b
 ## Cultural & intertextual load
 
 - **Lillemer**: proper name of the place (village / hill / islet). Keep it unchanged. No region is named in the text, so add none.
-- **« Pépé »**: affectionate, slightly childish or old-fashioned word for grandpa that Simon dislikes. Rendered as *iaiet* (translator's decision; see Characters & register).
-- **Idioms**: « à prendre avec des pincettes » (§10.4) → keep the image if Catalan has it (*agafar amb pinces*); « faire coucou » (§7.7) → a natural playful equivalent of waving at the drone; « assise en tailleur » (§8.1) → plain Catalan posture phrase; « un gars du coin » (§8.10) → colloquial. **Adapt** each to a natural Catalan equivalent, not a calque.
-- **Coastal / nautical vocabulary** (« dériveur », « grand-voile », « hisser », « affaler », « étrave », « coque », « barre », « cockpit », « pointe avant », « grève », « houle », « marée d'équinoxe », « grandes marées », « pleine mer », « vedette ») → use the precise Catalan nautical terms (Termcat); glossary.
+- **« Pépé »**: affectionate, slightly childish or old-fashioned word for grandpa that Simon dislikes (see Characters & register).
+- **Idioms**: « à prendre avec des pincettes » (§10.4) → keep the image if the target language has it; « faire coucou » (§7.7) → a natural playful equivalent of waving at the drone; « assise en tailleur » (§8.1) → plain posture phrase; « un gars du coin » (§8.10) → colloquial. **Adapt** each to a natural target-language equivalent, not a calque.
+- **Coastal / nautical vocabulary** (« dériveur », « grand-voile », « hisser », « affaler », « étrave », « coque », « barre », « cockpit », « pointe avant », « grève », « houle », « marée d'équinoxe », « grandes marées », « pleine mer », « vedette ») → use the precise nautical terms of the target language; glossary.
 - **Built heritage**: « colombier » (circular, schist, nesting niches), « linteau », « niches », « clocher », « mairie », « digues surélevées », « le marais » → precise terms; glossary.
 - **Near-future / technical terms**: « lentille (connectée) », « matériaux éco-sourcés » (neologism), « satellites de localisation », « vol stationnaire », « scanner », « modélisation », « relevés », « topographie » → keep them as transparent and matter-of-fact as in French, and coin a term where needed (glossary).
 - No intertextual references.
 
 ## Translation risks
 
-1. **Tense in spoken past (§5.12, §8.6–8.12, §2.12–2.15)**: French passé composé for a 60-year-old event → Catalan **periphrastic perfect** (*em vaig despertar*, *alguns van començar a*), not the perfet. The perfet is right only for life-so-far: « Je ne l'ai pas raconté souvent » (§5.16), « est-ce que j'ai été un bon grand-père » (§9.3), « tu as été un bon grand-père » (§9.7), « J'ai déjà bien voyagé » (§9.12), « nous n'avons plus d'augmentation » (§10.4).
-2. **Revealing too early**: Nellie must stay « la jeune femme » / Nellie until §9.3. Don't render anything before that as *la néta*, and don't let *tu* forms or tone suggest kinship more than the French does.
-3. **The photo ambiguity (§10.18–10.19)**: « elle paraissait presque sourire », « Elle était avec lui », « Cela faisait longtemps qu'elle le lui réclamait ». The French *elle* covers both the photo and the grandmother. *La foto* is feminine in Catalan too: use a null subject (avoid an explicit *ella*) so the ambiguity survives, and never name the grandmother.
+1. **Tense in spoken past**: the French passé composé covers both the 60-year-old event (§5.12, §8.6–8.12, §2.12–2.15) and life-so-far: « Je ne l'ai pas raconté souvent » (§5.16), « est-ce que j'ai été un bon grand-père » (§9.3), « tu as été un bon grand-père » (§9.7), « J'ai déjà bien voyagé » (§9.12), « nous n'avons plus d'augmentation » (§10.4). A target language that distinguishes the two must choose per case.
+2. **Revealing too early**: Nellie must stay « la jeune femme » / Nellie until §9.3. Don't render anything before that as "granddaughter", and don't let forms of address or tone suggest kinship more than the French does.
+3. **The photo ambiguity (§10.18–10.19)**: « elle paraissait presque sourire », « Elle était avec lui », « Cela faisait longtemps qu'elle le lui réclamait ». The French *elle* covers both the photo and the grandmother. Keep the ambiguity wherever the target language allows it, and never name the grandmother.
 4. **§2.16–2.20 and §6.1**: the fragments and the isolated section. Keep the one-sentence paragraphs and the section break. Don't add connectors or emotion words.
-5. **§2.12**: the whole paragraph is Simon's spoken line (confirmed by the author), including « Elles avaient été surélevées une fois, déjà, quinze ans plus tôt. Avec ce qu'on avait ajouté, en théorie, on était tranquilles pour quinze ans de plus. » Translate it all as his speech, in his spoken register, with natural Catalan dialogue tenses, not as narration. Keep it as one paragraph and one dialogue line.
-6. **Generic « on »** (narration §2.8, Simon's speech §2.15, §8.8): no *hom*. Use impersonal constructions or *un / la gent / nosaltres* as the context requires, keeping Simon's « on = we » for his generation.
-7. **« Ok » / « OK »** (§9.15 « Ok », §10.3 « OK »): decide each case separately by what sounds most natural in Catalan (as in `style.md` rule 8). *Ok* is acceptable in Catalan and may be kept; alternatives such as *D'acord* (§9.15 « Ok, mais ne m'appelle pas comme ça ») or *Endavant* / *Digues* (§10.3 « OK, l'encouragea Simon », an encouragement to go on) are options, not defaults. If *Ok* is kept, write it in one consistent form. Record each choice in the glossary.
+5. **§2.12**: the whole paragraph is Simon's spoken line (confirmed by the author), including « Elles avaient été surélevées une fois, déjà, quinze ans plus tôt. Avec ce qu'on avait ajouté, en théorie, on était tranquilles pour quinze ans de plus. » Translate it all as his speech, in his spoken register, with natural dialogue tenses, not as narration. Keep it as one paragraph and one dialogue line.
+6. **Generic « on »** (narration §2.8, Simon's speech §2.15, §8.8): use whatever the context requires, keeping Simon's « on = we » for his generation.
+7. **« Ok » / « OK »** (§9.15 « Ok, mais ne m'appelle pas comme ça », §10.3 « OK, l'encouragea Simon », an encouragement to go on): decide each case separately (as in `style.md` rule 8). Record each choice in the target glossary.
 8. **Understated emotion**: « il pleura, presque sans bruit » (§5.13), « Elle se sécha aussi une larme » (§5.14), « s'autorisa un sourire » (§10.8) must not be inflated.
-9. **The gentle reversal at §10.12–10.14**: « qu'est-ce que tu vas faire, toi ? » relies on the exact echo of §2.1 (*pujar*) and on « toi » at the end for stress. Keep both.
+9. **The gentle reversal at §10.12–10.14**: « qu'est-ce que tu vas faire, toi ? » relies on the exact echo of §2.1 (« monter ») and on « toi » at the end for stress. Keep both.
 10. **Final paragraph (§10.20)**: « alla se perdre entre les vagues ». Short, concrete, no added finality.
-
-## Exceptions to catalan-rules
-
-None needed.

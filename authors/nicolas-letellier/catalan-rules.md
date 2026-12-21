@@ -1,0 +1,34 @@
+# Catalan rules
+
+Binding language decisions for all of this author's translations into Catalan. Author-specific style lives in `style.md`; book-specific decisions in each project's `catalan/brief.md` and `catalan/glossary.md`. When a project needs an exception, record it in its `catalan/brief.md`.
+
+Sections headed "— from French" apply when the source is French; add a "— from <language>" section when another source language needs its own mappings.
+
+## Standard
+
+- Standard central Catalan, IEC norms (DIEC2, GIEC).
+
+## Verb tenses — from French
+
+- Narrative past (French passé simple): periphrastic perfect, *va + infinitive* («va dir», «va sospirar»). Do not use the literary simple past («digué»).
+- French imparfait → imperfet.
+
+## Register & idiom
+
+- Natural Catalan in narration and dialogue: no calques from the source language, no Castilianisms.
+- Colloquial source → colloquial Catalan of the same level (including crudeness), not a softened or literary version.
+- **Narration vs character voice**: the narrator is neutral, so narration uses neutral, standard wording; dialogue and the characters' thoughts (free indirect discourse, inner questions) use the character's own voice and idiom. In close focalisation, decide sentence by sentence. Example: «la mer» → *el mar* in narration, *la mar* in a seafaring character's voice; «englué de vase» → *enfangat* in narration, *empastifat* in a character's voice. Record such pairs in the project glossary.
+
+## Dialogue
+
+- Em-dash (—) for dialogue lines, with short speech tags, whatever convention the source uses.
+- Quoted words or phrases inside a sentence: guillemets « » (IEC preferred quotation marks), whatever marks the source uses.
+- Forms of address (*tu* / *vostè* / *vós*, plural *vosaltres*): decided per relationship in each project's `brief.md`.
+
+## Terminology
+
+Order of sources for a term:
+1. Catalan precedents in `reference-works/catalan/` and `style.md` (terms shared with other works).
+2. Termcat, then DIEC2.
+3. Existing Catalan translations of real references (books, films, institutions).
+4. Invented terms: coin a Catalan form as transparent as the source one, and record it in the glossary.
