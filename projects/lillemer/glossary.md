@@ -24,7 +24,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
-| baie (le fond de la) | badia (el fons de la) | ✅ | translate | « aussi loin dans le fond de la baie » §4.7. |
+| baie (le fond de la) | badia (el fons de la) | ✅ | translate | Default rendering. Exception at §4.7: « aussi loin dans le fond de la baie » → *tan endins de la badia* (translator's decision). |
 | butte | turó / monticle | ✅ | translate | « la butte était en sable » §8.10. Different word from *colline* in FR; keep a different one in CA (*monticle*). |
 | colline | turó | ✅ | translate | « juste le haut de la colline » §5.1; « L'endroit le plus haut de la colline » §8.7. |
 | côte | costa | ✅ | translate | « Simon chercha la côte » §9.2; « ligne de côte » §2.1. |
@@ -51,10 +51,18 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §10.16. |
 | hisser | hissar | ✅ | translate | §1.7, §10.16. Check DIEC2 spelling (*hissar* / *issar*). |
 | houle | mar de fons | ✅ | translate | « il n'y avait pas de houle » §1.6. |
+| mollir (le vent) | amainar (el vent) | ✅ | translate | « Le vent avait molli » §3.1 → *El vent havia amainat*. |
 | pointe avant | proa | ✅ | translate | « Nellie descendit par la pointe avant » §5.4. |
 | vaguelettes | onetes | ✅ | translate | « ridée de vaguelettes » §1.6. |
 | vedette (grande, rouge) | llanxa | ✅ | translate | « Une grande vedette rouge » §8.12 (rescue boat). |
 | voilier | veler | ✅ | translate | §1.2 and throughout. Recurrent: keep *veler* (with *vaixell* / *barca* where FR says « bateau » / « embarcation »). |
+
+### Wildlife
+
+| FR | CA | Status | Strategy | Notes (first occurrence, context) |
+|----|----|--------|----------|-----------------------------------|
+| aileron (de dauphin) | aleta | ✅ | translate | §4.4. |
+| dauphin | dofí | ✅ | translate | §4.1 onwards. |
 
 ### Tides and water
 
@@ -154,6 +162,7 @@ Expressive tags are kept, never flattened to *va dir* (`style.md` rule 3).
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
+| acquiesça | va assentir | ✅ | translate | §3.4. |
 | commenta | va comentar | ✅ | translate | §7.2. |
 | comprit | va entendre | ✅ | translate | « comprit Nellie » §8.7. |
 | grogna | va remugar | ✅ | translate | §1.9. |
@@ -162,5 +171,6 @@ Expressive tags are kept, never flattened to *va dir* (`style.md` rule 3).
 | le taquina | el va picar | ✅ | adapt | « On y va, Pépé ? le taquina Nellie » §9.14. Translator's decision. Affectionate teasing (DIEC2 *picar*, to provoke). |
 | plaisanta | va bromejar | ✅ | translate | §7.7. |
 | remarqua | va observar | ✅ | translate | §2.13, §9.1. |
+| reprit | va continuar | ✅ | translate | « Simon reprit : » §3.4 → *Simon va continuar:*. |
 | s'écria | va exclamar | ✅ | translate | §4.1. |
 | s'enthousiasma | es va entusiasmar | ✅ | translate | §4.5. |
