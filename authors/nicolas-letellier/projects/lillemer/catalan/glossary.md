@@ -29,10 +29,10 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | colline | turó | ✅ | translate | « juste le haut de la colline » §5.1; « L'endroit le plus haut de la colline » §8.7. |
 | côte | costa | ✅ | translate | « Simon chercha la côte » §9.2; « ligne de côte » §2.1. |
 | Europe du Nord | Europa del Nord | ✅ | translate | §10.4. |
-| îlot | illot | ✅ | translate | §5.1, §5.3, §10.16. |
+| îlot | illot | ✅ | translate | §5.1, §5.3, §11.1. |
 | Lillemer | Lillemer | ✅ | keep | §2.4. Name of the drowned village / hill / islet. No region is named in the source; add none. |
 | marais (le) | els aiguamolls | ✅ | translate | « On continuait à vivre dans le marais » §2.15. Translator's decision. |
-| rive / berge / bord / grève | riba / vora / platja | ✅ | translate | *grève* §1.2 (shore where the boat is beached) → *platja*; *berge* §5.4, *rive* §5.2, §5.9, §9.1, §10.16 → *riba*; « le bord de l'eau » §1.2 → *la vora de l'aigua*. Keep FR's variation, don't unify. |
+| rive / berge / bord / grève | riba / vora / platja | ✅ | translate | *grève* §1.2 (shore where the boat is beached) → *platja*; *berge* §5.4, *rive* §5.2, §5.9, §9.1, §11.1 → *riba*; « le bord de l'eau » §1.2 → *la vora de l'aigua*. Keep FR's variation, don't unify. |
 
 ## Setting & technical
 
@@ -41,22 +41,22 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
 | affaler (la grand-voile) | arriar (la vela major) | ✅ | translate | « Nellie avait affalé la grand-voile » §5.4 *(Termcat)*. |
-| balancer (se) (le bateau) | balancejar-se | ✅ | translate | « se mit à se balancer sur l'eau » §10.16. |
+| balancer (se) (le bateau) | balancejar-se | ✅ | translate | « se mit à se balancer sur l'eau » §11.1. |
 | barre (être à la) | timó (ser al timó) | ✅ | translate | « Elle était à la barre » §2.1. |
 | bateau | vaixell | ✅ | translate | « Le bateau, de juste taille… » §1.2; « un bateau stable » §1.4. Generic word; « voilier » stays *veler*. |
-| cockpit | bany | ✅ | translate | « dans un coin du cockpit » §1.4; §10.16. *Bany* is the Catalan nautical term for a sailing boat's cockpit *(Termcat)*. |
+| cockpit | bany | ✅ | translate | « dans un coin du cockpit » §1.4; §11.1. *Bany* is the Catalan nautical term for a sailing boat's cockpit *(Termcat)*. |
 | coque | buc | ✅ | translate | « le long de la coque » §4.2. |
 | dériveur (grand) | bot d'orsa (gran) | ✅ | translate | « de juste taille entre un grand dériveur et un petit voilier » §1.2 *(Termcat)*. |
 | embarcation | barca | ✅ | translate | §5.4. See note under « voilier ». |
-| bord (monter à) | embarcar | ✅ | translate | « Simon était déjà monté à bord » §10.16 → *ja havia embarcat*. Translator's decision: keeps *pujar* for the rising water. |
-| bord (par-dessus) | per sobre la borda | ✅ | translate | « la photo par-dessus bord » §10.19. |
+| bord (monter à) | embarcar | ✅ | translate | « Simon était déjà monté à bord » §11.1 → *ja havia embarcat*. Translator's decision: keeps *pujar* for the rising water. |
+| bord (par-dessus) | per sobre la borda | ✅ | translate | « la photo par-dessus bord » §11.4. |
 | échoué (sur la grève) | varat (a la platja) | ✅ | translate | §1.2. Deliberately left ashore at low tide, not a wreck: avoid *encallat*. |
 | étrave | proa | ✅ | translate | « comment l'étrave glissait dans l'eau » §1.10 *(Termcat)*. |
-| grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §10.16. |
-| hisser | hissar | ✅ | translate | §1.7, §10.16. Check DIEC2 spelling (*hissar* / *issar*). |
+| grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §11.1. |
+| hisser | hissar | ✅ | translate | §1.7, §11.1. Check DIEC2 spelling (*hissar* / *issar*). |
 | houle | mar de fons | ✅ | translate | « il n'y avait pas de houle » §1.6. |
 | mollir (le vent) | amainar (el vent) | ✅ | translate | « Le vent avait molli » §3.1 → *El vent havia amainat*. |
-| forcir (le vent) | refrescar (el vent) | ✅ | translate | « le vent avait forci » §10.17 → *el vent havia refrescat*. |
+| forcir (le vent) | refrescar (el vent) | ✅ | translate | « le vent avait forci » §11.2 → *el vent havia refrescat*. |
 | pointe avant | proa | ✅ | translate | « Nellie descendit par la pointe avant » §5.4. |
 | vaguelettes | onetes | ✅ | translate | « ridée de vaguelettes » §1.6. |
 | vedette (grande, rouge) | llanxa | ✅ | translate | « Une grande vedette rouge » §8.12 (rescue boat). |
@@ -81,7 +81,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | eau trouble | aigua tèrbola | ✅ | translate | « cette eau trouble » §1.10. |
 | englué(es) (de vase) | enfangat (narration) / empastifat (character voice) | ✅ | per case | « les ruines engluées de vase » §1.10 (narration) → *enfangades*. Translator's decision (`catalan-rules.md`, narration vs character voice). |
 | flotter | surar | ✅ | translate | « semblait flotter sur l'eau » §5.2; « des choses qui flottaient » §5.12. |
-| filer (l'eau) | córrer | ✅ | translate | « L'eau filait à ses côtés » §10.19 → *L'aigua corria pel seu costat*. |
+| filer (l'eau) | córrer | ✅ | translate | « L'eau filait à ses côtés » §11.4 → *L'aigua corria pel seu costat*. |
 | gronder (l'eau) | rugir | ✅ | translate | « On entendait l'eau gronder autour de nous » §8.8. |
 | marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
 | marée haute / basse | marea alta / baixa | ✅ | translate | §2.8, §2.9, §5.1. |
@@ -99,7 +99,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | charpentes (écroulées, squelettiques) | bigues (esfondrades, esquelètiques) | ✅ | translate | « Des charpentes écroulées » §2.9; « des charpentes squelettiques pointaient » §5.2. Translator's decision. Individual beams seen in the ruins; plain word, not *embigat* / *encavallada*. Same word in both places. |
 | clocher | campanar | ✅ | translate | §5.2. |
-| colombier | colomar | ✅ | translate | §5.3, §8.1, §8.16, §10.16. Key place: always *colomar*. |
+| colombier | colomar | ✅ | translate | §5.3, §8.1, §8.16, §11.1. Key place: always *colomar*. |
 | digues (surélevées) | dics (recrescuts / aixecats) | ✅ | translate | « Je travaillais sur les digues » §2.12; « monter ces digues » §2.15; §2.19. Recurrent: always *dics*. |
 | digues : surélever / monter | aixecar | ✅ | translate | « Elles avaient été surélevées » §2.12 → *Ja els havien aixecat*; « monter ces digues » §2.15 → *aixecar aquests dics*. Same verb both times. |
 | église | església | ✅ | translate | §5.2, §7.3. |
@@ -137,11 +137,11 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
-| casquette (en lin) | gorra (de lli) | ✅ | translate | §1.6, §10.17. |
+| casquette (en lin) | gorra (de lli) | ✅ | translate | §1.6, §11.2. |
 | gourde | cantimplora | ✅ | translate | §8.13. |
 | lampes | llanternes | ✅ | translate | « Quelques-uns avaient des lampes » §8.8. |
-| livret (petit) | llibreta | ✅ | translate | §10.18. |
-| photo | foto | ✅ | translate | §10.18–10.20. Feminine like the FR, which keeps the photo/grandmother ambiguity (brief risk 3). |
+| livret (petit) | llibreta | ✅ | translate | §11.3. |
+| photo | foto | ✅ | translate | §11.3–11.5. Feminine like the FR, which keeps the photo/grandmother ambiguity (brief risk 3). |
 
 ## Cultural references
 
@@ -170,7 +170,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | (l'eau) monte / ne monte plus | (l'aigua) puja / ja no puja | ✅ | translate | « tant que l'eau monterait » §2.1 ↔ « si l'eau ne monte plus » §10.12; also §2.4, §8.8, §10.7. Echo set-up/pay-off: always *pujar*. Also « la montée des eaux » §3.2 → *la pujada de les aigües*. |
 | finit-il par dire | §3.10 *va acabar dient*; §8.6 *va dir per fi* | ✅ | per case | Case by case (`style.md` rule 3). §3.10 « C'est vrai, finit-il par dire. »: conceding after reflection → *va acabar dient*. §8.6 « C'est là, finit-il par dire, où nous nous étions réfugiés. »: words that come after a silence → *—És aquí —va dir per fi— on ens havíem refugiat.* Avoid *va aconseguir dir*: it belongs to « il réussit à dire » §5.15. |
 | inondation (l') | la inundació | ✅ | translate | « lors de l'inondation » §2.6; « la nuit de l'inondation » §5.10. The name of the event: always *la inundació*. |
-| (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §10.16. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
+| (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §11.1. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
 | plein de choses | un munt de coses | ✅ | translate | « je peux faire plein de choses » §10.14; also « beaucoup de choses » §9.9. |
 | prendre un air (plus sérieux) | posar-se (més seriós) | ✅ | translate | §10.11. |
@@ -180,7 +180,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | se cramponner | arrapar-se | ✅ | translate | « je me suis cramponné au sol » §8.12 → *em vaig arrapar a terra*. Keep distinct from *aferrar-se* (« s'accrocher »), same paragraph. |
 | rire (un rire échappa à) | se li va escapar una rialla | ✅ | translate | « un rire échappa à Nellie » §9.16. |
 | s'adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15. Same verb each time. |
-| se dit Simon / se dit-il | va pensar (Simon) | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §10.18. Recurrent inner-voice tag; *va pensar* is more natural than *es va dir*. Use it consistently. |
+| se dit Simon / se dit-il | va pensar (Simon) | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §11.3. Recurrent inner-voice tag; *va pensar* is more natural than *es va dir*. Use it consistently. |
 | scintiller / scintillant | espurnejar / espurnejant | ✅ | translate | « se mit à scintiller » §1.6; « bleue scintillante » §9.1. |
 | survivre / survécu | sobreviure / sobreviscut | ✅ | translate | §2.20, §3.7, §3.8. |
 

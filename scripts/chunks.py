@@ -54,14 +54,14 @@ def project_dir(ref):
 def config(pdir):
     pj = pdir / "project.json"
     if not pj.exists():
-        sys.exit(f"{pj.relative_to(ROOT)} missing: do the project setup (CLAUDE.md)")
+        sys.exit(f"{pj.relative_to(ROOT)} missing: run /setup <author>/<project>")
     return json.loads(pj.read_text(encoding="utf-8"))
 
 
 def source_code(pdir):
     code = config(pdir).get("source", {}).get("code")
     if not code:
-        sys.exit("project.json has no source code: do the project setup (CLAUDE.md)")
+        sys.exit("project.json has no source code: run /setup <author>/<project>")
     return code
 
 
@@ -81,7 +81,7 @@ def target_entry(pdir, name):
     name = slug(name)
     if name not in names:
         sys.exit(f"'{name}' is not a target in project.json "
-                 f"({', '.join(names) or 'none'}): do the target setup (CLAUDE.md)")
+                 f"({', '.join(names) or 'none'}): run /setup <author>/<project> <target>")
     return name, names[name]
 
 

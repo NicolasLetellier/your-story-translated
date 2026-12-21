@@ -12,7 +12,7 @@ Target: `T/glossary.md`.
 
 ## Steps
 
-0. **Setup.** If the target isn't in `P/project.json` or `A/<target>-rules.md` is missing, do the target setup in `CLAUDE.md` first. If `T/brief.md` is missing, suggest running `/brief <author>/<project> <target>` first.
+0. **Setup.** If the target isn't in `P/project.json` or `A/<target>-rules.md` is missing, run `/setup <author>/<project> <target>` first. If `T/brief.md` is missing, suggest running `/brief <author>/<project> <target>` first.
 1. Read `P/project.json`, `A/<target>-rules.md`, then `P/brief.md`, `T/brief.md` and `A/style.md` (precedents for this target language) if they exist. Only terms that occur in `P/source/` go into the glossary. Read the existing glossary if any — **never overwrite a decided entry**; only add or flag. Other targets' glossaries can show which source terms needed an entry, but never copy their renderings.
 2. Read the full source text in `P/source/` (the text files, not `source/chunks/`) in one pass (no chunking). Collect candidates that recur or that must be rendered the same way every time:
    - **Characters**: names, nicknames, diminutives, titles, forms of address. If the source language inflects names, record each name's base form and the target form to use.

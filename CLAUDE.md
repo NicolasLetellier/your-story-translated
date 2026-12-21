@@ -25,13 +25,13 @@ authors/<author>/                one folder per author (ASCII kebab-case, e.g. n
       translation/               assembled translation, named after the translated title
 scripts/chunks.py                split / status / assemble chunks
 .claude/agents/translator.md     one-chunk translator (reads only the languages, rules, style, briefs, glossary)
-.claude/skills/                  /author-profile, /brief, /glossary, /translate
+.claude/skills/                  /setup, /author-profile, /brief, /glossary, /translate
 construction.md                  design notes on the method
 ```
 
 Below, `A` = `authors/<author>`, `P` = `A/projects/<project>`, `<target>` = a target language name, and `T` = `P/<target>`.
 
-**Order:** `/author-profile <author>` (once, and when reference works are added) → `/brief <author>/<project>` (general brief) → then, for each target language: `/brief <author>/<project> <target>` (target brief) → `/glossary <author>/<project> <target>` → `/translate <author>/<project> <target>` (one chunk per call).
+**Order:** `/setup <author>` → `/author-profile <author>` (once, and when reference works are added) → `/setup <author>/<project>` → `/brief <author>/<project>` (general brief) → then, for each target language: `/setup <author>/<project> <target>` → `/brief <author>/<project> <target>` (target brief) → `/glossary <author>/<project> <target>` → `/translate <author>/<project> <target>` (one chunk per call).
 
 A bare `<project>` is accepted when only one author has a project of that name. The target can be left out when the project has only one.
 
@@ -54,36 +54,14 @@ The target's folder is its `language` in that folder form (`Catalan` → `catala
 
 When the user names a language another way (in that language, e.g. `deutsch`, `polski`; misspelled; or as a code, e.g. `de`), map it to the English name, confirm it with the user, and use the English form from then on.
 
-## Setup: when to ask the user
+## Setup
 
-Ask before any analysis or translation, and don't guess.
-
-**Project setup.** Run this at the first skill call on a project that has no `P/project.json` (normally `/brief <author>/<project>`). If the author or project folder doesn't exist yet, create it (see below) with the user's OK. Read the start of `P/source/` and propose the source language you detect. If the author's other projects use the same source language, say so. Write `P/project.json` with the source language and an empty `targets` list once the user confirms it.
-
-**Target setup.** Run this the first time a target language is used on a project: when a skill gets a target that isn't in `P/project.json`, or gets no target while the project has none. Normally this happens at `/brief <author>/<project> <target>`.
-1. **Target language.** Confirm the language name and its code with the user; ask which variety if it matters (e.g. European or Brazilian Portuguese). Add the target to `P/project.json` and create `T/`.
-2. **Rules file.** If `A/<target>-rules.md` doesn't exist, tell the user. Offer to draft it with them. For the structure, use the author's other rules files if any, or another author's file for the same language if the user wants; otherwise use the list below. Never copy another file's decisions. Draft:
-   - the standard or variety and its norm authority;
-   - narrative tense (and aspect) mappings from the source language;
-   - register and idiom (calques, colloquial level, narration vs character voice);
-   - dialogue punctuation and quotation marks;
-   - forms of address;
-   - the order of terminology sources.
-
-   Propose a default for each and ask the user to settle the open ones. Write the file only with their OK; it is binding from then on.
-3. **New source language.** If the rules file exists but has no section for this project's source language (e.g. tense mappings "— from French"), propose that section to the user before translating. Sections that depend on the source language are headed "— from <language>".
-
-Once a target has translated chunks, never re-split the source or change the codes in `project.json`: the chunk files of every target depend on them.
-
-## Adding an author, a project or a target
-
-- New author: create `A/` with `projects/`, and a `reference-works/<language>/` folder for each language they have works in. Then run `/author-profile <author>`. An author with no other works skips this: there is no `style.md`, and the briefs rely on the source text alone.
-- New project: create `P/source/` and put the source text there (one paragraph per line, a blank line between sections). Then `/brief <author>/<project>`, which does the project setup.
-- New target for an existing project: `/brief <author>/<project> <target>`, which does the target setup. The source chunks and the general brief are reused as they are.
+Anything new starts with `/setup`: `/setup <author>`, `/setup <author>/<project>` (source text and source language), `/setup <author>/<project> <target>` (target language and its rules file). The other skills run it when their setup is missing. Never guess a language or a rule: ask the user.
 
 ## Principles
 
-- Never modify files in `P/source/` or `A/reference-works/`. The only exception is `P/source/chunks/`, which `scripts/chunks.py split` writes once.
+- Never modify files in `P/source/` or `A/reference-works/`. The only exceptions are `P/source/chunks/`, which `scripts/chunks.py split` writes once, and format fixes during `/setup`, with the user's OK.
+- Once a target has translated chunks, never re-split the source or change the codes in `project.json`: the chunk files of every target depend on them.
 - Git: commit only when the user explicitly asks. When they approve a translated chunk, propose a commit and wait. Ask about commits separately from questions about the text, and never commit glossary or status changes unasked.
 - Text files only: `source/` and `reference-works/` hold UTF-8 `.txt` or `.md`. Convert anything else (RTF, DOCX, ODT…) on arrival — e.g. `textutil -convert txt -encoding UTF-8 <file>` — check the result is complete, then delete the original only with the user's OK.
 - Precedence: `T/glossary.md` > `T/brief.md` > `P/brief.md` > `A/style.md`; the rules file applies throughout unless a brief records an exception.

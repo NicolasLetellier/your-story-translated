@@ -13,8 +13,8 @@ Arguments: `$ARGUMENTS` = `<author>/<project>`, then optionally a target languag
 
 ## Setup
 
-- General brief: if `P/project.json` is missing, do the **project setup** in `CLAUDE.md` first (source language).
-- Target brief: if the target isn't in `P/project.json` or `A/<target>-rules.md` is missing, do the **target setup** in `CLAUDE.md` first.
+- General brief: if `P/project.json` is missing, run `/setup <author>/<project>` first.
+- Target brief: if the target isn't in `P/project.json` or `A/<target>-rules.md` is missing, run `/setup <author>/<project> <target>` first.
 
 Don't analyse before setup is done.
 

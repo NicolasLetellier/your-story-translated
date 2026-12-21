@@ -12,7 +12,7 @@ Below, `A` = `authors/<author>`, `P` = `A/projects/<project>`, `T` = `P/<target>
 
 ## Steps
 
-1. **Check readiness.** The target must be in `P/project.json` and `A/<target>-rules.md` must exist (otherwise do the target setup in `CLAUDE.md`). `P/brief.md`, `T/brief.md` and `T/glossary.md` must exist. If the glossary has 🟡 or ❓ entries, list them and ask whether to go ahead anyway.
+1. **Check readiness.** The target must be in `P/project.json` and `A/<target>-rules.md` must exist (otherwise run `/setup <author>/<project> <target>` first). `P/brief.md`, `T/brief.md` and `T/glossary.md` must exist. If the glossary has 🟡 or ❓ entries, list them and ask whether to go ahead anyway.
 2. **Chunks.** Source chunks are shared by all targets. If `P/source/chunks/manifest.json` doesn't exist, run `python3 scripts/chunks.py split REF` and show the list. Never re-split once any target has a translated chunk (it would shift the chunk numbers).
 3. **Title.** If a source file starts with a title (its first chunk has `"front": true` in the manifest; the title is its first `[front]` line) and the target in `P/project.json` has no `titles` entry for that file, ask the user before translating that chunk. Show the original title and ask whether to keep it or translate it; propose a translation and say whether it carries a pun, name or reference that may not survive. Record the answer, even "keep", in `project.json` with their OK: `"titles": {"<source file>": "<title>"}` in that target's entry. Don't ask when the source has no title.
 4. **Pick the chunk.** `python3 scripts/chunks.py status REF <target>`. `next` = the first chunk without a translation. For an explicit `NN` that is already translated, confirm before redoing it (the file will be overwritten).

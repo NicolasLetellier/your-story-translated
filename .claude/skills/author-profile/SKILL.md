@@ -6,7 +6,7 @@ argument-hint: <author>
 
 # Author profile
 
-Arguments: `$ARGUMENTS` = `<author>` (folder name under `authors/`; if empty and there is only one author, use it, otherwise list `authors/` and ask). `A` = `authors/<author>`.
+Arguments: `$ARGUMENTS` = `<author>` (folder name under `authors/`; if empty and there is only one author, use it, otherwise list `authors/` and ask; if the folder doesn't exist, run `/setup <author>` first). `A` = `authors/<author>`.
 
 Input: `A/reference-works/<language>/`, one folder per language, named as in `CLAUDE.md` › Languages (e.g. `french/`, `catalan/`): the author's own texts in the language they write in, and existing translations of those texts in other folders, if any.
 Output: `A/style.md`.
