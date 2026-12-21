@@ -46,6 +46,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | cockpit | bany | ✅ | translate | « dans un coin du cockpit » §1.4; §10.16. *Bany* is the Catalan nautical term for a sailing boat's cockpit *(Termcat)*. |
 | coque | buc | ✅ | translate | « le long de la coque » §4.2. |
 | dériveur (grand) | bot d'orsa (gran) | ✅ | translate | « de juste taille entre un grand dériveur et un petit voilier » §1.2 *(Termcat)*. |
+| embarcation | barca | ✅ | translate | §5.4. See note under « voilier ». |
 | échoué (sur la grève) | varat (a la platja) | ✅ | translate | §1.2. Deliberately left ashore at low tide, not a wreck: avoid *encallat*. |
 | étrave | proa | ✅ | translate | « comment l'étrave glissait dans l'eau » §1.10 *(Termcat)*. |
 | grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §10.16. |
@@ -70,8 +71,11 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | grandes marées | marees vives | ✅ | translate | « à marée basse, lors des grandes marées » §2.9 *(Termcat)*. Not *grans marees*. |
 | bariolée (se) de | tacar-se de | ✅ | translate | « se bariolait de bleu foncé, vert émeraude et gris brillant » §1.10. |
+| courant (le) | el corrent | ✅ | translate | « Le courant m'a emporté » §5.12. |
+| couler (sombrer) | enfonsar-se | ✅ | translate | « j'ai coulé » §5.12 → *em vaig enfonsar*. |
 | eau trouble | aigua tèrbola | ✅ | translate | « cette eau trouble » §1.10. |
 | englué(es) (de vase) | enfangat (narration) / empastifat (character voice) | ✅ | per case | « les ruines engluées de vase » §1.10 (narration) → *enfangades*. Translator's decision (`catalan-rules.md`, narration vs character voice). |
+| flotter | surar | ✅ | translate | « semblait flotter sur l'eau » §5.2; « des choses qui flottaient » §5.12. |
 | marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
 | marée haute / basse | marea alta / baixa | ✅ | translate | §2.8, §2.9, §5.1. |
 | la plus grosse marée de l'année | la marea més gran de l'any | ✅ | translate | §5.1. |
@@ -96,6 +100,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | mairie (ancienne) | (antic) ajuntament | ✅ | translate | §5.2. |
 | niches | forats | ✅ | translate | « les innombrables niches » §8.2 (nesting holes). Translator's decision. Not *nínxols* (cemetery connotation). |
 | pans de murs | trossos de parets | ✅ | translate | « Des pans de murs. » §2.9. Translator's decision (not *panys de paret*). |
+| pièce d'à côté (la) | l'habitació del costat | ✅ | translate | §6.1. Same word as « ma chambre » §5.12 (*la meva habitació*). |
 | schiste (noir) | pissarra (negra) | ✅ | translate | « en schiste noir » §5.3. Translator's decision. |
 
 ### Near-future and survey technology
@@ -151,6 +156,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | inondation (l') | la inundació | ✅ | translate | « lors de l'inondation » §2.6; « la nuit de l'inondation » §5.10. The name of the event: always *la inundació*. |
 | (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §10.16. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
+| s'accrocher / s'agripper | aferrar-se | ✅ | translate | « s'accrochaient » (buildings) §5.1; « en m'agrippant » §5.12. The clinging word; keep it if it returns (e.g. §8). |
 | s'adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15. Same verb each time. |
 | se dit Simon / se dit-il | va pensar (Simon) | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §10.18. Recurrent inner-voice tag; *va pensar* is more natural than *es va dir*. Use it consistently. |
 | scintiller / scintillant | espurnejar / espurnejant | ✅ | translate | « se mit à scintiller » §1.6; « bleue scintillante » §9.1. |
