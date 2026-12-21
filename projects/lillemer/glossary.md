@@ -76,6 +76,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | eau trouble | aigua tèrbola | ✅ | translate | « cette eau trouble » §1.10. |
 | englué(es) (de vase) | enfangat (narration) / empastifat (character voice) | ✅ | per case | « les ruines engluées de vase » §1.10 (narration) → *enfangades*. Translator's decision (`catalan-rules.md`, narration vs character voice). |
 | flotter | surar | ✅ | translate | « semblait flotter sur l'eau » §5.2; « des choses qui flottaient » §5.12. |
+| gronder (l'eau) | rugir | ✅ | translate | « On entendait l'eau gronder autour de nous » §8.8. |
 | marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
 | marée haute / basse | marea alta / baixa | ✅ | translate | §2.8, §2.9, §5.1. |
 | la plus grosse marée de l'année | la marea més gran de l'any | ✅ | translate | §5.1. |
@@ -98,10 +99,13 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | église | església | ✅ | translate | §5.2, §7.3. |
 | linteau | llinda | ✅ | translate | « sous le profond linteau » §8.1. |
 | mairie (ancienne) | (antic) ajuntament | ✅ | translate | §5.2. |
+| mur | paret | ✅ | translate | « ce mur était dur » §8.1; « Le mur circulaire » §8.2. |
 | niches | forats | ✅ | translate | « les innombrables niches » §8.2 (nesting holes). Translator's decision. Not *nínxols* (cemetery connotation). |
 | pans de murs | trossos de parets | ✅ | translate | « Des pans de murs. » §2.9. Translator's decision (not *panys de paret*). |
 | pièce d'à côté (la) | l'habitació del costat | ✅ | translate | §6.1. Same word as « ma chambre » §5.12 (*la meva habitació*). |
+| pénombre | penombra | ✅ | translate | §8.2. |
 | schiste (noir) | pissarra (negra) | ✅ | translate | « en schiste noir » §5.3. Translator's decision. |
+| sol en terre | sòl de terra | ✅ | translate | « Du sol en terre venait une légère odeur d'humus » §8.2. |
 
 ### Near-future and survey technology
 
@@ -111,6 +115,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | cartographier (la ligne de côte) | cartografiar (la línia de costa) | ✅ | translate | §2.1. |
 | cligner de l'œil dans tous les sens | parpellejar cap aquí i cap allà | ✅ | translate | §2.3 (young people using connected lenses). |
 | drone | dron | ✅ | translate | §7.4, §7.8. |
+| équipements électroniques | aparells electrònics | ✅ | translate | « une valise garnie d'équipements électroniques » §7.1. |
 | lentille (connectée) | lent (connectada) | ✅ | calque | « ta lentille » §2.2; « leur lentille connectée » §2.3. Matter-of-fact, no explanation. |
 | matériaux éco-sourcés | materials ecoprocedents | ✅ | calque | §1.4. FR neologism; coined Catalan form. Translator's decision. |
 | modélisation | modelització | ✅ | translate | §7.7 *(Termcat)*. |
@@ -128,6 +133,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | casquette (en lin) | gorra (de lli) | ✅ | translate | §1.6, §10.17. |
 | gourde | cantimplora | ✅ | translate | §8.13. |
+| lampes | llanternes | ✅ | translate | « Quelques-uns avaient des lampes » §8.8. |
 | livret (petit) | llibreta | ✅ | translate | §10.18. |
 | photo | foto | ✅ | translate | §10.18–10.20. Feminine like the FR, which keeps the photo/grandmother ambiguity (brief risk 3). |
 
@@ -157,6 +163,8 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §10.16. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
 | s'accrocher / s'agripper | aferrar-se | ✅ | translate | « s'accrochaient » (buildings) §5.1; « en m'agrippant » §5.12. The clinging word; keep it if it returns (e.g. §8). |
+| se courber | ajupir-se | ✅ | translate | « se courba pour entrer » §8.1. |
+| se cramponner | arrapar-se | ✅ | translate | « je me suis cramponné au sol » §8.12 → *em vaig arrapar a terra*. Keep distinct from *aferrar-se* (« s'accrocher »), same paragraph. |
 | s'adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15. Same verb each time. |
 | se dit Simon / se dit-il | va pensar (Simon) | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §10.18. Recurrent inner-voice tag; *va pensar* is more natural than *es va dir*. Use it consistently. |
 | scintiller / scintillant | espurnejar / espurnejant | ✅ | translate | « se mit à scintiller » §1.6; « bleue scintillante » §9.1. |
