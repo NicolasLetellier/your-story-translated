@@ -41,18 +41,22 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
 | affaler (la grand-voile) | arriar (la vela major) | ✅ | translate | « Nellie avait affalé la grand-voile » §5.4 *(Termcat)*. |
+| balancer (se) (le bateau) | balancejar-se | ✅ | translate | « se mit à se balancer sur l'eau » §10.16. |
 | barre (être à la) | timó (ser al timó) | ✅ | translate | « Elle était à la barre » §2.1. |
 | bateau | vaixell | ✅ | translate | « Le bateau, de juste taille… » §1.2; « un bateau stable » §1.4. Generic word; « voilier » stays *veler*. |
 | cockpit | bany | ✅ | translate | « dans un coin du cockpit » §1.4; §10.16. *Bany* is the Catalan nautical term for a sailing boat's cockpit *(Termcat)*. |
 | coque | buc | ✅ | translate | « le long de la coque » §4.2. |
 | dériveur (grand) | bot d'orsa (gran) | ✅ | translate | « de juste taille entre un grand dériveur et un petit voilier » §1.2 *(Termcat)*. |
 | embarcation | barca | ✅ | translate | §5.4. See note under « voilier ». |
+| bord (monter à) | embarcar | ✅ | translate | « Simon était déjà monté à bord » §10.16 → *ja havia embarcat*. Translator's decision: keeps *pujar* for the rising water. |
+| bord (par-dessus) | per sobre la borda | ✅ | translate | « la photo par-dessus bord » §10.19. |
 | échoué (sur la grève) | varat (a la platja) | ✅ | translate | §1.2. Deliberately left ashore at low tide, not a wreck: avoid *encallat*. |
 | étrave | proa | ✅ | translate | « comment l'étrave glissait dans l'eau » §1.10 *(Termcat)*. |
 | grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §10.16. |
 | hisser | hissar | ✅ | translate | §1.7, §10.16. Check DIEC2 spelling (*hissar* / *issar*). |
 | houle | mar de fons | ✅ | translate | « il n'y avait pas de houle » §1.6. |
 | mollir (le vent) | amainar (el vent) | ✅ | translate | « Le vent avait molli » §3.1 → *El vent havia amainat*. |
+| forcir (le vent) | refrescar (el vent) | ✅ | translate | « le vent avait forci » §10.17 → *el vent havia refrescat*. |
 | pointe avant | proa | ✅ | translate | « Nellie descendit par la pointe avant » §5.4. |
 | vaguelettes | onetes | ✅ | translate | « ridée de vaguelettes » §1.6. |
 | vedette (grande, rouge) | llanxa | ✅ | translate | « Une grande vedette rouge » §8.12 (rescue boat). |
@@ -69,6 +73,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
+| augmenter / augmentation (du niveau) | augmentar / augment | ✅ | translate | §10.4, §10.5, §10.7. Keep separate from *pujar* (« l'eau monte » echo). |
 | grandes marées | marees vives | ✅ | translate | « à marée basse, lors des grandes marées » §2.9 *(Termcat)*. Not *grans marees*. |
 | bariolée (se) de | tacar-se de | ✅ | translate | « se bariolait de bleu foncé, vert émeraude et gris brillant » §1.10. |
 | courant (le) | el corrent | ✅ | translate | « Le courant m'a emporté » §5.12. |
@@ -76,6 +81,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | eau trouble | aigua tèrbola | ✅ | translate | « cette eau trouble » §1.10. |
 | englué(es) (de vase) | enfangat (narration) / empastifat (character voice) | ✅ | per case | « les ruines engluées de vase » §1.10 (narration) → *enfangades*. Translator's decision (`catalan-rules.md`, narration vs character voice). |
 | flotter | surar | ✅ | translate | « semblait flotter sur l'eau » §5.2; « des choses qui flottaient » §5.12. |
+| filer (l'eau) | córrer | ✅ | translate | « L'eau filait à ses côtés » §10.19 → *L'aigua corria pel seu costat*. |
 | gronder (l'eau) | rugir | ✅ | translate | « On entendait l'eau gronder autour de nous » §8.8. |
 | marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
 | marée haute / basse | marea alta / baixa | ✅ | translate | §2.8, §2.9, §5.1. |
@@ -150,6 +156,7 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | On y va ? | Som-hi? | ✅ | adapt | « Bon! On y va, Pépé ? » §9.14 → *Bé! Som-hi, iaiet?* Translator's decision. |
 | Ok (§9.15) | D'acord | ✅ | per case | « Ok, mais ne m'appelle pas comme ça » §9.15 → *D'acord, però no em diguis així*. Translator's decision (`style.md` rule 8). |
 | OK (§10.3) | Endavant | ✅ | per case | « OK, l'encouragea Simon. » §10.3. Encourages Nellie to go on. Translator's decision (`style.md` rule 8). |
+| truc (un) | una cosa | ✅ | per case | « Il y a un truc que je voulais te dire » §10.2. |
 | trucs (plein de) | de tot | ✅ | per case | « Tu m'as expliqué plein de trucs » §9.9 → *M'has explicat de tot* (avoids repeating *coses* after « beaucoup de choses » → *un munt de coses*). Translator's decision. Check « un truc » §10.2 case by case. |
 | un gars du coin | un paio del poble | ✅ | adapt | §8.10. Colloquial; a local from Lillemer. Translator's decision. |
 
@@ -165,6 +172,8 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | inondation (l') | la inundació | ✅ | translate | « lors de l'inondation » §2.6; « la nuit de l'inondation » §5.10. The name of the event: always *la inundació*. |
 | (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §10.16. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
+| plein de choses | un munt de coses | ✅ | translate | « je peux faire plein de choses » §10.14; also « beaucoup de choses » §9.9. |
+| prendre un air (plus sérieux) | posar-se (més seriós) | ✅ | translate | §10.11. |
 | s'accrocher / s'agripper | aferrar-se | ✅ | translate | « s'accrochaient » (buildings) §5.1; « en m'agrippant » §5.12. The clinging word; keep it if it returns (e.g. §8). |
 | grimaçant | fent una ganyota | ✅ | translate | « se sourirent en grimaçant » §9.16. |
 | se courber | ajupir-se | ✅ | translate | « se courba pour entrer » §8.1. |
