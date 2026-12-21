@@ -1,6 +1,0 @@
-{
- "source": {"language": "French", "code": "fr"},
- "targets": [
-  {"language": "Catalan", "code": "ca", "titles": {"Lillemer.txt": "Lillemer"}}
- ]
-}
