@@ -1,0 +1,181 @@
+﻿À la rue
+
+
+Nicolas Letellier
+________________
+
+
+Le soleil brille déjà fort sur la ville. Dans les rues claires et alignées se croisent sans bruit les robots livreurs, parfaitement autonomes. Tout est calme et ordonné.
+        Un neutrino, une particule ridiculement petite filant tout droit au travers du cosmos, s’approche de la Terre. Rien ne peut l’arrêter, ni notre atmosphère qu’il vient de franchir, ni les murs du centre de données informatiques qu’il trouve sur son chemin. Au cœur d’une carte mémoire, le neutrino trébuche sur un bit, avant de continuer sa route à peine déviée par le centre de la Terre, et de ressortir comme si de rien n'était de l’autre côté. Le bit, lui, a basculé de 1 à 0.
+        Subitement, un robot livreur décide de faire demi-tour, sans se soucier de ses confrères venant en face. Ceux-ci l’esquivent de justesse, avant de reprendre leurs trajets. Ils ne manquent pas de transmettre à leur centrale des rapports d’erreurs détaillés, et si quelqu’un pouvait interpréter ces messages, il les entendrait jurer.
+
+
+        À quelques kilomètres de là, dans une rue tout à fait similaire aux précédentes, s’alignent des maisons blanches parfaitement identiques. Dans une de ces maisons vit Sonic, qui est en ce moment en pleine discussion avec son ami Cloud.
+        La pièce principale est spacieuse, et remplie de lumière naturelle grâce à la verrière sur le toit. Les fenêtres aux murs sont floutées, en mode privatif, on ne peut pas voir l'extérieur. À une extrémité de la pièce se trouve la cuisine, entièrement automatisée, capable de réceptionner les livraisons comme de nettoyer la table. Au milieu de la pièce, un imposant stand de réalité virtuelle, avec tapis de marche multi-directionnel et appareils d’immersion sensorielle : ventilateur, brumisateur, panneau radiant, diffuseur d’odeur. Et, de l’autre côté, le poste travail-détente, avec sa grande dalle tactile semi-circulaire, devant laquelle Sonic est actuellement installé. Celui-ci est enfoncé dans un large fauteuil ergonomique. Sonic n’a pas activé la climatisation du fauteuil, il porte confortablement un ensemble seconde peau d’été, et est chaussé de pantoufles thermo-régulées. Il fait face à l’écran géant, qui occupe tout le mur devant lui.
+        Sur l’écran, la tête de Cloud, déjà très grande, s’est rapprochée, et il s’apprête à ouvrir une bouche gigantesque :
+        — Oh, tu devrais essayer ! Tu te balades avec ton caddie dans les rayons, il faut éviter les autres clients, des fois tu ne peux pas passer. Tu dois lire les étiquettes ! Il y a même une petite musique d’ambiance, sauf quand ils crient les annonces au haut-parleur. Franchement, c’est marrant !
+        Sonic sourit :
+        — Ok, je regarderai ça, je vais le télécharger.
+        — T’étais pas en voyage le week-end dernier ? C’était comment ?
+        — Oui, le Machu Picchu ! répond Sonic. Très chouette, et bien commenté. Par contre, il y a eu quelques glitchs, j’ai décroché deux ou trois fois, un peu dommage. Mais bon, j’y retournerai peut-être.
+        Sonic ressent une vibration dans le panneau tactile, et une notification apparaît dans un coin du grand écran.
+        — Je dois te laisser, je mange avec ma mère dans un quart d’heure.
+        — Ok, pas de soucis, il faut que j’y aille aussi. On s’appelle !
+        — On s'appelle, ciao ! dit Sonic juste avant que la tête de Cloud ne disparaisse de l’écran.
+        Le temps pour Sonic de se demander quelle heure il est, et la cuisine l’avertit d'une voix forte :
+        — Livraison de : « Maman ». Message : « Mon chéri, pour aujourd’hui j’ai choisi des lasagnes au tofu ! À tout de suite ».
+        Cela fait moins de deux semaines depuis ses dernières lasagnes au tofu. Sonic sourit, il pense que sa mère est encore capable de lui faire de bonnes surprises.
+        Il crie à son tour :
+        — Cuisine, que ce soit chaud et servi dans dix minutes.
+        Sonic aime les surprises. Il est même aventureux, d’une certaine manière. Est-ce suffisant pour qu'il apprécie ce qui est sur le point de lui arriver ?
+
+
+        La sonnette de la porte retentit, Sonic est surpris. Il s’extrait à contre-cœur de son fauteuil en s’appuyant sur les accoudoirs, se dirige vers la porte et l’ouvre.
+        Sur le pas de la porte se trouve un robot livreur-monteur.
+        — Bonjour. Remplacement panneau radiant modèle TR80.
+        — Et bien, c’est pas trop tôt ! lui répond Sonic, s’écartant du seuil pour laisser passer le robot.
+        — 12 h 12, ce n’est pas trop tôt, lui confirme le robot.
+        Sonic fronce les sourcils, le robot n’a pas compris ce qu’il voulait dire.
+        — Ça fait deux heures que vous auriez dû passer. J’écrirai une réclamation.
+        Le robot semble ne pas écouter, et se dirige vers le stand de réalité virtuelle. C’est le stand lui-même qui avait, ce matin, lancé une procédure de maintenance. Il avait détecté, lors de son auto-diagnostic, qu’une des douze résistances du panneau radiant tardait quelques secondes de trop à s’allumer.
+        Le robot, rapide et précis, démonte le panneau existant, extrait de sa trappe ventrale un nouveau panneau, et le monte à la place. Il insère le panneau défaillant dans sa trappe, et se retourne pour se diriger vers la porte.
+        — Remplacement effectué. Souhaitez-vous autre chose ?
+        Les voyants du robot se mettent à clignoter fébrilement, avant de tous s’éteindre. Quelques-uns se rallument enfin, et le robot reprend :
+        — Que souhaitez-vous ?
+        — Rien. Mon pauvre, c’est toi qu’il faudrait remplacer ! T’es à la rue !
+        Le robot marque un imperceptible temps de réflexion.
+        — Il faut remplacer, et à la rue.
+        Une sonnerie mélodieuse emplit bruyamment toute la maison, et une icône sur l’écran géant se met à clignoter : c'est l'appel vidéo de sa mère. Une seconde plus tard, c’est la cuisine qui annonce que les lasagnes sont servies.
+        Le robot est retourné au stand de réalité virtuelle, il change à nouveau le panneau, remet l’ancien en place, et emporte le panneau neuf.
+        — Hé, mais qu’est-ce que tu fais ? s'insurge Sonic.
+— Remplacement panneau TR80 selon indications client.
+La sonnerie de l’appel vidéo continue de retentir, et Sonic entend à peine ce que dit le robot. Celui-ci est déjà devant la porte, et l’ouvre pour sortir.
+— Arrête ! Tu emmènes le nouveau panneau ! lui crie Sonic, alors qu’il suit le robot à l’extérieur.
+Le robot ne prend pas la peine de répondre, et commence à s’éloigner sur la chaussée. Sonic hésite. La situation est stupide, suivre le robot l'est tout autant. Mais laisser celui-ci avoir le dernier mot, Sonic ne peut pas, et il se lance à sa poursuite. La lumière extérieure lui fait plisser les yeux. Une fois trottinant à la hauteur du robot, au milieu de la rue, il lui crie à nouveau :
+— Le nouveau panneau ! Le panneau que tu emmènes, c’est le panneau neuf !
+— Ce panneau est défaillant et doit être recyclé.
+Le robot tourne dans une rue à gauche, Sonic le suit.
+— Arrête-toi au moins, qu’on puisse discuter !
+— Arrêt improductif, vitesse de déplacement ajustée pour discussion, lui répond le robot.
+Sonic n’est pas d’accord, il a bien l’impression de courir, pas de discuter. Il inspire un grand coup.
+— Donne-moi ce panneau, je le recyclerai moi-même.
+— C’est interdit. Article 4.23 du code de consommation : « En cas de défaillance, et sauf nouvel emploi à caractère didactique ou artistique, tout appareil à composants électriques ou électroniques est soumis à la procédure de recyclage B67 ».
+— Ah, bien, justement, je suis un artiste ! ment Sonic. J’ai besoin du panneau pour l’intégrer à une sculpture sur… le recyclage !
+        — Quel est votre identifiant d’artiste ? demande le robot.
+        Sonic ouvre grand les yeux, surpris par la question. Une de ses pantoufles lui échappe. Sonic jure, mais continue à suivre le robot tant bien que mal.
+        — Je suis Banksy IV ! lance-t-il finalement.
+        — 6.793 personnes revendiquent actuellement d’être Banksy IV, pouvez-vous me prouver que vous êtes bien cet artiste ?
+        Sonic ne sait plus quoi répondre. Il respire bruyamment, quelques mètres en arrière du robot. La pantoufle qu’il lui reste le gène à chaque foulée. Au milieu de ses balancements de bras et de jambes, de moins en moins coordonnés, Sonic se met soudain à sourire.
+        — Je ne veux surtout pas le prouver, je ne peux pas révéler qui est derrière ce pseudonyme !
+        Le robot s’arrête. Sonic s’en rapproche, haletant. Le Robot ouvre alors sa trappe ventrale, et lui tend le panneau. Sonic s’en empare comme s’il s’agissait d’un trophée sportif, avec un grand sourire de vainqueur. Le robot repart sans un mot et à pleine vitesse.
+
+
+        Sonic, plié en avant et s’appuyant sur les genoux, reprend péniblement son souffle. Il finit par se redresser, au milieu de la chaussée déserte et silencieuse. Il avait oublié à quel point le soleil chauffait en milieu de journée, bien plus efficace que le panneau radiant qu’il a dans les mains. Il sent qu’il est mouillé de sueur sous les bras et sur la poitrine. Un robot livreur le croise soudainement, l’avertissant d’un coup de klaxon hurlant. Sonic regarde le long de la rue, et aperçoit au loin sa pantoufle, au milieu d’un croisement. Il se met en route pour la récupérer. Une fois chaussé, et prêt à repartir, il se tourne naturellement vers la rue de droite. Il s’arrête. Il se retourne pour observer la rue de gauche. Elles se ressemblent parfaitement.
+Sonic n’est pas sûr de lui, mais fait tout de même quelques mètres dans la rue de droite. Il ressent maintenant, à travers les fines semelles de ses pantoufles, les aspérités de la chaussée. Il relève la tête vers le panneau avec le nom de rue. Cela ne lui dit rien du tout, il fronce le nez. Sonic laisse filer une bonne dizaine de secondes, et rien ne se passe. Il est alors obligé d’admettre qu’il ne sait pas où il est.
+
+
+        Il a continué à marcher dans la même rue, et a déjà dépassé deux croisements. Il aperçoit alors une tâche au loin, qui semble se rapprocher. Il plisse les yeux, il imagine un animal, ou un robot. La chose se rapproche, et il est soulagé de distinguer qu’il s’agit d’une personne, montée sur ce qu’il croit reconnaître être un vélo. C’est une jeune femme, d’une trentaine d’années, en tenue de sport et avec une casquette, qui arrive finalement à sa hauteur. Elle s’arrête, surprise. Sonic aussi est surpris, surtout par le vélo : c’est seulement la deuxième fois qu’il en voit un en vrai.
+        — Bonjour, réussit à dire Sonic en relevant les yeux.
+        — Bonjour ! lui répond-elle en souriant.
+        — Oui, bonjour, répète Sonic.
+        Il est perturbé. Il la trouve attirante. Mais, surtout, Sonic se rend compte qu’il ne sait plus parler aux gens dans la vraie vie. Il veut paraître sympathique, il se demande quelle émoticône employer pour cela, pour enfin se rappeler qu’il peut sourire, ce qu’il s’empresse de faire.
+        — Je ne croise pas souvent de gens à l’extérieur, lui dit-elle.
+        Elle observe Sonic en détail : en pantoufles, un panneau radiant dans les mains, et la tête de celui qui ne comprend pas trop ce qui lui arrive. Elle voit que quelque chose cloche, mais elle préfère engager la conversation avec tact :
+— Toi aussi tu te balades ?
+— Heu, non. J’ai eu… un problème avec un robot. J’ai dû le suivre dehors. Et maintenant je galère un peu pour retrouver mon chemin.
+— Mince ! s’exclame-t-elle en esquissant un sourire. Tu habites où ? Je connais bien le coin, je peux peut-être t’aider.
+        — J’habite au numéro 728, de la rue H46.
+— Ok... Horizontale 46, c’est par là, dit-elle en pointant du doigt une rue. Veux-tu qu’on y aille ensemble ?
+Sonic acquiesce et la remercie. Ils partent dans la direction indiquée, elle marchant à côté de son vélo. Sonic est soulagé, il sent qu’il aurait eu du mal à retourner chez lui tout seul. Ces dernières années, le peu de fois où il était sorti à l’extérieur, cela avait toujours été en auto-taxi. Il sait que la rue est pour les robots. Il observe en coin la jeune femme et son vélo.
+— Tu sors souvent à l’extérieur ?
+— Oui. Chaque jour, ou presque.
+— Ah bon ? Et pourquoi ? demande Sonic.
+— Pour faire un peu de sport. En fait, je me suis rendu compte que j’aime beaucoup être dehors.
+— Et tu n’as pas peur ? Les UV, par exemple ? Ou les renards ? Ce serait plus sûr de te balader sur ton stand RV.
+— Bon, les UV, j’ai ma casquette, ça ira. Et les quelques renards que j’ai pu croiser, un coup de sonnette et ils s’enfuient ! dit-elle presque en rigolant. J’utilise très peu mon stand maintenant. Je préfère largement faire mon tour de vélo.
+Sonic a du mal à croire tout ce qu’elle dit. Il n’arrive pas à imaginer que quelqu’un abandonne aussi facilement la sécurité de sa maison, prenant le risque de tomber malade, juste pour déambuler dans les rues vides et ennuyeuses de la ville. Il est persuadé que la réalité virtuelle offre de meilleures sensations, et plus variées.
+— Je peux essayer ton vélo ?
+— Oui, si tu veux. Tu sais en faire ?
+— Oui, j'en ai fait plusieurs fois en simulation, ça ira.
+Elle a une pointe d’inquiétude alors que Sonic enfourche le vélo, lui s’élance avec confiance. Dès le premier tour de pédale, l’équilibre est compromis, et les violents coups de guidon d’un côté ou de l’autre ne stabilisent rien. Sonic trouve enfin les freins, pour s’arrêter brusquement cinq mètres plus loin.
+— Ouf ! Pas si facile que ça !
+— Tu n’es pas tombé, c’est déjà bien ! ironise-t-elle en le rejoignant.
+Sonic lui redonne le vélo, et ils reprennent leur route. Sonic n’arrive pas à mettre de mots sur ce qu’il commence à ressentir pour la jeune femme. Dans le fond, il est jaloux : elle semble faire ce qu’elle veut, comme elle veut.
+Ils arrivent dans la rue H46.
+        — Voilà, dit-elle. Voyons voir, numéro 652, 654… tu continues donc tout droit jusque chez toi ! Ça ira ?
+        — Oui, très bien, répond Sonic. Euh… merci beaucoup !
+        — De rien. Au plaisir de se revoir par là, à une prochaine ! lance-t-elle alors qu’elle se remet en selle et s’éloigne déjà.
+
+
+Une fois chez lui, Sonic reprend ses occupations. Il appelle sa mère, il lui explique que c’est parce que sa dalle tactile était tombée en panne qu’il n’a pas pu prendre l’appel. Il ne veut pas l’inquiéter.
+        Une semaine passe, puis deux. En journée, Sonic se concentre sur son travail, le soir, il explore de nouveaux jeux. Un week-end, il visite la grande muraille de Chine, sur une portion qu’il ne connaissait pas encore. Lorsqu’il enlève son casque de réalité virtuelle, il se surprend à regarder les murs de sa maison. Il a presque l’impression que celle-ci a rétréci.
+        
+        En se réveillant un matin, il repense à la jeune femme qui l’avait aidé à retrouver son chemin. Il cherche à se rappeler son nom, puis doute d’avoir réussi à le lui demander ce jour-là. Il n'a pas ses coordonnées.
+
+
+        Le lendemain, Sonic fait quelques recherches sur le réseau. Il veut savoir si les renards sont bien inoffensifs, et combien de temps peut-on rester sans boire. Puis il fait divers achats, que les robots lui amènent dans le quart d’heure.
+
+
+        Aujourd’hui, Sonic se sent prêt. Il s’est préparé un sac à dos, dans lequel il a soigneusement rangé une grande bouteille d’eau, des barres de céréales, une boussole et un spray anti-moustiques. Il a enfilé une tenue et des chaussures de sport, et porte un large chapeau et des lunettes de soleil. Il espère n’avoir rien oublié. Il a aussi remis en fonctionnement sa tablette, sur laquelle il a pu installer une vieille application de géolocalisation.
+Sonic n’est pas vraiment sûr de ce qu’il fait. Il s’est encore posé beaucoup de questions la nuit dernière. Mais il ressent le besoin de sortir. Il aimerait bien revoir la jeune femme. Après une grande inspiration, il ouvre la porte, et s’engage dans la rue, la tablette à la main. Il commence par faire le tour de son bloc de maisons, en tournant toujours à gauche. Une fois à nouveau devant chez lui, Sonic respire. Il a vu qu’il pouvait suivre son déplacement sur la carte de l'application, et faire le lien avec les panneaux de rue.
+        — Ah, et H veut dire horizontal, et V vertical ! comprend-il enfin.
+        Il décide de faire un plus grand tour. Sonic remarque que des petits détails permettraient de distinguer les maisons les unes des autres : une tâche sur un mur, un modèle de porte légèrement différent, une touffe de mauvaise herbe au pied d’un pilier. Il ne trouve pas cela très harmonieux. En levant la tête, il voit un oiseau passer au-dessus de lui, survolant la rue et les maisons. Sonic sourit : lui, au moins, n'a pas à se préoccuper du plan de la ville.
+
+
+        — Et tout ça pour la revoir ?
+        — Oui, bien sûr ! renchérit Sonic avec un petit sourire.
+        Sur le mur-écran, la tête de Cloud sourit à son tour.
+        — Ok, mais, en vrai, fais gaffe.
+        — Ça ira, je sors un jour sur deux seulement, et maximum trois quarts d’heure. Ce n’est pas si risqué…
+        — Tu disais que ça te fatiguait ?
+— Surtout au début, avoua Sonic. Sans doute parce que j’étais très concentré sur l’orientation. Maintenant ça va, je t’assure.
+— Ok. Mais je ne crois pas que ça vaille le coup, sincèrement.
+Cloud essaye un instant de s’imaginer à l’extérieur. En alerte, son cerveau rejette vivement l’idée. Il passe à un autre sujet :
+— Tu sais quoi ? J’ai visité la fosse des Mariannes hier… impressionnant !
+Sonic pense qu’il essayera, même si dernièrement il utilise son stand surtout pour faire du sport. Alors que son ami lui décrit ce qu’il a vu, il ne peut s’empêcher de penser à la sortie qu’il va faire demain.
+
+
+        Sonic se prépare pour une nouvelle escapade. Alors qu’il se demande quel temps il fait dehors, il remarque ses fenêtres opacifiées.
+        — Fenêtres, activer la transparence.
+        Les fenêtres révèlent alors l’extérieur, les maisons d’en face, et le ciel gris au-dessus. Sonic observe le ciel. Les nuages sombres, pelotonnés les uns contre les autres, laissent percer par endroits un gris lumineux. Sonic se dit que chacun de ces nuages doit être grand comme dix blocs de maison. Il n’a pas trouvé à quoi d’autre les comparer. Il ajoute un parapluie dans son sac, et enfile une veste imperméable.
+        Une fois dans la rue, il tourne directement à droite. Il est fier, il n’a pas peur d’avancer sans la tablette. Il se défie de la laisser dans son sac, au moins jusqu'au prochain croisement.
+        Sonic repense à l’idée farfelue qu’il a eu hier soir. Il imaginait un jour pouvoir aller chercher une livraison à pied, plutôt que ce soit un robot qui lui l’apporte. Il se demande quelle distance il devrait parcourir. Et s’il croiserait un humain, ou seulement des robots. L’idée lui plaît beaucoup, il se dit que ce serait une sacrée aventure, mais il doute que ce soit seulement possible.
+
+
+        Il commence à pleuvoir, de très fines gouttes, comme un brouillard mouillé. Sonic sort le parapluie de son sac, le fait tourner dans ses mains, et l’observe sous tous les angles. Il n’a aucune idée de comment l’ouvrir. Il lui vient à l’esprit qu’il n’a jamais eu à ouvrir un parapluie dans une simulation. Même quand il pleuvait. Il trouve finalement le bouton sur lequel appuyer, et se fait surprendre par la rapidité de l’ouverture. Il place le parapluie au-dessus de sa tête, mais se rend compte qu’il se fait mouiller quand même : avec le vent, la fine pluie vole partout.
+        Celle-ci lui mouille le visage, il sent les minuscules gouttes lui titiller les joues et le front. Il a l’impression que l’air est différent aujourd’hui, plus frais, plus vif. Sonic aime cet air lui remplir les poumons, à chaque inspiration. Il sait qu'il n’en manquera pas, le ciel au-dessus de lui en est rempli.
+Arrivé au croisement suivant, Sonic doute à nouveau : à droite, à gauche, ou tout droit. Avoir toujours autant de choix, de possibilités, il se dit qu’il faut qu’il s’y habitue. Parce qu’en vrai, il apprécie que toutes les routes lui soient ouvertes. Il continue tout droit.
+        
+        Sonic aperçoit, devant une maison, une personne. Celle-ci est tournée vers l’autre côté de la rue, elle ne le voit pas. En s’approchant, il distingue que c’est une femme. Il se demande si c’est la jeune femme au vélo. Depuis cette toute première sortie, il n’a croisé personne d’autre.
+        Elle n’a pas de veste, alors qu’il pleut encore. Elle continue à lui tourner le dos, immobile, se tenant les mains devant elle. Elle observe attentivement le bout de la rue. Sonic est maintenant à sa hauteur. Ce n’est pas la jeune femme au vélo, elle est plus jeune, peut-être une vingtaine d’années. Il espère ne pas lui faire peur.
+        — Euh, bonjour, dit-il avec une voix qu’il espère la plus ronde et douce possible.
+Elle sursaute avec un cri, et recule d’un bon mètre tout en se retournant. Sonic force un sourire, en enfonçant la tête dans les épaules.
+— Ouf ! dit-elle au bout d’un instant, vous m’avez fait vraiment peur.
+— Désolé ! Tu étais vraiment concentrée… Tu attends quelque chose ? Tout va bien ?
+        — Oui, rien d’important, juste que… un robot est venu me livrer, est entré, puis est reparti, sans rien me donner. Je me demandais s’il allait revenir. C’est la première fois que ça m’arrive.
+Sonic observe comment elle parle, ses expressions, le mouvement de ses mains. Il comprend plus que de simples mots. Il ressent combien c’est plus riche de parler à une vraie personne, dans la vraie vie.
+Maintenant c’est elle qui, intriguée, observe Sonic.
+— Et… toi ? Qu’est-ce que tu fais dehors ?
+Sonic se le demande lui-même.
+— Et bien, je me balade, sourit-il alors que la pluie continue à lui dégouliner des tempes. Ça m’arrive de sortir dernièrement, et, en fait, je crois que j’aime ça.
+— Quelle idée… avec ce temps en plus !
+Il hausse les épaules en souriant.
+Elle continue à le regarder, puis elle trouve étonnant qu’ils soient en train de discuter. Elle a du mal à le comprendre, mais elle trouve cet inconnu sympathique.
+— Tu voudrais essayer ? demande Sonic.
+— De quoi ? De m’aventurer dehors ? s’inquiète-t-elle. Non !
+Elle rigole nerveusement. Elle est intimidée maintenant, elle sent que cette proposition est de trop pour elle.
+— Je vais rentrer. Et bien… contente de t’avoir croisée, moi c’est Peach, dit-elle en osant lui tendre la main.
+— Moi c’est Sonic, enchanté également !
+Leurs mains se serrent, avec précaution, et se retirent.
+Elle se dirige vers la porte de la maison et l’ouvre.
+— Tu repasseras par ici, les jours de pluie ? ironise-t-elle.
+— C’est possible… Pourquoi pas ! sourit Sonic.
+— Peut-être que je te verrai passer, alors. Bye !
+— Bye ! salue Sonic en agitant la main alors que la porte se referme.
+
+
+Il pleut toujours, mais il ne s’en rend pas vraiment compte. Sonic se dit qu’il peut rentrer maintenant.
+Il n’est pas sûr de ce qui vient de se passer, de ce qui a changé. Il a l’impression d’avoir trouvé quelque chose qui prend beaucoup de place, et qui ne pèse rien.
+
+
+Et aussi, de tous les chemins qu’il aura à choisir, un déjà lui plaît.
