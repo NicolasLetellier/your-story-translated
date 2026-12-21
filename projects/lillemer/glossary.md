@@ -143,11 +143,14 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 |----|----|--------|----------|-----------------------------------|
 | à prendre avec des pincettes | s'ha d'agafar amb pinces | ✅ | adapt | §10.4. The same image exists in Catalan. |
 | assise en tailleur | asseguda amb les cames creuades | ✅ | adapt | §8.1. |
+| ça te va ? | et va bé? | ✅ | adapt | « Et toi, vivre ici, ça te va ? » §9.11. |
 | c'est déjà ça | ja és alguna cosa | ✅ | adapt | « mais c'est déjà ça ! ironisa-t-elle » §9.5. Translator's decision. |
 | ce bout de caillou | aquest tros de roca | ✅ | adapt | §8.12. Colloquial and slightly self-mocking. |
 | faire coucou (à) | fer adeu amb la mà / saludar | ✅ | adapt | « Tu peux lui faire coucou si tu veux » §7.7; the narration then says « saluer le drone » §7.8. Keep the playful vs neutral contrast. |
+| On y va ? | Som-hi? | ✅ | adapt | « Bon! On y va, Pépé ? » §9.14 → *Bé! Som-hi, iaiet?* Translator's decision. |
 | Ok (§9.15) | D'acord | ✅ | per case | « Ok, mais ne m'appelle pas comme ça » §9.15 → *D'acord, però no em diguis així*. Translator's decision (`style.md` rule 8). |
 | OK (§10.3) | Endavant | ✅ | per case | « OK, l'encouragea Simon. » §10.3. Encourages Nellie to go on. Translator's decision (`style.md` rule 8). |
+| trucs (plein de) | de tot | ✅ | per case | « Tu m'as expliqué plein de trucs » §9.9 → *M'has explicat de tot* (avoids repeating *coses* after « beaucoup de choses » → *un munt de coses*). Translator's decision. Check « un truc » §10.2 case by case. |
 | un gars du coin | un paio del poble | ✅ | adapt | §8.10. Colloquial; a local from Lillemer. Translator's decision. |
 
 ## Recurring expressions
@@ -163,8 +166,10 @@ Locations: **§s.p** = section *s*, paragraph *p* (as in `brief.md`). Terms mark
 | (la) nature | la natura | ✅ | translate | §2.15, §3.2, §3.3, §10.16. « La nature est plus forte que nous » ↔ « La nature peut être clémente, parfois » (present tense kept). |
 | prêt (être) | preparat (estar) | ✅ | translate | « Était-il prêt ? » §1.1 ×2 (Simon's FID echo of Nellie's question, asked just before the text opens); « Tu es prêt ? » §1.8 (her second asking, hence « Arrête de me demander »). Covers both senses, ready to sail and ready inside. Same word each time. |
 | s'accrocher / s'agripper | aferrar-se | ✅ | translate | « s'accrochaient » (buildings) §5.1; « en m'agrippant » §5.12. The clinging word; keep it if it returns (e.g. §8). |
+| grimaçant | fent una ganyota | ✅ | translate | « se sourirent en grimaçant » §9.16. |
 | se courber | ajupir-se | ✅ | translate | « se courba pour entrer » §8.1. |
 | se cramponner | arrapar-se | ✅ | translate | « je me suis cramponné au sol » §8.12 → *em vaig arrapar a terra*. Keep distinct from *aferrar-se* (« s'accrocher »), same paragraph. |
+| rire (un rire échappa à) | se li va escapar una rialla | ✅ | translate | « un rire échappa à Nellie » §9.16. |
 | s'adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15. Same verb each time. |
 | se dit Simon / se dit-il | va pensar (Simon) | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §10.18. Recurrent inner-voice tag; *va pensar* is more natural than *es va dir*. Use it consistently. |
 | scintiller / scintillant | espurnejar / espurnejant | ✅ | translate | « se mit à scintiller » §1.6; « bleue scintillante » §9.1. |
@@ -181,6 +186,7 @@ Expressive tags are kept, never flattened to *va dir* (`style.md` rule 3).
 | comprit | va entendre | ✅ | translate | « comprit Nellie » §8.7. |
 | grogna | va remugar | ✅ | translate | §1.9. |
 | ironisa-t-elle | va ironitzar | ✅ | translate | §9.5. |
+| marmonna | va remugar | ✅ | translate | §9.10. Translator's decision: same verb as « grogna » §1.9. |
 | l'encouragea | el va animar | ✅ | translate | §10.3. |
 | le taquina | el va picar | ✅ | adapt | « On y va, Pépé ? le taquina Nellie » §9.14. Translator's decision. Affectionate teasing (DIEC2 *picar*, to provoke). |
 | plaisanta | va bromejar | ✅ | translate | §7.7. |
