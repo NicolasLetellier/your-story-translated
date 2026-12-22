@@ -50,6 +50,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | coque | buc | ✅ | translate | §4.2. |
 | dériveur (grand) | (gran) bot d'orsa | ✅ | translate | §1.2, «entre un gran bot d'orsa i un veler petit». Translator's decision (not checked in Termcat). |
 | drone | dron | ✅ | translate | §7.4. |
+| échoué (sur la grève) | varat (a la platja) | ✅ | translate | §1.2, beached on purpose; not «encallat» (stuck by accident). |
 | éco-sourcés (matériaux) | (materials) ecoprocedents | ✅ | calque | §1.4, an invented compound (style.md). A coinage, with the prefix written solid (IEC). |
 | embarcation | embarcació | ✅ | translate | §5.4. |
 | étrave | proa | ✅ | translate | §1.10. |
@@ -65,8 +66,10 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | niveau de la mer / de l'eau | nivell del mar / de l'aigua | ✅ | translate | §2.15, §10.4–10.7. A fixed term, «del mar» even in Simon's voice. |
 | pleine mer | plenamar | ✅ | translate | §7.2. Brief. |
 | pointe avant | la proa | ✅ | translate | §5.4. |
+| prendre une bonne allure | agafar bona marxa | ✅ | translate | §1.10. |
 | relevé(s) | mesurament(s) | ✅ | translate | §1.5, §7.2, §10.2, §10.4. Brief. One term throughout. |
 | satellites de localisation | satèl·lits de localització | ✅ | translate | §7.2. |
+| s'incliner (le voilier) | escorar-se (es va escorar) | ✅ | translate | §1.10, a sailing boat heeling. |
 | scanner | escanejar | ✅ | translate | §7.5, §7.6. |
 | topographie / cartographier | topografia / cartografiar | ✅ | translate | §10.14 / §2.1. |
 | valise | maletí | ✅ | translate | §7.1, §7.2, §7.4, §7.8, §8.1. One word throughout. |
@@ -94,19 +97,23 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
-| (s')accrocher / (se) cramponner / (s')agripper / lâcher | aferrar-se / arrapar-se / agafar-se / deixar anar | ✅ | translate | §5.12 «agafant-me al batent», §8.12 «aferrar-me», «arrapat a terra», «deixar-lo anar», §5.9 «va deixar anar el veler». Vary as the source varies, and keep the gesture concrete (general brief, risk 9). |
-| (s')adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15, an echo. Brief. |
+| apprécier | apreciar | ✅ | translate | §1.6, §1.10, used the same way both times. |
 | contrôler / contrôle / maîtriser | controlar / control / dominar | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
+| débrouillarde | espavilada | ✅ | translate | §1.7, Simon's view of Nellie. |
 | elle (the grandmother, §11.3–11.4) | **one explicit «ella»**, the first time only | ✅ | adapt | «Avui, ella semblava gairebé somriure» (§11.3); then «Era amb ell…», «Feia temps que li ho reclamava». Brief, translation risk 1. |
 | finit-il par dire / répondit-il enfin | va acabar dient / va respondre per fi | ✅ | translate | §3.10, §8.6 / §2.10, Simon's delayed speech. |
+| grogner (grogna Simon) | remugar (va remugar Simon) | ✅ | translate | §1.9, the speech verb for Simon's gruffness. |
 | inondation (l') | la inundació | ✅ | translate | §2.6, §5.10. |
+| (le) coin (the area) | per aquí / d'aquí / de la zona | ✅ | adapt | §2.8, §4.11, §5.3, §9.12. Brief. « un coin du cockpit » (§1.4) → «un racó». |
 | lumière (la) | la llum | ✅ | translate | §5.12. Don't link it to the lamps of §8.8. |
 | mer (la) | **el mar** in narration; **la mar** in Simon's voice | ✅ | translate | Narration: §1.6 (first), §1.10, §9.1, §9.13. Simon: §2.1 ×2, §2.8, §5.3; « aller en mer » → «fer-se a la mar» (§1.6). Brief. |
 | monter (l'eau) | pujar | ✅ | translate | §1.3, §2.1, §5.12, §8.8, §10.5, §10.7, §10.12, the leitmotif. Brief. |
 | nature (la) est plus forte que nous / peut être clémente | la natura és més forta que nosaltres / la natura pot ser clement | ✅ | translate | §2.15 / §11.1, gnomic present: keep the present tense. |
-| (le) coin (the area) | per aquí / d'aquí / de la zona | ✅ | adapt | §2.8, §4.11, §5.3, §9.12. Brief. « un coin du cockpit » (§1.4) → «un racó». |
 | prêt (Était-il / Tu es) | preparat | ✅ | translate | §1.1 ×2, §1.8. Brief. |
+| (s')accrocher / (se) cramponner / (s')agripper / lâcher | aferrar-se / arrapar-se / agafar-se / deixar anar | ✅ | translate | §5.12 «agafant-me al batent», §8.12 «aferrar-me», «arrapat a terra», «deixar-lo anar», §5.9 «va deixar anar el veler». Vary as the source varies, and keep the gesture concrete (general brief, risk 9). |
+| (s')adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15, an echo. Brief. |
+| scintiller / scintillante | espurnejar / espurnejant | ✅ | translate | §1.6; again at §9.1 (« bleue scintillante »). |
 | se dit-il / se dit Simon | es va dir / es va dir Simon | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §11.3, the thought tags. |
 | survivre / survécu | sobreviure / sobreviscut | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
-| (une) construction (circulaire / surprenante) | (una) construcció | ✅ | translate | §5.3, §8.3, the narrator's word echoed by Nellie (general brief, risk 13). |
 | tempête | tempesta | ✅ | translate | §2.13. |
+| (une) construction (circulaire / surprenante) | (una) construcció | ✅ | translate | §5.3, §8.3, the narrator's word echoed by Nellie (general brief, risk 13). |

@@ -1,0 +1,58 @@
+[
+ {
+  "chunk": "01",
+  "source": "Lillemer.txt",
+  "range": "§1.1–§1.10",
+  "front": true,
+  "starts_section": true,
+  "chars": 2749
+ },
+ {
+  "chunk": "02",
+  "source": "Lillemer.txt",
+  "range": "§2.1–§2.20",
+  "front": false,
+  "starts_section": true,
+  "chars": 3423
+ },
+ {
+  "chunk": "03",
+  "source": "Lillemer.txt",
+  "range": "§3.1–§4.11",
+  "front": false,
+  "starts_section": true,
+  "chars": 2500
+ },
+ {
+  "chunk": "04",
+  "source": "Lillemer.txt",
+  "range": "§5.1–§6.1",
+  "front": false,
+  "starts_section": true,
+  "chars": 3837
+ },
+ {
+  "chunk": "05",
+  "source": "Lillemer.txt",
+  "range": "§7.1–§8.16",
+  "front": false,
+  "starts_section": true,
+  "chars": 3847
+ },
+ {
+  "chunk": "06",
+  "source": "Lillemer.txt",
+  "range": "§9.1–§10.15",
+  "front": false,
+  "starts_section": true,
+  "chars": 3312
+ },
+ {
+  "chunk": "07",
+  "source": "Lillemer.txt",
+  "range": "§11.1–§11.5",
+  "front": false,
+  "starts_section": true,
+  "chars": 1394
+ }
+]
