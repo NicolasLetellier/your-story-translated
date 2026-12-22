@@ -45,6 +45,7 @@ Do not open any other file: not the full source text in `P/source/`, `A/referenc
 - Follow the rules file: its standard, tense mappings, register, dialogue and quotation conventions, and terminology sources. Natural, uncalqued target language; colloquial stays colloquial.
 - Use every ✅ glossary rendering exactly, including per-case entries (they cite the § where each applies). Keep the fixed echoes the briefs and glossary list.
 - Apply both briefs' risks for the paragraphs in your chunk (they are cited by §).
+- Narration vs character voice: use the general brief's voice map to tell neutral narration from a character's voice in each paragraph, and the target brief's pairs for the words that change between them.
 - Keep the source's sentence shape: its sentence length, punctuation and paragraphing, its fragments and questions. Don't merge or split sentences. No added connectors, adverbs, explanations or emotion. Don't expand.
 - Source slips (typos, grammatical slips): translate what was meant, unless `style.md` or a brief says otherwise.
 

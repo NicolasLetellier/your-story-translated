@@ -38,6 +38,13 @@ Author, genre, period/setting, length, one-paragraph synopsis.
 ## Narrative voice
 Person, tense, focalisation, narrator's distance; shifts if any.
 
+### Voice map
+Where the narration is neutral and where a character's voice takes over, so that each target can apply its rules on narration vs character voice:
+- **Stretches**: which passages are neutral narration (action, description), which are a character's free indirect discourse (and whose), and which are dialogue, with locations. In close focalisation, say which sentences tip into the character's voice.
+- **Signals** that mark the switch in this text (questions, exclamations, « se dit-il »-type tags, "Yes," / "No," self-corrections, colloquial words in narration), with examples.
+- **What colours each voice**, from the source only: age, trade, origin, relationship to a place or a thing. Example: "has lived by the sea all his life, but is not a sailor". Don't decide renderings here.
+- **Words that occur in both narration and a character's voice** and may need different renderings in some languages, with locations for each use.
+
 ## Plot arc
 Main movements/sections with their location in the text (one line each).
 
@@ -79,6 +86,9 @@ Propose the target-language treatment per relationship (using the forms the rule
 
 ## Fixed renderings
 Kinship words, nicknames, leitmotif words and echoes from the general brief that need one fixed target rendering. Record them in the glossary too.
+
+## Narration vs character voice
+Apply the rules file's narration/voice principle to the general brief's voice map: for each word it lists, give the neutral rendering for narration and the character-voice rendering, with the § where each applies, and settle the borderline sentences it flags. Record the pairs in the glossary too. Write "None needed" if the language makes no such distinction here.
 
 ## Translation risks (<target language>)
 How the general brief's risks play out in this language (e.g. tense choices, grammatical gender, pronouns that keep or break an ambiguity), plus risks that only exist in this language, with location.

@@ -1,0 +1,112 @@
+# Glossary — Lillemer → Catalan
+
+Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
+
+"Brief" in the notes means the rendering is already settled in `brief.md` (the Catalan target brief), pending promotion to ✅ here.
+
+## Characters
+
+| FR | CA | Status | Strategy | Notes (first occurrence, context) |
+|----|----|--------|----------|-----------------------------------|
+| grand-mère (Simon's) | àvia; **la seva àvia** in §2.17, §6.1 | ✅ | translate | Brief. A bare «l'àvia» could be read as Nellie's grandmother. Never named; in §11 she is never named either (see « elle » below). |
+| grand-père | avi | ✅ | translate | §9.3, §9.7. Brief. Neutral; distinct from «Iaiet». |
+| jeune femme (la) | la jove | ✅ | translate | §1.3, the narrator's label for Nellie before the kinship is revealed. Don't replace it with her name or «la seva néta». |
+| jeunes (ces / les) | els joves | ✅ | translate | §2.3 (Simon grumbling), §3.9. |
+| Nellie | Nellie | ✅ | keep | §1.1. Bare name, with no article, vocative included (rules). |
+| Pépé | Iaiet | ✅ | adapt | §9.14, a teasing vocative. Brief. Capitalised as in the source. |
+| petite-fille | néta | ✅ | translate | §10.8, the first explicit mention of the kinship. |
+| Simon | Simon | ✅ | keep | §1.1. Bare name (rules). |
+| un gars du coin | un paio d'allà | ✅ | translate | §8.10, in Simon's speech. Brief. |
+| vieil homme (le) | el vell | ✅ | translate | §1.1, a narration label. Neutral, not pejorative in this context. |
+
+## Places
+
+| FR | CA | Status | Strategy | Notes (first occurrence, context) |
+|----|----|--------|----------|-----------------------------------|
+| baie (le fond de la) | el fons de la badia | ✅ | translate | §4.7. |
+| berge / rive | la riba | ✅ | translate | §5.4, §5.9, §9.1, §11.1, the islet's edge. |
+| butte (la) | el monticle | ✅ | translate | §8.10, in Simon's speech: «Deien que el monticle era de sorra». Keep it distinct from «turó» (« colline »). |
+| clocher | campanar | ✅ | translate | §5.2. |
+| colline | turó | ✅ | translate | §5.1, §8.7. |
+| colombier (le vieux) | el vell colomar | ✅ | translate | §5.3 onwards. Brief. Check it in Termcat or DIEC2. Not *colomer*, which is ambiguous with the pigeon keeper. |
+| côte / ligne de côte | costa / línia de costa | ✅ | translate | §2.1, §3.2, §9.2. |
+| digues | dics | ✅ | translate | §2.12, §2.15, §2.19. Termcat *dic*. |
+| église (l'ancienne) | l'antiga església | ✅ | translate | §5.2, §7.3. |
+| Europe du Nord | Europa del Nord | ✅ | translate | §10.4. |
+| grève | la platja | ✅ | translate | §1.2, a shore with small shells. « à la limite du bord de l'eau » follows: «just a la vora de l'aigua». |
+| îlot | illot | ✅ | translate | §5.1, §5.3, §11.1. |
+| Lillemer | Lillemer | ✅ | keep | Title, §2.4, §5.1, §10.4. No article. Never mention Brittany or the Marais de Dol (general brief). |
+| mairie (l'ancienne) | l'antic ajuntament | ✅ | translate | §5.2. |
+| marais (le) | els aiguamolls | ✅ | translate | §2.15, in Simon's speech: «Continuàvem vivint als aiguamolls». |
+
+## Setting & technical
+
+| FR | CA | Status | Strategy | Notes (first occurrence, context) |
+|----|----|--------|----------|-----------------------------------|
+| affaler (la grand-voile) | arriar | ✅ | translate | §5.4. |
+| barre (être à la) | ser al timó | ✅ | translate | §2.1. |
+| cligner de l'œil (dans tous les sens) | parpellejar (cap aquí i cap allà) | ✅ | translate | §2.3, Simon's grumbling about lens users. |
+| cockpit | banyera | ✅ | translate | §1.4, §11.1. «en un racó de la banyera» (§1.4). Translator's decision (not checked in Termcat). |
+| coque | buc | ✅ | translate | §4.2. |
+| dériveur (grand) | (gran) bot d'orsa | ✅ | translate | §1.2, «entre un gran bot d'orsa i un veler petit». Translator's decision (not checked in Termcat). |
+| drone | dron | ✅ | translate | §7.4. |
+| éco-sourcés (matériaux) | (materials) ecoprocedents | ✅ | calque | §1.4, an invented compound (style.md). A coinage, with the prefix written solid (IEC). |
+| embarcation | embarcació | ✅ | translate | §5.4. |
+| étrave | proa | ✅ | translate | §1.10. |
+| grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §11.1. |
+| hisser | hissar | ✅ | translate | §1.7, §11.1. |
+| houle | mar de fons | ✅ | translate | §1.6, a fixed term (masculine, even in Simon's voice). |
+| lentille (connectée) | lent (connectada) | ✅ | translate | §2.2–2.3. Brief. Never *lentilla*. |
+| marée basse / haute | marea baixa / alta | ✅ | translate | §2.8, §2.9, §5.1. |
+| marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
+| marées (grandes) | marees vives | ✅ | translate | §2.9. |
+| modélisation | modelització | ✅ | translate | §7.7. Termcat. |
+| montée des eaux | la pujada de les aigües | ✅ | translate | §3.2. Brief: it keeps «pujar» visible. |
+| niveau de la mer / de l'eau | nivell del mar / de l'aigua | ✅ | translate | §2.15, §10.4–10.7. A fixed term, «del mar» even in Simon's voice. |
+| pleine mer | plenamar | ✅ | translate | §7.2. Brief. |
+| pointe avant | la proa | ✅ | translate | §5.4. |
+| relevé(s) | mesurament(s) | ✅ | translate | §1.5, §7.2, §10.2, §10.4. Brief. One term throughout. |
+| satellites de localisation | satèl·lits de localització | ✅ | translate | §7.2. |
+| scanner | escanejar | ✅ | translate | §7.5, §7.6. |
+| topographie / cartographier | topografia / cartografiar | ✅ | translate | §10.14 / §2.1. |
+| valise | maletí | ✅ | translate | §7.1, §7.2, §7.4, §7.8, §8.1. One word throughout. |
+| vase | llot | ✅ | translate | §1.10 «empastifades de llot», §2.9 «cobert de llot». Brief (Simon's voice). |
+| vedette (grande, rouge) | una gran llanxa vermella | ✅ | translate | §8.12. Brief. |
+| voilier | veler | ✅ | translate | §1.2 onwards. |
+| vol stationnaire | vol estacionari | ✅ | translate | §7.5. Termcat. |
+
+## Cultural references
+
+| FR | CA | Status | Strategy | Notes (first occurrence, context) |
+|----|----|--------|----------|-----------------------------------|
+| à prendre avec des pincettes | s'ha d'agafar amb pinces | ✅ | adapt | §10.4, Nellie. Brief. |
+| avoir les pieds dans l'eau | tenir els peus a l'aigua | ✅ | translate | §5.2, the church. Brief. The literal image works in Catalan. |
+| c'est déjà ça | ja és alguna cosa | ✅ | adapt | §9.5, Nellie's irony. Brief. |
+| ce serait pas mal | no estaria malament | ✅ | adapt | §4.9, Simon, colloquial. Brief. |
+| en fin de compte | al final | ✅ | adapt | §1.5, Simon's free indirect discourse. Colloquial; «al capdavall» is too literary. |
+| être à la hauteur | estar a l'altura | ✅ | adapt | §9.3. |
+| faire coucou | fer hola | ✅ | adapt | §7.7, Nellie joking. Brief. |
+| Ok (§9.15) / OK (§10.3) | D'acord (§9.15) / Endavant (§10.3) | ✅ | adapt | A slip (style.md rule 8). Brief. |
+| plein de trucs / un truc | un munt de coses / una cosa | ✅ | adapt | §9.9, §10.2, Nellie, colloquial. |
+| une bonne fois pour toutes | d'una vegada per totes | ✅ | adapt | §1.5. |
+
+## Recurring expressions
+
+| FR | CA | Status | Strategy | Notes (first occurrence, context) |
+|----|----|--------|----------|-----------------------------------|
+| (s')accrocher / (se) cramponner / (s')agripper / lâcher | aferrar-se / arrapar-se / agafar-se / deixar anar | ✅ | translate | §5.12 «agafant-me al batent», §8.12 «aferrar-me», «arrapat a terra», «deixar-lo anar», §5.9 «va deixar anar el veler». Vary as the source varies, and keep the gesture concrete (general brief, risk 9). |
+| (s')adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15, an echo. Brief. |
+| contrôler / contrôle / maîtriser | controlar / control / dominar | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
+| elle (the grandmother, §11.3–11.4) | **one explicit «ella»**, the first time only | ✅ | adapt | «Avui, ella semblava gairebé somriure» (§11.3); then «Era amb ell…», «Feia temps que li ho reclamava». Brief, translation risk 1. |
+| finit-il par dire / répondit-il enfin | va acabar dient / va respondre per fi | ✅ | translate | §3.10, §8.6 / §2.10, Simon's delayed speech. |
+| inondation (l') | la inundació | ✅ | translate | §2.6, §5.10. |
+| lumière (la) | la llum | ✅ | translate | §5.12. Don't link it to the lamps of §8.8. |
+| mer (la) | **el mar** in narration; **la mar** in Simon's voice | ✅ | translate | Narration: §1.6 (first), §1.10, §9.1, §9.13. Simon: §2.1 ×2, §2.8, §5.3; « aller en mer » → «fer-se a la mar» (§1.6). Brief. |
+| monter (l'eau) | pujar | ✅ | translate | §1.3, §2.1, §5.12, §8.8, §10.5, §10.7, §10.12, the leitmotif. Brief. |
+| nature (la) est plus forte que nous / peut être clémente | la natura és més forta que nosaltres / la natura pot ser clement | ✅ | translate | §2.15 / §11.1, gnomic present: keep the present tense. |
+| (le) coin (the area) | per aquí / d'aquí / de la zona | ✅ | adapt | §2.8, §4.11, §5.3, §9.12. Brief. « un coin du cockpit » (§1.4) → «un racó». |
+| prêt (Était-il / Tu es) | preparat | ✅ | translate | §1.1 ×2, §1.8. Brief. |
+| se dit-il / se dit Simon | es va dir / es va dir Simon | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §11.3, the thought tags. |
+| survivre / survécu | sobreviure / sobreviscut | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
+| (une) construction (circulaire / surprenante) | (una) construcció | ✅ | translate | §5.3, §8.3, the narrator's word echoed by Nellie (general brief, risk 13). |
+| tempête | tempesta | ✅ | translate | §2.13. |
