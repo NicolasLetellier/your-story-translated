@@ -44,6 +44,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
 | affaler (la grand-voile) | arriar | ✅ | translate | §5.4. |
+| aileron | aleta | ✅ | translate | §4.4, the dolphins. |
 | barre (être à la) | ser al timó | ✅ | translate | §2.1. |
 | carcasses de voitures | carcasses dels cotxes | ✅ | translate | §2.9. |
 | charpentes écroulées | bigues esfondrades | ✅ | translate | §2.9, the ruins at low tide. Translator's decision. |
@@ -51,6 +52,8 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | cockpit | banyera | ✅ | translate | §1.4, §11.1. «en un racó de la banyera» (§1.4). Translator's decision (not checked in Termcat). |
 | coque | buc | ✅ | translate | §4.2. |
 | dériveur (grand) | (gran) bot d'orsa | ✅ | translate | §1.2, «entre un gran bot d'orsa i un veler petit». Translator's decision (not checked in Termcat). |
+| dauphin | dofí | ✅ | translate | §4.1 onwards. |
+| dos rond | llom rodó | ✅ | translate | §4.4, the dolphins. |
 | drone | dron | ✅ | translate | §7.4. |
 | échoué (sur la grève) | varat (a la platja) | ✅ | translate | §1.2, beached on purpose; not «encallat» (stuck by accident). |
 | éco-sourcés (matériaux) | (materials) ecoprocedents | ✅ | calque | §1.4, an invented compound (style.md). A coinage, with the prefix written solid (IEC). |
@@ -89,6 +92,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | avoir les pieds dans l'eau | tenir els peus a l'aigua | ✅ | translate | §5.2, the church. Brief. The literal image works in Catalan. |
 | c'est déjà ça | ja és alguna cosa | ✅ | adapt | §9.5, Nellie's irony. Brief. |
 | ce serait pas mal | no estaria malament | ✅ | adapt | §4.9, Simon, colloquial. Brief. |
+| après tout | al final | ✅ | adapt | §3.8, Nellie, spoken. Not «al cap i a la fi». Same phrase as « en fin de compte » (§1.5). |
 | en fin de compte | al final | ✅ | adapt | §1.5, Simon's free indirect discourse. Colloquial; «al capdavall» is too literary. |
 | être à la hauteur | estar a l'altura | ✅ | adapt | §9.3. |
 | faire coucou | fer hola | ✅ | adapt | §7.7, Nellie joking. Brief. |
@@ -100,7 +104,9 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 
 | FR | CA | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
+| acquiesça | va assentir | ✅ | translate | §3.4. |
 | apprécier | apreciar | ✅ | translate | §1.6, §1.10, used the same way both times. |
+| catastrophes | catàstrofes | ✅ | translate | §3.5. Distinct from « drame » → «tragèdia» (§2.9). |
 | contrôler / contrôle / maîtriser | controlar / control / dominar | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
 | débrouillarde | espavilada | ✅ | translate | §1.7, Simon's view of Nellie. |
 | drame | tragèdia | ✅ | translate | §2.9. Not «drama» (calque) or «catàstrofe» (kept for « catastrophes », §3.5). |
@@ -111,6 +117,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | (le) coin (the area) | per aquí / d'aquí / de la zona | ✅ | adapt | §2.8, §4.11, §5.3, §9.12. Brief. « un coin du cockpit » (§1.4) → «un racó». |
 | lumière (la) | la llum | ✅ | translate | §5.12. Don't link it to the lamps of §8.8. |
 | mer (la) | **el mar** in narration; **la mar** in Simon's voice | ✅ | translate | Narration: §1.6 (first), §1.10, §9.1, §9.13. Simon: §2.1 ×2, §2.8, §5.3; « aller en mer » → «fer-se a la mar» (§1.6). Brief. |
+| métier | feina | ✅ | translate | §2.1 «Tenia la feina assegurada», §3.2 «La meva feina», §9.9. Not «ofici». « travail » (§2.1) is also «feina». |
 | monter (l'eau) | pujar | ✅ | translate | §1.3, §2.1, §5.12, §8.8, §10.5, §10.7, §10.12, the leitmotif. Brief. |
 | nature (la) est plus forte que nous / peut être clémente | la natura és més forta que nosaltres / la natura pot ser clement | ✅ | translate | §2.15 / §11.1, gnomic present: keep the present tense. |
 | prêt (Était-il / Tu es) | preparat | ✅ | translate | §1.1 ×2, §1.8. Brief. |
@@ -118,6 +125,8 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | (s')accrocher / (se) cramponner / (s')agripper / lâcher | aferrar-se / arrapar-se / agafar-se / deixar anar | ✅ | translate | §5.12 «agafant-me al batent», §8.12 «aferrar-me», «arrapat a terra», «deixar-lo anar», §5.9 «va deixar anar el veler». Vary as the source varies, and keep the gesture concrete (general brief, risk 9). |
 | (s')adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15, an echo. Brief. |
 | scintiller / scintillante | espurnejar / espurnejant | ✅ | translate | §1.6; again at §9.1 (« bleue scintillante »). |
+| s'écria (speech verb) | va exclamar | ✅ | translate | §4.1. |
+| s'enthousiasma (speech verb) | es va entusiasmar | ✅ | translate | §4.5. |
 | se dit-il / se dit Simon | es va dir / es va dir Simon | ✅ | translate | §1.4, §1.7, §5.3, §5.9, §11.3, the thought tags. |
 | survivre / survécu | sobreviure / sobreviscut | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
 | tempête | tempesta | ✅ | translate | §2.13. |
