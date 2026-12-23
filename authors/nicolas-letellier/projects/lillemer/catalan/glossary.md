@@ -10,11 +10,11 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 |----|----|--------|----------|-----------------------------------|
 | grand-mère (Simon's) | àvia; **la seva àvia** in §2.17, §6.1 | ✅ | translate | Brief. A bare «l'àvia» could be read as Nellie's grandmother. Never named; in §11 she is never named either (see « elle » below). |
 | grand-père | avi | ✅ | translate | §9.3, §9.7. Brief. Neutral; distinct from «Iaiet». |
-| jeune femme (la) | la jove | ✅ | translate | §1.3, the narrator's label for Nellie before the kinship is revealed. Don't replace it with her name or «la seva néta». |
+| jeune femme (la) | la jove | ✅ | translate | §1.3, the narrator's label for Nellie before the kinship is revealed. Don't replace it with her name or «la seva neta». |
 | jeunes (ces / les) | els joves | ✅ | translate | §2.3 (Simon grumbling), §3.9. |
 | Nellie | Nellie | ✅ | keep | §1.1. Bare name, with no article, vocative included (rules). |
 | Pépé | Iaiet | ✅ | adapt | §9.14, a teasing vocative. Brief. Capitalised as in the source. |
-| petite-fille | néta | ✅ | translate | §10.8, the first explicit mention of the kinship. |
+| petite-fille | neta | ✅ | translate | §10.8, the first explicit mention of the kinship. |
 | Simon | Simon | ✅ | keep | §1.1. Bare name (rules). |
 | un gars du coin | un paio d'allà | ✅ | translate | §8.10, in Simon's speech. Brief. |
 | vieil homme (le) | el vell | ✅ | translate | §1.1, a narration label. Neutral, not pejorative in this context. |
@@ -45,6 +45,8 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 |----|----|--------|----------|-----------------------------------|
 | affaler (la grand-voile) | arriar | ✅ | translate | §5.4. |
 | aileron | aleta | ✅ | translate | §4.4, the dolphins. |
+| augmentation / augmenter (level) | augment / augmentar | ✅ | translate | §10.4, §10.5, §10.7. For « niveau » only; the water itself takes «pujar». |
+| bande herbeuse | franja d'herba | ✅ | translate | §9.1. |
 | barre (être à la) | ser al timó | ✅ | translate | §2.1. |
 | battant (window) | marc | ✅ | adapt | §5.12, «agafant-me al marc». Translator's decision. |
 | biper | fer bips | ✅ | translate | §7.4, the case. |
@@ -54,6 +56,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | charpentes squelettiques | bigues esquelètiques | ✅ | translate | §5.2. Same word as «bigues esfondrades» (§2.9). |
 | cligner de l'œil (dans tous les sens) | parpellejar (cap aquí i cap allà) | ✅ | translate | §2.3, Simon's grumbling about lens users. |
 | cockpit | banyera | ✅ | translate | §1.4, §11.1. «en un racó de la banyera» (§1.4). Translator's decision (not checked in Termcat). |
+| changement de tendance ponctuel | canvi de tendència puntual | ✅ | translate | §10.7, Nellie, technical. |
 | clignoter (voyant) | parpellejar | ✅ | translate | §7.4. Same verb as « cligner de l'œil » (§2.3). |
 | coque | buc | ✅ | translate | §4.2. |
 | dériveur (grand) | (gran) bot d'orsa | ✅ | translate | §1.2, «entre un gran bot d'orsa i un veler petit». Translator's decision (not checked in Termcat). |
@@ -133,8 +136,12 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | gronder (l'eau) | rugir | ✅ | translate | §8.8. Translator's decision. |
 | hocha la tête | va fer que sí amb el cap | ✅ | translate | §5.11. « hochement de tête » (§1.2) is «va assentir amb el cap». |
 | inondation (l') | la inundació | ✅ | translate | §2.6, §5.10. |
+| ironisa (speech verb) | va ironitzar | ✅ | translate | §9.5. |
+| l'encouragea (speech verb) | la va animar | ✅ | translate | §10.3. |
+| le taquina (speech verb) | el va punxar | ✅ | translate | §9.14. |
 | (le) coin (the area) | per aquí / d'aquí / de la zona | ✅ | adapt | §2.8, §4.11, §5.3, §9.12. Brief. « un coin du cockpit » (§1.4) → «un racó». |
 | lumière (la) | la llum | ✅ | translate | §5.12. Don't link it to the lamps of §8.8. |
+| marmonna | va remugar | ✅ | translate | §9.10. Same verb as « grogna » (§1.9). Translator's decision. |
 | mer (la) | **el mar** in narration; **la mar** in Simon's voice | ✅ | translate | Narration: §1.6 (first), §1.10, §9.1, §9.13. Simon: §2.1 ×2, §2.8, §5.3; « aller en mer » → «fer-se a la mar» (§1.6). Brief. |
 | métier | feina | ✅ | translate | §2.1 «Tenia la feina assegurada», §3.2 «La meva feina», §9.9. Not «ofici». « travail » (§2.1) is also «feina». |
 | monter (l'eau) | pujar | ✅ | translate | §1.3, §2.1, §5.12, §8.8, §10.5, §10.7, §10.12, the leitmotif. Brief. |

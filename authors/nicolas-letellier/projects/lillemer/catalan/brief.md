@@ -19,7 +19,7 @@ Record all of these in the glossary.
 - **Kinship**:
   - « grand-père » → **avi** (§9.3, §9.7). Keep it distinct from the teasing «Iaiet».
   - « grand-mère » → **àvia**. In §2.17 and §6.1 write **«la seva àvia»**, not «l'àvia». A bare «l'àvia» could be read as Nellie's grandmother.
-  - « petite-fille » → **néta** (§10.8).
+  - « petite-fille » → **neta** (§10.8).
 - **« Était-il prêt ? » / « Tu es prêt ? »** (§1.1, §1.8) → **«Estava preparat?» / «Estàs preparat?»**. Use *preparat* rather than *a punt*: Nellie means it practically, Simon hears it emotionally, and *preparat* carries both.
 - **The water rising** → **pujar** throughout:
   - «L'aigua ja ha pujat prou» (§1.3);
