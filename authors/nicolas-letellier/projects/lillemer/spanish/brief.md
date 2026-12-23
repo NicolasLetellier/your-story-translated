@@ -75,7 +75,7 @@ The general brief's voice map gives Simon the only voice outside dialogue. Spani
    - «No lo he contado muchas veces» (§5.16);
    - «He conectado el maletín…» (§7.2);
    - «¿He sido un buen abuelo?», «has sido un buen abuelo» (§9.3, §9.7);
-   - «nos has enseñado» (§9.5), «he aprendido muchas cosas contigo» (§9.9);
+   - «nos has enseñado» (§9.5), «he aprendido mucho contigo» (§9.9);
    - «Ya he viajado bastante» (§9.12).
 
    So the contrast between narration and testimony (general brief, "Narrative voice") disappears in Spanish: both use the perfecto simple. First person, short sentences and plain words must carry the orality. Don't compensate with the compuesto.
@@ -93,7 +93,7 @@ The general brief's voice map gives Simon the only voice outside dialogue. Spani
    - « avait déjà les pieds dans l'eau » → «ya tenía los pies en el agua» (§5.2): the image works literally, so keep it;
    - « toucher terre » → «tocar tierra» (§5.4);
    - « faire coucou » → «Puedes decirle hola, si quieres» (§7.7);
-   - « pas été à la hauteur » → «no estuve a la altura» (§9.3);
+   - « pas été à la hauteur » → «no he estado a la altura» (§9.3);
    - « c'est déjà ça » → «algo es algo» (§9.5);
    - « à prendre avec des pincettes » → «hay que cogerlo con pinzas» (§10.4).
 9. **Settled in the glossary**: « éco-sourcés » (§1.4), « surélevées » (§2.12), « grandes marées » and « marée d'équinoxe » (§2.9, §2.13).

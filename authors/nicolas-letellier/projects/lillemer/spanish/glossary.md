@@ -148,9 +148,11 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | à l'époque | en aquella época | ✅ | translate | §2.12, §3.5. |
 | acquiesça | asintió | ✅ | translate | §1.2 («asintió con la cabeza»), §3.4. |
 | apprécier | disfrutar (de) | ✅ | translate | §1.6, §1.10, §2.8. Not *apreciar*. |
+| augmenter à nouveau | volver a aumentar | ✅ | translate | §10.7, the water level. |
 | catastrophes | catástrofes | ✅ | translate | §3.5. |
 | commenta | comentó | ✅ | translate | §7.2. |
 | comprit Nellie | comprendió Nellie | ✅ | translate | §8.7, used as a speech verb. |
+| consécutive | consecutivo | ✅ | translate | §10.4: «el tercer año consecutivo». |
 | (une) construction (circulaire / surprenante) | (una) construcción (circular / sorprendente) | ✅ | translate | §5.3, §8.3. Brief: echo. |
 | contrôler / contrôle / je maîtrise | controlar / control / domino la situación | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
 | croiser (the dolphins) | cruzarse con | ✅ | translate | §4.11. |
@@ -180,6 +182,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | prendre une inspiration | tomar aire | ✅ | translate | §8.1. |
 | prêt (Était-il / Tu es) | ¿Estaba preparado? / ¿Estás preparado? | ✅ | translate | §1.1 twice, §1.8. Brief. |
 | (je) prie | Pido al cielo | ✅ | translate | §8.15: «Pido al cielo que no vivas nada parecido». |
+| Qu'allait-il faire / qu'est-ce que tu vas faire | ¿Qué iba a hacer? / ¿qué vas a hacer? | ✅ | translate | §9.2 / §10.12. Echo: keep the same verb. |
 | réclamer | reclamar (§5.3) / pedir (§11.4) | ✅ | translate | Brief, confirmed: no echo. |
 | remarqua | observó (§2.13) / advirtió (§9.1) | ✅ | translate | Speech in §2.13, perception in §9.1. |
 | réussir à | conseguir | ✅ | translate | §5.12 twice, §5.15, §6.1. Keep the echo «consiguió decir» / «Había conseguido hablar». |
@@ -194,6 +197,9 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | s'enthousiasma | se entusiasmó | ✅ | translate | §4.5. |
 | se réfugier | refugiarse | ✅ | translate | §8.6. |
 | sentir | sentir | ✅ | translate | §11.3–11.4. Brief. |
+| se sourire en grimaçant | sonreírse con una mueca | ✅ | translate | §9.16. |
+| sourire à moitié | sonreír a medias | ✅ | translate | §9.6. |
 | survivre / survécu | sobrevivir / había sobrevivido | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
 | tempête | temporal | ✅ | translate | §2.13. The usual word in Spain for a storm at sea and on the coast. |
 | tonalités familières | tonalidades familiares | ✅ | translate | §1.10, the colours of the sea. |
+| un rire échappa à | se le escapó una risa | ✅ | translate | §9.16, Nellie. |
