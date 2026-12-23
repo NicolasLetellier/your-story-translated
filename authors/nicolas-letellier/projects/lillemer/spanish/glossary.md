@@ -52,6 +52,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | barre (être à la) | estar al timón | ✅ | translate | §2.1. |
 | battant (window) | marco | ✅ | translate | §5.12. |
 | biper | pitar | ✅ | translate | §7.4. |
+| bourdonnement | zumbido | ✅ | translate | §7.4, the drone. |
 | bout de caillou | trozo de roca | ✅ | translate | §8.12, Simon's speech. Not «cacho», too rough for the moment. |
 | carcasses de voitures | carcasas de coches | ✅ | translate | §2.9. *Coche*, not *carro* or *auto*. |
 | casquette / visière | gorra / visera | ✅ | translate | §1.6, §11.2. |
@@ -70,6 +71,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | échoué | varado | ✅ | translate | §1.2. Beached, not wrecked. |
 | éco-sourcés (matériaux) | materiales ecosostenibles | ✅ | adapt | §1.4. One word, no hyphen. |
 | embarcation | embarcación | ✅ | translate | §5.4. |
+| équipements électroniques | equipos electrónicos | ✅ | translate | §7.1. |
 | étrave / pointe avant / l'avant | proa | ✅ | translate | §1.10, §5.4, §5.9. *Roda* is exact for « étrave » but too specialised here. |
 | fendre la surface | cortar la superficie | ✅ | translate | §4.4, the dolphins. |
 | gourde | cantimplora | ✅ | translate | §8.13. |
@@ -87,9 +89,11 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | modélisation | modelización | ✅ | translate | §7.7. |
 | mollir / forcir (le vent) | amainar / arreciar | ✅ | translate | §3.1, §11.2. |
 | montée des eaux | la subida de las aguas | ✅ | translate | §3.2. Brief. |
+| mur (dovecote) | muro | ✅ | translate | §8.1, §8.2. « pans de murs » (§2.9) is «trozos de pared». |
 | niches | nidales | ✅ | translate | §8.2. Not «nichos», which suggests cemetery niches. |
 | niveau de la mer / de l'eau | nivel del mar / del agua | ✅ | translate | §2.15, §10.4. Fixed term, also in Simon's speech. Brief. |
 | pans de murs | trozos de pared | ✅ | translate | §2.9. |
+| ouverture | abertura | ✅ | translate | §8.1, §8.2. |
 | par-dessus bord | por la borda | ✅ | translate | §11.4, with «tendió la mano». |
 | pente (herbeuse) | pendiente (de hierba) | ✅ | translate | §5.2, §5.4. |
 | photo | foto | ✅ | translate | §11.3, §11.5. Never «ella», only «la». |
@@ -98,6 +102,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | plisser les yeux | entornar los ojos | ✅ | translate | §1.6. Distinct from «guiñar los ojos» (§2.3). |
 | prendre une bonne allure | coger buena velocidad | ✅ | translate | §1.10. |
 | relevé(s) | medición / mediciones | ✅ | translate | §1.5, §7.2, §10.2, §10.4. Brief. |
+| roche | roca | ✅ | translate | §8.10. Same word as «trozo de roca» (§8.12). |
 | ruines | ruinas | ✅ | translate | §1.10. |
 | satellites de localisation | satélites de posicionamiento | ✅ | translate | §7.2. |
 | scanner | escanear | ✅ | translate | §7.5, §7.6. |
@@ -169,8 +174,10 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | métier / travail | profesión / trabajo | ✅ | translate | §2.1, §3.2, §9.9 / §2.1. |
 | monter (l'eau) | subir | ✅ | translate | §1.3 onwards. Brief: leitmotif. |
 | nature (la) est plus forte que nous / peut être clémente | la naturaleza es más fuerte que nosotros / puede ser clemente | ✅ | translate | §2.15 / §11.1. Present tense in both. |
+| paniquer | entrar en pánico | ✅ | translate | §8.10. |
 | pire / le pire | peor / lo peor | ✅ | translate | §2.15 / §2.20. Echo: keep both. |
 | plaisanta | bromeó | ✅ | translate | §7.7. |
+| prendre une inspiration | tomar aire | ✅ | translate | §8.1. |
 | prêt (Était-il / Tu es) | ¿Estaba preparado? / ¿Estás preparado? | ✅ | translate | §1.1 twice, §1.8. Brief. |
 | (je) prie | Pido al cielo | ✅ | translate | §8.15: «Pido al cielo que no vivas nada parecido». |
 | réclamer | reclamar (§5.3) / pedir (§11.4) | ✅ | translate | Brief, confirmed: no echo. |
@@ -185,6 +192,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | se faire engloutir | ser engullido | ✅ | translate | §11.1. |
 | s'écria | exclamó | ✅ | translate | §4.1. |
 | s'enthousiasma | se entusiasmó | ✅ | translate | §4.5. |
+| se réfugier | refugiarse | ✅ | translate | §8.6. |
 | sentir | sentir | ✅ | translate | §11.3–11.4. Brief. |
 | survivre / survécu | sobrevivir / había sobrevivido | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
 | tempête | temporal | ✅ | translate | §2.13. The usual word in Spain for a storm at sea and on the coast. |
