@@ -63,11 +63,13 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | coque | casco | ✅ | translate | §4.2. |
 | dauphin | delfín | ✅ | translate | §4.1. |
 | dériveur (grand) | bote de vela (grande) | ✅ | translate | §1.2, contrasted with « petit voilier » («velero pequeño»). |
+| dos rond | lomo redondo | ✅ | translate | §4.4, dolphin. |
 | drone | dron | ✅ | translate | §7.4. Plural *drones*. |
 | échoué | varado | ✅ | translate | §1.2. Beached, not wrecked. |
 | éco-sourcés (matériaux) | materiales ecosostenibles | ✅ | adapt | §1.4. One word, no hyphen. |
 | embarcation | embarcación | ✅ | translate | §5.4. |
 | étrave / pointe avant / l'avant | proa | ✅ | translate | §1.10, §5.4, §5.9. *Roda* is exact for « étrave » but too specialised here. |
+| fendre la surface | cortar la superficie | ✅ | translate | §4.4, the dolphins. |
 | gourde | cantimplora | ✅ | translate | §8.13. |
 | grand-voile | vela mayor | ✅ | translate | §1.7, §1.10, §5.4, §11.1. |
 | hauteurs (monter sur les) | subir a lo alto | ✅ | translate | §8.6. |
@@ -135,6 +137,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | FR | ES | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
 | à l'abri | a salvo | ✅ | translate | §2.15. |
+| à l'époque | en aquella época | ✅ | translate | §2.12, §3.5. |
 | acquiesça | asintió | ✅ | translate | §1.2 («asintió con la cabeza»), §3.4. |
 | apprécier | disfrutar (de) | ✅ | translate | §1.6, §1.10, §2.8. Not *apreciar*. |
 | catastrophes | catástrofes | ✅ | translate | §3.5. |
@@ -142,9 +145,11 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | comprit Nellie | comprendió Nellie | ✅ | translate | §8.7, used as a speech verb. |
 | (une) construction (circulaire / surprenante) | (una) construcción (circular / sorprendente) | ✅ | translate | §5.3, §8.3. Brief: echo. |
 | contrôler / contrôle / je maîtrise | controlar / control / domino la situación | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
+| croiser (the dolphins) | cruzarse con | ✅ | translate | §4.11. |
 | débrouillarde | espabilada | ✅ | translate | §1.7, Simon's thoughts: «muy espabilada». |
 | drame | tragedia | ✅ | translate | §2.9. |
 | elle (the grandmother, §11.3–11.4) | ella, in exactly two places | ✅ | adapt | «Hoy, ella casi parecía sonreír» (§11.3); «Hacía tiempo que ella se lo pedía» (§11.4). Brief. |
+| envie de contrôle | ganas de control | ✅ | translate | §3.2, Nellie's speech: «unas ganas de control». |
 | finit-il par dire / répondit-il enfin | dijo por fin / respondió al fin | ✅ | translate | §3.10, §8.6 / §2.10. |
 | grogna Simon | gruñó Simon | ✅ | translate | §1.9. |
 | gronder (l'eau) | rugir | ✅ | translate | §8.8. |
@@ -155,6 +160,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | le taquina | lo pinchó | ✅ | translate | §9.14. *Lo*, per the rules. |
 | (le) coin (the area) | por aquí / de por aquí | ✅ | translate | §2.8, §4.11, §5.3, §8.10, §9.12. Brief. |
 | lumière (la) | la luz | ✅ | translate | §5.12. Not linked to the lamps of §8.8. |
+| manières de faire | manera de hacer las cosas | ✅ | translate | §3.5. |
 | marmonner | gruñir | ✅ | translate | §9.10. |
 | mer (la) | **el mar** (narration) / **la mar** (Simon's voice) | ✅ | translate | Brief, confirmed; the § lists are there. |
 | métier / travail | profesión / trabajo | ✅ | translate | §2.1, §3.2, §9.9 / §2.1. |
