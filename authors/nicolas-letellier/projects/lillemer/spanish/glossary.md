@@ -85,6 +85,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | montée des eaux | la subida de las aguas | ✅ | translate | §3.2. Brief. |
 | niches | nidales | ✅ | translate | §8.2. Not «nichos», which suggests cemetery niches. |
 | niveau de la mer / de l'eau | nivel del mar / del agua | ✅ | translate | §2.15, §10.4. Fixed term, also in Simon's speech. Brief. |
+| pans de murs | trozos de pared | ✅ | translate | §2.9. |
 | par-dessus bord | por la borda | ✅ | translate | §11.4, with «tendió la mano». |
 | pente (herbeuse) | pendiente (de hierba) | ✅ | translate | §5.2, §5.4. |
 | photo | foto | ✅ | translate | §11.3, §11.5. Never «ella», only «la». |
@@ -98,7 +99,8 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | scanner | escanear | ✅ | translate | §7.5, §7.6. |
 | schiste noir | esquisto negro | ✅ | translate | §5.3. *Pizarra* is slate. |
 | se balancer (le bateau) | mecerse | ✅ | translate | §11.1. |
-| surélever (les digues) | elevar | ✅ | translate | §2.12: «Ya los habían elevado una vez». |
+| se désagréger | deshacerse | ✅ | translate | §2.9, the buildings in the water. |
+| surélever (les digues) | elevar | ✅ | translate | §2.12: «Ya se habían elevado una vez». |
 | monter (les digues) | levantar | ✅ | translate | §2.15. Brief. |
 | topographie / cartographier | topografía / cartografiar | ✅ | translate | §2.1, §10.14. |
 | trapue | achaparrada | ✅ | translate | §5.3. Brief. |
@@ -132,6 +134,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 
 | FR | ES | Status | Strategy | Notes (first occurrence, context) |
 |----|----|--------|----------|-----------------------------------|
+| à l'abri | a salvo | ✅ | translate | §2.15. |
 | acquiesça | asintió | ✅ | translate | §1.2 («asintió con la cabeza»), §3.4. |
 | apprécier | disfrutar (de) | ✅ | translate | §1.6, §1.10, §2.8. Not *apreciar*. |
 | catastrophes | catástrofes | ✅ | translate | §3.5. |
@@ -157,6 +160,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | métier / travail | profesión / trabajo | ✅ | translate | §2.1, §3.2, §9.9 / §2.1. |
 | monter (l'eau) | subir | ✅ | translate | §1.3 onwards. Brief: leitmotif. |
 | nature (la) est plus forte que nous / peut être clémente | la naturaleza es más fuerte que nosotros / puede ser clemente | ✅ | translate | §2.15 / §11.1. Present tense in both. |
+| pire / le pire | peor / lo peor | ✅ | translate | §2.15 / §2.20. Echo: keep both. |
 | plaisanta | bromeó | ✅ | translate | §7.7. |
 | prêt (Était-il / Tu es) | ¿Estaba preparado? / ¿Estás preparado? | ✅ | translate | §1.1 twice, §1.8. Brief. |
 | (je) prie | Pido al cielo | ✅ | translate | §8.15: «Pido al cielo que no vivas nada parecido». |
