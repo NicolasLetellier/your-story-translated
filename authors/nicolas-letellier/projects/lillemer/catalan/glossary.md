@@ -47,11 +47,14 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | aileron | aleta | ✅ | translate | §4.4, the dolphins. |
 | barre (être à la) | ser al timó | ✅ | translate | §2.1. |
 | battant (window) | marc | ✅ | adapt | §5.12, «agafant-me al marc». Translator's decision. |
+| biper | fer bips | ✅ | translate | §7.4, the case. |
+| bout de caillou | tros de pedra | ✅ | translate | §8.12, Simon, colloquial. |
 | carcasses de voitures | carcasses dels cotxes | ✅ | translate | §2.9. |
 | charpentes écroulées | bigues esfondrades | ✅ | translate | §2.9, the ruins at low tide. Translator's decision. |
 | charpentes squelettiques | bigues esquelètiques | ✅ | translate | §5.2. Same word as «bigues esfondrades» (§2.9). |
 | cligner de l'œil (dans tous les sens) | parpellejar (cap aquí i cap allà) | ✅ | translate | §2.3, Simon's grumbling about lens users. |
 | cockpit | banyera | ✅ | translate | §1.4, §11.1. «en un racó de la banyera» (§1.4). Translator's decision (not checked in Termcat). |
+| clignoter (voyant) | parpellejar | ✅ | translate | §7.4. Same verb as « cligner de l'œil » (§2.3). |
 | coque | buc | ✅ | translate | §4.2. |
 | dériveur (grand) | (gran) bot d'orsa | ✅ | translate | §1.2, «entre un gran bot d'orsa i un veler petit». Translator's decision (not checked in Termcat). |
 | dauphin | dofí | ✅ | translate | §4.1 onwards. |
@@ -61,16 +64,21 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | éco-sourcés (matériaux) | (materials) ecoprocedents | ✅ | calque | §1.4, an invented compound (style.md). A coinage, with the prefix written solid (IEC). |
 | embarcation | embarcació | ✅ | translate | §5.4. |
 | étrave | proa | ✅ | translate | §1.10. |
+| gourde | cantimplora | ✅ | translate | §8.13. |
 | grand-voile | vela major | ✅ | translate | §1.7, §1.10, §5.4, §11.1. |
+| hauteurs (les) | les parts altes | ✅ | translate | §8.6, Simon's speech. |
 | hisser | hissar | ✅ | translate | §1.7, §11.1. |
 | houle | mar de fons | ✅ | translate | §1.6, a fixed term (masculine, even in Simon's voice). |
+| lampes | llanternes | ✅ | translate | §8.8. Not «llums», too close to «la llum» (§5.12). |
 | lentille (connectée) | lent (connectada) | ✅ | translate | §2.2–2.3. Brief. Never *lentilla*. |
+| linteau | llinda | ✅ | translate | §8.1, the dovecote. |
 | marée basse / haute | marea baixa / alta | ✅ | translate | §2.8, §2.9, §5.1. |
 | marée d'équinoxe | marea equinoccial | ✅ | translate | §2.13. |
 | marées (grandes) | marees vives | ✅ | translate | §2.9. |
 | modélisation | modelització | ✅ | translate | §7.7. Termcat. |
 | montée des eaux | la pujada de les aigües | ✅ | translate | §3.2. Brief: it keeps «pujar» visible. |
 | niveau de la mer / de l'eau | nivell del mar / de l'aigua | ✅ | translate | §2.15, §10.4–10.7. A fixed term, «del mar» even in Simon's voice. |
+| niches | cavitats | ✅ | translate | §8.2, the dovecote. Not «nínxols», which suggests a cemetery. |
 | pente (herbeuse) | pendent (herbós) | ✅ | translate | §5.2, §5.4. |
 | pièce d'à côté (la) | l'habitació del costat | ✅ | translate | §6.1, the reveal. |
 | pleine mer | plenamar | ✅ | translate | §7.2. Brief. |
@@ -86,6 +94,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | trapue | rabassuda | ✅ | translate | §5.3, the dovecote. |
 | valise | maletí | ✅ | translate | §7.1, §7.2, §7.4, §7.8, §8.1. One word throughout. |
 | vase | llot | ✅ | translate | §1.10 «empastifades de llot», §2.9 «cobert de llot». Brief (Simon's voice). |
+| voyant rouge | pilot vermell | ✅ | translate | §7.4. |
 | vedette (grande, rouge) | una gran llanxa vermella | ✅ | translate | §8.12. Brief. |
 | voilier | veler | ✅ | translate | §1.2 onwards. |
 | vol stationnaire | vol estacionari | ✅ | translate | §7.5. Termcat. |
@@ -113,12 +122,15 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | acquiesça | va assentir | ✅ | translate | §3.4. |
 | apprécier | apreciar | ✅ | translate | §1.6, §1.10, used the same way both times. |
 | catastrophes | catàstrofes | ✅ | translate | §3.5. Distinct from « drame » → «tragèdia» (§2.9). |
+| commenta (speech verb) | va comentar | ✅ | translate | §7.2. |
+| comprit Nellie (speech verb) | va comprendre Nellie | ✅ | translate | §8.7. |
 | contrôler / contrôle / maîtriser | controlar / control / dominar | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
 | débrouillarde | espavilada | ✅ | translate | §1.7, Simon's view of Nellie. |
 | drame | tragèdia | ✅ | translate | §2.9. Not «drama» (calque) or «catàstrofe» (kept for « catastrophes », §3.5). |
 | elle (the grandmother, §11.3–11.4) | **one explicit «ella»**, the first time only | ✅ | adapt | «Avui, ella semblava gairebé somriure» (§11.3); then «Era amb ell…», «Feia temps que li ho reclamava». Brief, translation risk 1. |
 | finit-il par dire / répondit-il enfin | va acabar dient / va respondre per fi | ✅ | translate | §3.10, §8.6 / §2.10, Simon's delayed speech. |
 | grogner (grogna Simon) | remugar (va remugar Simon) | ✅ | translate | §1.9, the speech verb for Simon's gruffness. |
+| gronder (l'eau) | rugir | ✅ | translate | §8.8. Translator's decision. |
 | hocha la tête | va fer que sí amb el cap | ✅ | translate | §5.11. « hochement de tête » (§1.2) is «va assentir amb el cap». |
 | inondation (l') | la inundació | ✅ | translate | §2.6, §5.10. |
 | (le) coin (the area) | per aquí / d'aquí / de la zona | ✅ | adapt | §2.8, §4.11, §5.3, §9.12. Brief. « un coin du cockpit » (§1.4) → «un racó». |
@@ -127,7 +139,9 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | métier | feina | ✅ | translate | §2.1 «Tenia la feina assegurada», §3.2 «La meva feina», §9.9. Not «ofici». « travail » (§2.1) is also «feina». |
 | monter (l'eau) | pujar | ✅ | translate | §1.3, §2.1, §5.12, §8.8, §10.5, §10.7, §10.12, the leitmotif. Brief. |
 | nature (la) est plus forte que nous / peut être clémente | la natura és més forta que nosaltres / la natura pot ser clement | ✅ | translate | §2.15 / §11.1, gnomic present: keep the present tense. |
+| plaisanta (speech verb) | va fer broma | ✅ | translate | §7.7. |
 | prêt (Était-il / Tu es) | preparat | ✅ | translate | §1.1 ×2, §1.8. Brief. |
+| (je) prie pour que | demano al cel que | ✅ | adapt | §8.15, Simon, solemn. Translator's decision. |
 | remarqua (speech verb) | va observar | ✅ | translate | §2.13. Keeps «va comentar» free for « commenta ». |
 | (s')accrocher / (se) cramponner / (s')agripper / lâcher | aferrar-se / arrapar-se / agafar-se / deixar anar | ✅ | translate | §5.12 «agafant-me al marc», §8.12 «aferrar-me», «arrapat a terra», «deixar-lo anar», §5.9 «va deixar anar el vaixell». Vary as the source varies, and keep the gesture concrete (general brief, risk 9). |
 | (s')adapter | adaptar-se | ✅ | translate | §3.5, §3.8, §10.15, an echo. Brief. |
