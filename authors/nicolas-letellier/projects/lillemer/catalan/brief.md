@@ -70,9 +70,9 @@ The general brief's voice map gives Simon the only voice outside dialogue. He is
 
    So the general brief's contrast between passé simple narration and passé composé testimony disappears in Catalan, where both are «va + infinitive». First person and the clipped spoken rhythm have to carry the orality. Do not compensate with the *perfet*.
 3. **Long chains of «va + infinitive».** The action stretches (§5.9, §7.4, §8.1, §11.1, §11.3–11.5) stack periphrastic pasts. Keep them, as the rules require: no simple past («digué»), and no switching to the imperfect where French has passé simple. Rhythm comes from sentence length, not from changing tense.
-4. **Generational « on »** (general brief, risk 10). When Simon's « on » means his generation, use the **first person plural**: «Pensàvem que estaríem protegits» (§2.15), «gairebé les havíem acabades» (§2.12). When it is generic, use impersonal *es*: «es podia imaginar què hi havia a sota» (§2.8). Never use literary *hom*. Nellie's « nous n'avons plus d'augmentation » (§10.4) → «no tenim cap augment», 1st plural.
+4. **Generational « on »** (general brief, risk 10). When Simon's « on » means his generation, use the **first person plural**: «Pensàvem que estaríem protegits» (§2.15), «gairebé els havíem acabat» (§2.12). When it is generic, use impersonal *es*: «es podia imaginar què hi havia a sota» (§2.8). Never use literary *hom*. Nellie's « nous n'avons plus d'augmentation » (§10.4) → «no tenim cap augment», 1st plural.
 5. **Idioms at the same register:**
-   - « faire coucou » → «fer adeu» («Li pots fer adeu, si vols», §7.7);
+   - « faire coucou » → «fer hola» («Li pots fer hola, si vols», §7.7);
    - « à prendre avec des pincettes » → «s'ha d'agafar amb pinces» (§10.4);
    - « ce serait pas mal » → «no estaria malament» (§4.9);
    - « c'est déjà ça » → «ja és alguna cosa» (§9.5);
