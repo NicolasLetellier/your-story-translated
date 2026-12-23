@@ -48,6 +48,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | augmentation / augmenter (level) | aumento / aumentar | ✅ | translate | §10.4, §10.5, §10.7. Brief. Not *subir*. |
 | bande herbeuse | franja de hierba | ✅ | translate | §9.1. |
 | balade à la voile | paseo a vela | ✅ | translate | §1.6, Simon's thoughts. |
+| à son plein (la marée) | a su punto máximo | ✅ | translate | §5.1. |
 | barre (être à la) | estar al timón | ✅ | translate | §2.1. |
 | battant (window) | marco | ✅ | translate | §5.12. |
 | biper | pitar | ✅ | translate | §7.4. |
@@ -61,6 +62,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | clignoter (voyant) | parpadear | ✅ | translate | §7.4. |
 | cockpit | cockpit | ✅ | keep | §1.4 («un rincón del cockpit»), §11.1. Used as is in Spanish. Not «bañera», which reads as a bathtub. |
 | coque | casco | ✅ | translate | §4.2. |
+| couler | hundirse | ✅ | translate | §5.12, Simon in the water: «me hundí». |
 | dauphin | delfín | ✅ | translate | §4.1. |
 | dériveur (grand) | bote de vela (grande) | ✅ | translate | §1.2, contrasted with « petit voilier » («velero pequeño»). |
 | dos rond | lomo redondo | ✅ | translate | §4.4, dolphin. |
@@ -125,10 +127,11 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | c'est déjà ça | algo es algo | ✅ | adapt | §9.5. Brief. |
 | ce serait pas mal | no estaría mal | ✅ | translate | §4.9. Brief. |
 | en fin de compte | al final | ✅ | translate | §1.5, Simon's thoughts. Distinct from « après tout ». |
+| des kilomètres à la ronde | en kilómetros a la redonda | ✅ | translate | §5.3. |
 | être à la hauteur | estar a la altura | ✅ | translate | §9.3. Brief. |
 | faire coucou | decir hola | ✅ | adapt | §7.7. Brief. « saluer » (§7.8) is «saludar». |
 | Ok (§9.15) / OK (§10.3) | Vale / Dime | ✅ | adapt | Brief, confirmed. |
-| plein de trucs / un truc | un montón de cosas / una cosa | ✅ | translate | §9.9, §10.2, Nellie's familiar speech. « plein de choses » (§10.14) also «un montón de cosas». |
+| plein de trucs / un truc | un montón de cosas / una cosa | ✅ | translate | §9.9, §10.2, Nellie's familiar speech. « plein de choses » (§5.12, §10.14) also «un montón de cosas». |
 | toucher terre | tocar tierra | ✅ | translate | §5.4. Brief. |
 | une bonne fois pour toutes | de una vez por todas | ✅ | translate | §1.5. Brief. |
 
@@ -172,6 +175,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | (je) prie | Pido al cielo | ✅ | translate | §8.15: «Pido al cielo que no vivas nada parecido». |
 | réclamer | reclamar (§5.3) / pedir (§11.4) | ✅ | translate | Brief, confirmed: no echo. |
 | remarqua | observó (§2.13) / advirtió (§9.1) | ✅ | translate | Speech in §2.13, perception in §9.1. |
+| réussir à | conseguir | ✅ | translate | §5.12 twice, §5.15, §6.1. Keep the echo «consiguió decir» / «Había conseguido hablar». |
 | s'accrocher | aferrarse | ✅ | translate | §5.1, §8.12. |
 | s'agripper / se cramponner | agarrarse | ✅ | translate | §5.12 / §8.12. Keep the gesture concrete. |
 | lâcher | soltar | ✅ | translate | §5.9, §8.12. « ouvrit les doigts » (§11.5) is «abrió los dedos». |
