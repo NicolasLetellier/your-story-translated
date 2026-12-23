@@ -96,7 +96,7 @@ The general brief's voice map gives Simon the only voice outside dialogue. Spani
    - « pas été à la hauteur » → «no estuve a la altura» (§9.3);
    - « c'est déjà ça » → «algo es algo» (§9.5);
    - « à prendre avec des pincettes » → «hay que cogerlo con pinzas» (§10.4).
-9. **Left for the glossary**: « éco-sourcés » (§1.4), a transparent coinage, with *eco-* written solid under RAE norms; « surélevées », said of dikes (§2.12), possibly the engineering term *recrecer*, since Simon worked on them; « grandes marées » and « marée d'équinoxe » (§2.9, §2.13), around *mareas vivas*.
+9. **Settled in the glossary**: « éco-sourcés » (§1.4), « surélevées » (§2.12), « grandes marées » and « marée d'équinoxe » (§2.9, §2.13).
 
 ## Exceptions to spanish-rules
 
