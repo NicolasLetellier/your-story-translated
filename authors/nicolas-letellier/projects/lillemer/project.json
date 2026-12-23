@@ -2,6 +2,6 @@
  "source": {"language": "French", "code": "fr"},
  "targets": [
   {"language": "Catalan", "code": "ca", "titles": {"Lillemer.txt": "Lillemer"}},
-  {"language": "Spanish", "code": "es"}
+  {"language": "Spanish", "code": "es", "titles": {"Lillemer.txt": "Lillemer"}}
  ]
 }

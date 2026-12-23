@@ -47,6 +47,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | aileron | aleta | ✅ | translate | §4.4, dolphin. |
 | augmentation / augmenter (level) | aumento / aumentar | ✅ | translate | §10.4, §10.5, §10.7. Brief. Not *subir*. |
 | bande herbeuse | franja de hierba | ✅ | translate | §9.1. |
+| balade à la voile | paseo a vela | ✅ | translate | §1.6, Simon's thoughts. |
 | barre (être à la) | estar al timón | ✅ | translate | §2.1. |
 | battant (window) | marco | ✅ | translate | §5.12. |
 | biper | pitar | ✅ | translate | §7.4. |
@@ -89,8 +90,10 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | photo | foto | ✅ | translate | §11.3, §11.5. Never «ella», only «la». |
 | pièce d'à côté (la) | la habitación de al lado | ✅ | translate | §6.1. |
 | pleine mer | pleamar | ✅ | translate | §7.2. Brief. |
+| plisser les yeux | entornar los ojos | ✅ | translate | §1.6. Distinct from «guiñar los ojos» (§2.3). |
 | prendre une bonne allure | coger buena velocidad | ✅ | translate | §1.10. |
 | relevé(s) | medición / mediciones | ✅ | translate | §1.5, §7.2, §10.2, §10.4. Brief. |
+| ruines | ruinas | ✅ | translate | §1.10. |
 | satellites de localisation | satélites de posicionamiento | ✅ | translate | §7.2. |
 | scanner | escanear | ✅ | translate | §7.5, §7.6. |
 | schiste noir | esquisto negro | ✅ | translate | §5.3. *Pizarra* is slate. |
@@ -99,6 +102,8 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | monter (les digues) | levantar | ✅ | translate | §2.15. Brief. |
 | topographie / cartographier | topografía / cartografiar | ✅ | translate | §2.1, §10.14. |
 | trapue | achaparrada | ✅ | translate | §5.3. Brief. |
+| traversée | travesía | ✅ | translate | §1.6. |
+| vaguelettes / vagues | pequeñas olas / olas | ✅ | translate | §1.6 / §1.10. |
 | valise | maletín | ✅ | translate | §7.1 onwards. Brief. |
 | vase | fango | ✅ | translate | §1.10, §2.9. Brief. |
 | vedette (grande, rouge) | una gran lancha roja | ✅ | translate | §8.12. Brief. |
@@ -169,3 +174,4 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | sentir | sentir | ✅ | translate | §11.3–11.4. Brief. |
 | survivre / survécu | sobrevivir / había sobrevivido | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
 | tempête | temporal | ✅ | translate | §2.13. The usual word in Spain for a storm at sea and on the coast. |
+| tonalités familières | tonalidades familiares | ✅ | translate | §1.10, the colours of the sea. |
