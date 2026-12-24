@@ -185,7 +185,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | débrouillarde | could turn her hand to anything | ✅ | adapt | §1.7, Simon's thoughts: «Nearly thirty-four, and she could turn her hand to anything. More than he could at her age, anyway!» Confirmed. |
 | drame | tragedy | ✅ | translate | §2.9. Not *drama*. |
 | elle (the grandmother, §11.3–11.4) | she | ✅ | translate | Brief. No noun, and no mention of Nellie nearby. |
-| emporter (le courant, le vent) | sweep away | ✅ | translate | §5.12, §8.10 (the current), §11.5 (the wind, the photo). Echo: one verb in all three. |
+| emporter (le courant, le vent) | sweep away | ✅ | translate | §5.12, §8.10 (the current), §11.5 (the wind, the photo). |
 | envie de contrôle | need for control | ✅ | translate | §3.2, Nellie's speech. |
 | finit-il par dire / répondit-il enfin | he said at last / he finally answered | ✅ | translate | §3.10, §8.6 / §2.10. Brief. |
 | grogna Simon | Simon grumbled | ✅ | translate | §1.9. |
