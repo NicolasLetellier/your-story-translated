@@ -38,7 +38,7 @@ Record all of these in the glossary.
 English has no word pair for « la mer »: it is **the sea** in every voice. The main marker is **contractions** (`english-rules.md`): full forms in neutral narration, contractions in Simon's free indirect discourse, following the general brief's voice map.
 
 - Narration: «He was not really looking at it» (§5.11), «Simon had not expected these compliments» (§9.10).
-- Simon's voice: «The old man wasn't sure» (§1.1), «She didn't blink in all directions» (§2.3), «he hadn't been able to do anything» (§2.20), «it hadn't moved» (§5.3), «he hadn't said everything» (§6.1).
+- Simon's voice: «The old man wasn't sure» (§1.1), «She wasn't blinking all over the place» (§2.3), «he hadn't been able to do anything» (§2.20), «it hadn't moved» (§5.3), «he hadn't said everything» (§6.1).
 - Contract where a speaker naturally would. Leave «he had» or «it was» in full where the beat needs the weight, above all in §2.16–2.20, §6.1 and §11.3–11.4.
 
 | Source | Narration | Simon's voice (thoughts, speech) | Nellie's speech |

@@ -62,7 +62,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | chambre | bedroom | ✅ | translate | §5.12. The second mention can be «the room». |
 | changement de tendance ponctuel | a one-off change in the trend | ✅ | translate | §10.7, Nellie's technical register. Not «punctual». |
 | charpentes (écroulées / squelettiques) | roof timbers (collapsed / skeletal) | ✅ | translate | §2.9, §5.2. « toit » (§5.2) is «roof». |
-| cligner de l'œil | blink | ✅ | translate | §2.3, operating the lens. |
+| cligner de l'œil | blink | ✅ | translate | §2.3, operating the lens: «She wasn't blinking all over the place». |
 | clignoter (voyant) | flash | ✅ | translate | §7.4. Not «blink», used in §2.3. |
 | cockpit | cockpit | ✅ | keep | §1.4 («a corner of the cockpit»), §11.1. |
 | coque | hull | ✅ | translate | §4.2. |
@@ -97,6 +97,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | montée des eaux | the rising water | ✅ | translate | §3.2. Brief. |
 | monter (les digues) | build | ✅ | translate | §2.15. Brief. |
 | mur (dovecote) | wall | ✅ | translate | §8.1, §8.2. |
+| naviguer | sail | ✅ | translate | §2.8. |
 | niches | niches | ✅ | translate | §8.2. «Nesting holes» would give away the pigeons and repeat « trous ». |
 | niveau de la mer / de l'eau | sea level / water level | ✅ | translate | §2.15, §10.4, §10.5, §10.7. |
 | ouverture | opening | ✅ | translate | §8.1, §8.2. |
@@ -181,6 +182,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | métier / travail | job / work | ✅ | translate | §2.1, §3.2, §9.9 / §2.1. |
 | monter (l'eau) | rise | ✅ | translate | §1.3 onwards. Brief: leitmotif. |
 | nature (la) est plus forte que nous / peut être clémente | nature is stronger than us / can be merciful | ✅ | translate | §2.15 / §11.1. Present tense in both, no article. |
+| participer (aux digues) | help build | ✅ | translate | §2.19: «he had helped build them». |
 | paniquer | panic | ✅ | translate | §8.10. |
 | pire / le pire | worse / the worst | ✅ | translate | §2.15 / §2.20. Echo: keep both. |
 | plaisanta | joked | ✅ | translate | §7.7. Brief. |
@@ -207,3 +209,4 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | tempête | storm | ✅ | translate | §2.13. |
 | tonalités familières | familiar shades | ✅ | translate | §1.10, the colours of the sea. |
 | un rire échappa à | a laugh escaped | ✅ | translate | §9.16, Nellie. |
+| vécu / vivre (l'inondation) | live through | ✅ | translate | §2.8, §2.14, §8.15. |
