@@ -48,6 +48,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | affaler (la grand-voile) | lower | ✅ | translate | §5.4. |
 | aileron | fin | ✅ | translate | §4.4, dolphin. |
 | à son plein (la marée) | at its height | ✅ | translate | §5.1. Not «high water», kept for §7.2. |
+| apparente (la roche) | exposed | ✅ | translate | §8.10. |
 | augmentation / augmenter (level) | increase | ✅ | translate | §10.4, §10.5, §10.7. Brief. Not *rise*. |
 | balade à la voile | sail | ✅ | translate | §1.6, Simon's thoughts: «He'd enjoy this sail». |
 | bande herbeuse | strip of grass | ✅ | translate | §9.1. |
@@ -76,9 +77,12 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | échoué | beached | ✅ | translate | §1.2. Deliberately, not wrecked. |
 | éco-sourcés (matériaux) | eco-sourced materials | ✅ | calque | §1.4. As transparent as the source; keep the hyphen. Confirmed. |
 | embarcation | boat | ✅ | translate | §5.4. «Craft» is too formal. |
+| écran de la valise | the case's screen | ✅ | translate | §8.1. |
+| entrée (dovecote) | entrance | ✅ | translate | §8.1. |
 | équipements électroniques | electronic equipment | ✅ | translate | §7.1. No plural. |
 | étrave / pointe avant / l'avant | bow | ✅ | translate | §1.10, §5.4, §5.9. «Stem» is exact for « étrave » but too specialised. |
 | fendre (l'eau / la surface) | cut through | ✅ | translate | §1.10, the bow; §4.4, the dolphins. |
+| gelés / trempés | frozen / soaked | ✅ | translate | §8.8. « trempés » also in §5.12. |
 | gourde | water bottle | ✅ | translate | §8.13. Not «flask», which suggests spirits or tea. |
 | grand-voile | mainsail | ✅ | translate | §1.7, §1.10, §5.4, §11.1. |
 | hauteurs (monter sur les) | get to higher ground | ✅ | translate | §8.6. |
@@ -92,7 +96,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | marée basse / haute | low tide / high tide | ✅ | translate | §2.8, §2.9, §5.1. Brief. |
 | marée d'équinoxe | equinox tide | ✅ | translate | §2.13, Nellie's speech. «Equinoctial» is too stiff here. |
 | marées (grandes) | spring tides | ✅ | translate | §2.9. Standard term, nothing to do with the season. Confirmed. |
-| la modélisation | the modelling | ✅ | translate | §7.7. Don't add «3D». |
+| la modélisation | the model | ✅ | translate | §7.7. Don't add «3D». |
 | mollir / forcir (le vent) | ease / pick up | ✅ | translate | §3.1, §11.2. |
 | monter à bord | come aboard | ✅ | translate | §1.3, Nellie's speech; also §11.1. Not *rise*. |
 | montée des eaux | the rising water | ✅ | translate | §3.2. Brief. |
@@ -104,6 +108,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | ouverture | opening | ✅ | translate | §8.1, §8.2. |
 | pans de murs | sections of wall | ✅ | translate | §2.9. |
 | par-dessus bord | over the side | ✅ | translate | §11.4, with the hand held out. «Overboard» is for falling or throwing. |
+| pénombre | gloom | ✅ | translate | §8.2. |
 | pente (herbeuse) | (grassy) slope | ✅ | translate | §5.2, §5.4. |
 | photo | photo | ✅ | translate | §11.3, §11.5. Always «it», never «she». Brief. |
 | pièce d'à côté (la) | the next room | ✅ | translate | §6.1. |
@@ -130,7 +135,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | vedette (grande, rouge) | a big red launch | ✅ | translate | §8.12. Brief. |
 | voilier / bateau | sailing boat, then boat | ✅ | translate | §1.2 onwards. Brief. Not «sailboat». |
 | vol stationnaire | hover | ✅ | translate | §7.5: «It's going to hover at different points». |
-| voyant rouge | red indicator light | ✅ | translate | §7.4. |
+| voyant rouge | red light | ✅ | translate | §7.4. |
 
 ## Cultural references
 
