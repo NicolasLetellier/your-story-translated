@@ -155,17 +155,21 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 |----|----|--------|----------|-----------------------------------|
 | à l'abri | safe | ✅ | translate | §2.15. |
 | à l'époque | back then | ✅ | translate | §2.12, §3.5, Simon's speech. |
+| accueillant | welcoming | ✅ | translate | §4.11. |
 | acquiesça | nodded | ✅ | translate | §1.2, §3.4. Brief. « hocha la tête » (§5.11) is the same. |
 | apprécier | enjoy | ✅ | translate | §1.6, §1.10, §2.8. Not *appreciate*. |
+| avoir l'air joueurs | look playful | ✅ | translate | §4.6, the dolphins. |
 | catastrophes | disasters | ✅ | translate | §3.5. |
 | commenta | explained | ✅ | translate | §7.2. Brief. |
 | comprit Nellie | Nellie realised | ✅ | translate | §8.7, used as a speech verb. Brief. |
 | (la / une) construction (circulaire / surprenante) | (the / a) (circular / surprising) structure | ✅ | translate | §5.3, §8.3. Brief: echo. |
 | contrôler / contrôle / je maîtrise | control / control / I'm in control | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
 | croiser (the dolphins) | come across | ✅ | translate | §4.11. |
+| dangers sur la côte | dangers on the coast | ✅ | translate | §3.2. |
 | débrouillarde | could turn her hand to anything | ✅ | adapt | §1.7, Simon's thoughts: «Nearly thirty-four, and she could turn her hand to anything. More than he could at her age, anyway!» Confirmed. |
 | drame | tragedy | ✅ | translate | §2.9. Not *drama*. |
 | elle (the grandmother, §11.3–11.4) | she | ✅ | translate | Brief. No noun, and no mention of Nellie nearby. |
+| envie de contrôle | need for control | ✅ | translate | §3.2, Nellie's speech. |
 | finit-il par dire / répondit-il enfin | he said at last / he finally answered | ✅ | translate | §3.10, §8.6 / §2.10. Brief. |
 | grogna Simon | Simon grumbled | ✅ | translate | §1.9. |
 | gronder (l'eau) | roar | ✅ | translate | §8.8. |
@@ -192,6 +196,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | Qu'allait-il faire / qu'est-ce que tu vas faire | What was he going to do / what are you going to do | ✅ | translate | §9.2 / §10.12. Echo: keep the same verb form. |
 | réclamer | claim (§5.3) / ask (§11.4) | ✅ | translate | Brief: no echo. |
 | remarqua | remarked (§2.13) / noticed (§9.1) | ✅ | translate | Speech in §2.13, perception in §9.1. |
+| renoncer à | give up | ✅ | translate | §3.9. |
 | réussir à | manage to | ✅ | translate | §3.5, §5.12 twice, §5.15, §6.1. Keep the echo «managed to say» / «had managed to speak». |
 | s'accrocher | cling on (§5.1) / hold on to (§8.12) | ✅ | translate | The buildings / Simon and the rock. |
 | s'agripper / se cramponner | grip (§5.12) / cling (§8.12) | ✅ | translate | Keep the gesture concrete. |
@@ -208,5 +213,6 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | survivre / survécu | survive / survived | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
 | tempête | storm | ✅ | translate | §2.13. |
 | tonalités familières | familiar shades | ✅ | translate | §1.10, the colours of the sea. |
+| territoire | territory | ✅ | translate | §4.6, the dolphins. |
 | un rire échappa à | a laugh escaped | ✅ | translate | §9.16, Nellie. |
 | vécu / vivre (l'inondation) | live through | ✅ | translate | §2.8, §2.14, §8.15. |
