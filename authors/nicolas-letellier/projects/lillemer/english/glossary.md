@@ -48,8 +48,10 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | affaler (la grand-voile) | lower | ✅ | translate | §5.4. |
 | aileron | fin | ✅ | translate | §4.4, dolphin. |
 | à son plein (la marée) | at its height | ✅ | translate | §5.1. Not «high water», kept for §7.2. |
+| air marin, vif | crisp sea air | ✅ | translate | §11.2. |
 | apparente (la roche) | exposed | ✅ | translate | §8.10. |
 | augmentation / augmenter (level) | increase | ✅ | translate | §10.4, §10.5, §10.7. Brief. Not *rise*. |
+| avancer bien | make good headway | ✅ | translate | §11.2. |
 | balade à la voile | sail | ✅ | translate | §1.6, Simon's thoughts: «He'd enjoy this sail». |
 | bande herbeuse | strip of grass | ✅ | translate | §9.1. |
 | barre (être à la) | be at the helm | ✅ | translate | §2.1. |
@@ -70,6 +72,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | coque | hull | ✅ | translate | §4.2. |
 | couler | go under | ✅ | translate | §5.12, Simon in the water: «I went under...». |
 | dauphin | dolphin | ✅ | translate | §4.1. |
+| décolorée / coins abîmés (la photo) | faded / worn corners | ✅ | translate | §11.3. |
 | dériveur (grand) / petit voilier | a large dinghy / a small yacht | ✅ | translate | §1.2. In British use a small yacht is a modest boat with a cabin, but some readers will think of luxury. Alternative: «a small sailing boat», which would repeat « voilier ». Confirmed. |
 | dos rond | rounded back | ✅ | translate | §4.4, dolphin. |
 | drone | drone | ✅ | keep | §7.4. |
@@ -78,6 +81,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | éco-sourcés (matériaux) | eco-sourced materials | ✅ | calque | §1.4. As transparent as the source; keep the hyphen. Confirmed. |
 | embarcation | boat | ✅ | translate | §5.4. «Craft» is too formal. |
 | écran de la valise | the case's screen | ✅ | translate | §8.1. |
+| enlever sa casquette | take off his cap | ✅ | translate | §11.2. |
 | entrée (dovecote) | entrance | ✅ | translate | §8.1. |
 | équipements électroniques | electronic equipment | ✅ | translate | §7.1. No plural. |
 | étrave / pointe avant / l'avant | bow | ✅ | translate | §1.10, §5.4, §5.9. «Stem» is exact for « étrave » but too specialised. |
@@ -98,7 +102,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | marées (grandes) | spring tides | ✅ | translate | §2.9. Standard term, nothing to do with the season. Confirmed. |
 | la modélisation | the model | ✅ | translate | §7.7. Don't add «3D». |
 | mollir / forcir (le vent) | ease / pick up | ✅ | translate | §3.1, §11.2. |
-| monter à bord | come aboard | ✅ | translate | §1.3, Nellie's speech; also §11.1. Not *rise*. |
+| monter à bord | come aboard | ✅ | translate | §1.3, Nellie's speech. « était déjà monté à bord » (§11.1) is «was already aboard». Not *rise*. |
 | montée des eaux | the rising water | ✅ | translate | §3.2. Brief. |
 | monter (les digues) | build | ✅ | translate | §2.15. Brief. |
 | mur (dovecote) | wall | ✅ | translate | §8.1, §8.2. |
@@ -114,6 +118,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | pièce d'à côté (la) | the next room | ✅ | translate | §6.1. |
 | pleine mer | high water | ✅ | translate | §7.2. Brief. |
 | plisser les yeux | squint | ✅ | translate | §1.6. |
+| pouce / index | thumb / forefinger | ✅ | translate | §11.4. |
 | prendre une bonne allure | pick up a good speed | ✅ | translate | §1.10. |
 | relevé(s) | reading(s) | ✅ | translate | §1.5, §7.2, §10.2, §10.4. Brief. |
 | roche | rock | ✅ | translate | §8.10. |
@@ -180,7 +185,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | débrouillarde | could turn her hand to anything | ✅ | adapt | §1.7, Simon's thoughts: «Nearly thirty-four, and she could turn her hand to anything. More than he could at her age, anyway!» Confirmed. |
 | drame | tragedy | ✅ | translate | §2.9. Not *drama*. |
 | elle (the grandmother, §11.3–11.4) | she | ✅ | translate | Brief. No noun, and no mention of Nellie nearby. |
-| emporter (le courant) | sweep away | ✅ | translate | §5.12. |
+| emporter (le courant, le vent) | sweep away | ✅ | translate | §5.12, §8.10 (the current), §11.5 (the wind, the photo). Echo: one verb in all three. |
 | envie de contrôle | need for control | ✅ | translate | §3.2, Nellie's speech. |
 | finit-il par dire / répondit-il enfin | he said at last / he finally answered | ✅ | translate | §3.10, §8.6 / §2.10. Brief. |
 | grogna Simon | Simon grumbled | ✅ | translate | §1.9. |
