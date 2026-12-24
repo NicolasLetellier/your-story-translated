@@ -166,9 +166,12 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | apprécier | enjoy | ✅ | translate | §1.6, §1.10, §2.8. Not *appreciate*. |
 | avoir l'air joueurs | look playful | ✅ | translate | §4.6, the dolphins. |
 | c'est là que je suis arrivé | this is where I ended up | ✅ | translate | §5.10, Simon's speech. |
+| bonne nouvelle | good news | ✅ | translate | §10.9. |
+| capable de beaucoup de choses | capable of a lot of things | ✅ | translate | §10.15. |
 | catastrophes | disasters | ✅ | translate | §3.5. |
 | commenta | explained | ✅ | translate | §7.2. Brief. |
 | céder (la fenêtre) | give way | ✅ | translate | §5.12. |
+| changer de sujet | change the subject | ✅ | translate | §9.10. |
 | comprit Nellie | Nellie realised | ✅ | translate | §8.7, used as a speech verb. Brief. |
 | (la / une) construction (circulaire / surprenante) | (the / a) (circular / surprising) structure | ✅ | translate | §5.3, §8.3. Brief: echo. |
 | contrôler / contrôle / je maîtrise | control / control / I'm in control | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
@@ -217,11 +220,12 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | s'enthousiasma | exclaimed | ✅ | translate | §4.5 only. Brief, confirmed. Not «enthused». |
 | se réfugier | take refuge | ✅ | translate | §8.6. |
 | sentir | feel | ✅ | translate | §11.3–11.4. Brief. |
-| se sourire en grimaçant | smile at each other, pulling a face | ✅ | translate | §9.16. Mock grimaces. Alternative: «exchanged a wry smile», smoother but loses the playful face-pulling. Confirmed. |
+| se sourire en grimaçant | smile at each other, pulling faces | ✅ | translate | §9.16. Mock grimaces. Alternative: «exchanged a wry smile», smoother but loses the playful face-pulling. Confirmed. |
 | sourire à moitié | half-smile | ✅ | translate | §9.6. |
 | survivre / survécu | survive / survived | ✅ | translate | §2.20, §3.7, §3.8. Brief. |
 | tempête | storm | ✅ | translate | §2.13. |
 | tonalités familières | familiar shades | ✅ | translate | §1.10, the colours of the sea. |
 | territoire | territory | ✅ | translate | §4.6, the dolphins. |
+| troisième année consécutive | the third year running | ✅ | translate | §10.4, Nellie's speech. |
 | un rire échappa à | a laugh escaped | ✅ | translate | §9.16, Nellie. |
 | vécu / vivre (l'inondation) | live through | ✅ | translate | §2.8, §2.14, §8.15. |
