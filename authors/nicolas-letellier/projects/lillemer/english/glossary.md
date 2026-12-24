@@ -52,7 +52,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | balade à la voile | sail | ✅ | translate | §1.6, Simon's thoughts: «He'd enjoy this sail». |
 | bande herbeuse | strip of grass | ✅ | translate | §9.1. |
 | barre (être à la) | be at the helm | ✅ | translate | §2.1. |
-| battant (window) | window frame | ✅ | translate | §5.12. |
+| battant (window) | frame | ✅ | translate | §5.12. «Window» is understood from the sentence before. |
 | biper | beep | ✅ | translate | §7.4. |
 | bourdonnement | humming | ✅ | translate | §7.4, the drone. |
 | bout de caillou | bit of rock | ✅ | translate | §8.12, Simon's speech. Keeps «rock» from « roche » (§8.10). Confirmed. |
@@ -65,6 +65,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | cligner de l'œil | blink | ✅ | translate | §2.3, operating the lens: «She wasn't blinking all over the place». |
 | clignoter (voyant) | flash | ✅ | translate | §7.4. Not «blink», used in §2.3. |
 | cockpit | cockpit | ✅ | keep | §1.4 («a corner of the cockpit»), §11.1. |
+| constructions (plural) | buildings | ✅ | translate | §5.1. «Structure» is kept for the dovecote. |
 | coque | hull | ✅ | translate | §4.2. |
 | couler | go under | ✅ | translate | §5.12, Simon in the water: «I went under...». |
 | dauphin | dolphin | ✅ | translate | §4.1. |
@@ -159,8 +160,10 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | acquiesça | nodded | ✅ | translate | §1.2, §3.4. Brief. « hocha la tête » (§5.11) is the same. |
 | apprécier | enjoy | ✅ | translate | §1.6, §1.10, §2.8. Not *appreciate*. |
 | avoir l'air joueurs | look playful | ✅ | translate | §4.6, the dolphins. |
+| c'est là que je suis arrivé | this is where I ended up | ✅ | translate | §5.10, Simon's speech. |
 | catastrophes | disasters | ✅ | translate | §3.5. |
 | commenta | explained | ✅ | translate | §7.2. Brief. |
+| céder (la fenêtre) | give way | ✅ | translate | §5.12. |
 | comprit Nellie | Nellie realised | ✅ | translate | §8.7, used as a speech verb. Brief. |
 | (la / une) construction (circulaire / surprenante) | (the / a) (circular / surprising) structure | ✅ | translate | §5.3, §8.3. Brief: echo. |
 | contrôler / contrôle / je maîtrise | control / control / I'm in control | ✅ | translate | §2.15, §3.2, §3.3. Brief. |
@@ -169,6 +172,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | débrouillarde | could turn her hand to anything | ✅ | adapt | §1.7, Simon's thoughts: «Nearly thirty-four, and she could turn her hand to anything. More than he could at her age, anyway!» Confirmed. |
 | drame | tragedy | ✅ | translate | §2.9. Not *drama*. |
 | elle (the grandmother, §11.3–11.4) | she | ✅ | translate | Brief. No noun, and no mention of Nellie nearby. |
+| emporter (le courant) | sweep away | ✅ | translate | §5.12. |
 | envie de contrôle | need for control | ✅ | translate | §3.2, Nellie's speech. |
 | finit-il par dire / répondit-il enfin | he said at last / he finally answered | ✅ | translate | §3.10, §8.6 / §2.10. Brief. |
 | grogna Simon | Simon grumbled | ✅ | translate | §1.9. |
@@ -177,7 +181,7 @@ Status: ✅ decided · 🟡 proposed · ❓ needs translator decision
 | ironisa | quipped | ✅ | translate | §9.5. Brief. |
 | l'encouragea | prompted | ✅ | translate | §10.3. Brief. |
 | le taquina | teased | ✅ | translate | §9.14. Brief. |
-| (le) coin (the area) | round here | ✅ | translate | §2.8, §4.11, §5.3, §9.12. Brief. |
+| (le) coin (the area) | round here; **in these parts** in §5.3 | ✅ | translate | §2.8, §4.11, §5.3, §9.12. Brief. §5.3 avoids «round here, for kilometres around». |
 | lâcher | let go (of) | ✅ | translate | §5.9, §8.12. « ouvrit les doigts » (§11.5) is «opened his fingers». Brief. |
 | lumière (la) | the light | ✅ | translate | §5.12. Not linked to the torches of §8.8. |
 | manières de faire | the way we do things | ✅ | translate | §3.5. |

@@ -45,7 +45,7 @@ English has no word pair for « la mer »: it is **the sea** in every voice. The
 |---|---|---|---|
 | « la mer » | **the sea** | **the sea**. « aller en mer » (§1.6) → **«go out to sea»**, not «go to sea» (become a sailor). « sous le niveau de la mer » (§2.15) → «below sea level» | « pleine mer » → **high water** (§7.2) |
 | « vase » | (no use in narration) | **mud** (§1.10, §2.9). Not *silt*, a geologist's word | none |
-| « le coin » (the area) | (none; « un coin du cockpit », §1.4, is «a corner») | **round here** (§2.8, §4.11, §5.3); « un gars du coin » → **«a local bloke»** (§8.10) | **round here** (§4.7 « par ici », §9.12) |
+| « le coin » (the area) | (none; « un coin du cockpit », §1.4, is «a corner») | **round here** (§2.8, §4.11), **in these parts** (§5.3, before «for kilometres around»); « un gars du coin » → **«a local bloke»** (§8.10) | **round here** (§4.7 « par ici », §9.12) |
 | « Pareil pour » (§5.2) | none | **«Same for the old town hall»** | none |
 
 **Borderline sentences, settled:**
